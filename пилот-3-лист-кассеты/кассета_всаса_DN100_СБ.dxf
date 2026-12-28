@@ -1,0 +1,23652 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1024
+  9
+$ACADMAINTVER
+ 70
+6
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$EXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$REGENMODE
+ 70
+1
+  9
+$FILLMODE
+ 70
+1
+  9
+$QTEXTMODE
+ 70
+0
+  9
+$MIRRTEXT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$TEXTSTYLE
+  7
+Standard
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DISPSILH
+ 70
+0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+2.5
+  9
+$DIMEXO
+ 40
+0.625
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMEXE
+ 40
+1.25
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMTXT
+ 40
+2.5
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMZIN
+ 70
+8
+  9
+$DIMBLK
+  1
+
+  9
+$DIMASO
+ 70
+1
+  9
+$DIMSHO
+ 70
+1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMLFAC
+ 40
+1.0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMSAH
+ 70
+0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+ISO-25
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFAC
+ 40
+1.0
+  9
+$DIMGAP
+ 40
+0.625
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMALTTZ
+ 70
+0
+  9
+$DIMUPT
+ 70
+0
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTTD
+ 70
+3
+  9
+$DIMTXSTY
+  7
+Standard
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMADEC
+ 70
+0
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMAZIN
+ 70
+0
+  9
+$DIMDSEP
+ 70
+44
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMTMOVE
+ 70
+0
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMJOGANG
+ 40
+0.785398163397
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLTYPE
+  6
+
+  9
+$DIMLTEX1
+  6
+
+  9
+$DIMLTEX2
+  6
+
+  9
+$DIMTXTDIRECTION
+ 70
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$SKETCHINC
+ 40
+1.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$MENU
+  1
+.
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$CHAMFERC
+ 40
+0.0
+  9
+$CHAMFERD
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+0
+  9
+$TDCREATE
+ 40
+2461403.7102546296
+  9
+$TDUCREATE
+ 40
+2458532.153996898
+  9
+$TDUPDATE
+ 40
+2461403.7102546296
+  9
+$TDUUPDATE
+ 40
+2458532.1544311
+  9
+$TDINDWG
+ 40
+0.0
+  9
+$TDUSRTIMER
+ 40
+0.0
+  9
+$USRTIMER
+ 70
+1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$SPLFRAME
+ 70
+0
+  9
+$SPLINETYPE
+ 70
+6
+  9
+$SPLINESEGS
+ 70
+8
+  9
+$HANDSEED
+  5
+207
+  9
+$SURFTAB1
+ 70
+6
+  9
+$SURFTAB2
+ 70
+6
+  9
+$SURFTYPE
+ 70
+6
+  9
+$SURFU
+ 70
+6
+  9
+$SURFV
+ 70
+6
+  9
+$UCSBASE
+  2
+
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$UCSORTHOREF
+  2
+
+  9
+$UCSORTHOVIEW
+ 70
+0
+  9
+$UCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSBASE
+  2
+
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSORTHOREF
+  2
+
+  9
+$PUCSORTHOVIEW
+ 70
+0
+  9
+$PUCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+0
+  9
+$USERI2
+ 70
+0
+  9
+$USERI3
+ 70
+0
+  9
+$USERI4
+ 70
+0
+  9
+$USERI5
+ 70
+0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+1
+  9
+$SHADEDGE
+ 70
+3
+  9
+$SHADEDIF
+ 70
+70
+  9
+$TILEMODE
+ 70
+1
+  9
+$MAXACTVP
+ 70
+64
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+0
+  9
+$PEXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$PEXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$UNITMODE
+ 70
+0
+  9
+$VISRETAIN
+ 70
+1
+  9
+$PLINEGEN
+ 70
+0
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$TREEDEPTH
+ 70
+3020
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$PROXYGRAPHICS
+ 70
+1
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$CELWEIGHT
+370
+-1
+  9
+$ENDCAPS
+280
+0
+  9
+$JOINSTYLE
+280
+0
+  9
+$LWDISPLAY
+290
+1
+  9
+$INSUNITS
+ 70
+4
+  9
+$HYPERLINKBASE
+  1
+
+  9
+$STYLESHEET
+  1
+
+  9
+$XEDIT
+290
+1
+  9
+$CEPSNTYPE
+380
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$FINGERPRINTGUID
+  2
+{E222BE30-B1F4-44C0-B173-D4AD69250898}
+  9
+$VERSIONGUID
+  2
+{914A6E89-7B85-4E3A-930C-CF16614E3078}
+  9
+$EXTNAMES
+290
+1
+  9
+$PSVPSCALE
+ 40
+0.0
+  9
+$OLESTARTUP
+290
+0
+  9
+$SORTENTS
+280
+127
+  9
+$INDEXCTL
+280
+0
+  9
+$HIDETEXT
+280
+1
+  9
+$XCLIPFRAME
+280
+1
+  9
+$HALOGAP
+280
+0
+  9
+$OBSCOLOR
+ 70
+257
+  9
+$OBSLTYPE
+280
+0
+  9
+$INTERSECTIONDISPLAY
+280
+0
+  9
+$INTERSECTIONCOLOR
+ 70
+257
+  9
+$DIMASSOC
+280
+2
+  9
+$PROJECTNAME
+  1
+
+  9
+$CAMERADISPLAY
+290
+0
+  9
+$LENSLENGTH
+ 40
+50.0
+  9
+$CAMERAHEIGHT
+ 40
+0.0
+  9
+$STEPSPERSEC
+ 40
+24.0
+  9
+$STEPSIZE
+ 40
+100.0
+  9
+$3DDWFPREC
+ 40
+2.0
+  9
+$PSOLWIDTH
+ 40
+0.005
+  9
+$PSOLHEIGHT
+ 40
+0.08
+  9
+$LOFTANG1
+ 40
+1.570796326795
+  9
+$LOFTANG2
+ 40
+1.570796326795
+  9
+$LOFTMAG1
+ 40
+0.0
+  9
+$LOFTMAG2
+ 40
+0.0
+  9
+$LOFTPARAM
+ 70
+7
+  9
+$LOFTNORMALS
+280
+1
+  9
+$LATITUDE
+ 40
+37.795
+  9
+$LONGITUDE
+ 40
+-122.394
+  9
+$NORTHDIRECTION
+ 40
+0.0
+  9
+$TIMEZONE
+ 70
+-8000
+  9
+$LIGHTGLYPHDISPLAY
+280
+1
+  9
+$TILEMODELIGHTSYNCH
+280
+1
+  9
+$CMATERIAL
+347
+20
+  9
+$SOLIDHIST
+280
+0
+  9
+$SHOWHIST
+280
+1
+  9
+$DWFFRAME
+280
+2
+  9
+$DGNFRAME
+280
+2
+  9
+$REALWORLDSCALE
+290
+1
+  9
+$INTERFERECOLOR
+ 62
+256
+  9
+$CSHADOW
+280
+0
+  9
+$SHADOWPLANELOCATION
+ 40
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+RASTERVARIABLES
+  2
+AcDbRasterVariables
+  3
+ISM
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+8
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+23
+330
+8
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+0.0
+ 22
+0.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+1000.0
+ 41
+1.34
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+0
+ 72
+1000
+ 73
+1
+ 74
+3
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+281
+0
+ 65
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+2
+330
+0
+100
+AcDbSymbolTable
+ 70
+5
+  0
+LTYPE
+  5
+24
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+26
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+C0
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+HIDDEN
+ 70
+0
+  3
+штриховая
+ 72
+65
+ 73
+2
+ 40
+3.0
+ 49
+2.0
+ 74
+0
+ 49
+-1.0
+ 74
+0
+  0
+LTYPE
+  5
+C1
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER
+ 70
+0
+  3
+штрихпунктирная
+ 72
+65
+ 73
+4
+ 40
+19.5
+ 49
+12.0
+ 74
+0
+ 49
+-3.0
+ 74
+0
+ 49
+1.5
+ 74
+0
+ 49
+-3.0
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+12
+  0
+LAYER
+  5
+27
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+28
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+2F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Рамка
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+60
+390
+13
+347
+21
+  0
+LAYER
+  5
+30
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Рамка_тонкая
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+20
+390
+13
+347
+21
+  0
+LAYER
+  5
+31
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Надписи
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+20
+390
+13
+347
+21
+  0
+LAYER
+  5
+32
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Данные
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+20
+390
+13
+347
+21
+  0
+LAYER
+  5
+C2
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Вид
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+70
+390
+13
+347
+21
+  0
+LAYER
+  5
+C3
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Вид штрих
+ 70
+0
+ 62
+7
+  6
+HIDDEN
+370
+35
+390
+13
+347
+21
+  0
+LAYER
+  5
+C4
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Осевые
+ 70
+0
+ 62
+7
+  6
+CENTER
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+C5
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Размеры
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+C6
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Полки
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+C7
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Текст
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+25
+390
+13
+347
+21
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+5
+330
+0
+100
+AcDbSymbolTable
+ 70
+2
+  0
+STYLE
+  5
+29
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+STYLE
+  5
+36
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+ГОСТ_А_75
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+GOST.TTF
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+APPID
+  5
+2A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+204
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+HATCHBACKGROUNDCOLOR
+ 70
+0
+  0
+APPID
+  5
+205
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+EZDXF
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+4
+330
+0
+100
+AcDbSymbolTable
+ 70
+2
+100
+AcDbDimStyleTable
+  0
+DIMSTYLE
+105
+2B
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+C8
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+ГОСТ_1_2_5
+ 70
+0
+ 40
+1.0
+ 41
+3.0
+ 42
+0.8
+ 43
+3.75
+ 44
+2.0
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+3.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+2.5
+145
+0.0
+146
+1.0
+147
+0.8
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+7
+177
+7
+178
+7
+179
+2
+271
+0
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+340
+36
+371
+25
+372
+25
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+9
+330
+0
+100
+AcDbSymbolTable
+ 70
+7
+  0
+BLOCK_RECORD
+  5
+17
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1A
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+33
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+ЛИСТ_A3_FORM1
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1C5
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D1
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1CA
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDFILLED
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1D8
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D2
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1E7
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D3
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+18
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+19
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+1D
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+34
+330
+33
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+ЛИСТ_A3_FORM1
+ 70
+2
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+ЛИСТ_A3_FORM1
+  1
+
+  0
+LWPOLYLINE
+  5
+37
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+20.0
+ 20
+5.0
+ 10
+415.0
+ 20
+5.0
+ 10
+415.0
+ 20
+292.0
+ 10
+20.0
+ 20
+292.0
+  0
+LWPOLYLINE
+  5
+38
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.15
+ 20
+0.15
+ 10
+419.84999999999997
+ 20
+0.15
+ 10
+419.84999999999997
+ 20
+296.84999999999997
+ 10
+0.15
+ 20
+296.84999999999997
+  0
+LWPOLYLINE
+  5
+39
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+230.0
+ 20
+5.0
+ 10
+415.0
+ 20
+5.0
+ 10
+415.0
+ 20
+60.0
+ 10
+230.0
+ 20
+60.0
+  0
+LINE
+  5
+3A
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+230.0
+ 20
+55.0
+ 30
+0.0
+ 11
+295.0
+ 21
+55.0
+ 31
+0.0
+  0
+LINE
+  5
+3B
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+230.0
+ 20
+50.0
+ 30
+0.0
+ 11
+295.0
+ 21
+50.0
+ 31
+0.0
+  0
+LINE
+  5
+3C
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+230.0
+ 20
+45.0
+ 30
+0.0
+ 11
+295.0
+ 21
+45.0
+ 31
+0.0
+  0
+LINE
+  5
+3D
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+230.0
+ 20
+40.0
+ 30
+0.0
+ 11
+295.0
+ 21
+40.0
+ 31
+0.0
+  0
+LINE
+  5
+3E
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+230.0
+ 20
+35.0
+ 30
+0.0
+ 11
+295.0
+ 21
+35.0
+ 31
+0.0
+  0
+LINE
+  5
+3F
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+230.0
+ 20
+30.0
+ 30
+0.0
+ 11
+295.0
+ 21
+30.0
+ 31
+0.0
+  0
+LINE
+  5
+40
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+230.0
+ 20
+25.0
+ 30
+0.0
+ 11
+295.0
+ 21
+25.0
+ 31
+0.0
+  0
+LINE
+  5
+41
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+230.0
+ 20
+20.0
+ 30
+0.0
+ 11
+295.0
+ 21
+20.0
+ 31
+0.0
+  0
+LINE
+  5
+42
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+230.0
+ 20
+15.0
+ 30
+0.0
+ 11
+295.0
+ 21
+15.0
+ 31
+0.0
+  0
+LINE
+  5
+43
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+230.0
+ 20
+10.0
+ 30
+0.0
+ 11
+295.0
+ 21
+10.0
+ 31
+0.0
+  0
+LINE
+  5
+44
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+237.0
+ 20
+60.0
+ 30
+0.0
+ 11
+237.0
+ 21
+35.0
+ 31
+0.0
+  0
+LINE
+  5
+45
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+247.0
+ 20
+60.0
+ 30
+0.0
+ 11
+247.0
+ 21
+5.0
+ 31
+0.0
+  0
+LINE
+  5
+46
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+270.0
+ 20
+60.0
+ 30
+0.0
+ 11
+270.0
+ 21
+5.0
+ 31
+0.0
+  0
+LINE
+  5
+47
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+285.0
+ 20
+60.0
+ 30
+0.0
+ 11
+285.0
+ 21
+5.0
+ 31
+0.0
+  0
+LINE
+  5
+48
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+295.0
+ 20
+60.0
+ 30
+0.0
+ 11
+295.0
+ 21
+5.0
+ 31
+0.0
+  0
+TEXT
+  5
+49
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+233.5
+ 20
+37.5
+ 30
+0.0
+ 40
+2.5
+  1
+Изм.
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+233.5
+ 21
+37.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+4A
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+242.0
+ 20
+37.5
+ 30
+0.0
+ 40
+2.5
+  1
+Лист
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+242.0
+ 21
+37.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+4B
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+258.5
+ 20
+37.5
+ 30
+0.0
+ 40
+2.5
+  1
+№ докум.
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+37.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+4C
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+277.5
+ 20
+37.5
+ 30
+0.0
+ 40
+2.5
+  1
+Подп.
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+37.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+4D
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+290.0
+ 20
+37.5
+ 30
+0.0
+ 40
+2.5
+  1
+Дата
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+37.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+4E
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+231.0
+ 20
+32.5
+ 30
+0.0
+ 40
+2.5
+  1
+Разраб.
+  7
+ГОСТ_А_75
+ 11
+231.0
+ 21
+32.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+4F
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+32.5
+ 30
+0.0
+ 40
+2.5
+  1
+Калаганский М.С.
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+RAZRAB_FIO
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+50
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+32.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+RAZRAB_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+51
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+32.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+RAZRAB_DATE
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+52
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+231.0
+ 20
+27.5
+ 30
+0.0
+ 40
+2.5
+  1
+Пров.
+  7
+ГОСТ_А_75
+ 11
+231.0
+ 21
+27.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+53
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+27.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+27.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+PROV_FIO
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+54
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+27.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+27.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+PROV_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+55
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+27.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+27.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+PROV_DATE
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+56
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+231.0
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+Т.контр.
+  7
+ГОСТ_А_75
+ 11
+231.0
+ 21
+22.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+57
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+TKONTR_FIO
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+58
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+TKONTR_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+59
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+TKONTR_DATE
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+5A
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+17.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+17.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+SVOB_FIO
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+5B
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+17.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+17.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+SVOB_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+5C
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+17.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+17.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+SVOB_DATE
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+5D
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+231.0
+ 20
+12.5
+ 30
+0.0
+ 40
+2.5
+  1
+Н.контр.
+  7
+ГОСТ_А_75
+ 11
+231.0
+ 21
+12.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+5E
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+12.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+IKONTR_FIO
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+5F
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+12.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+IKONTR_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+60
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+12.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+IKONTR_DATE
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+61
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+231.0
+ 20
+7.5
+ 30
+0.0
+ 40
+2.5
+  1
+Утв.
+  7
+ГОСТ_А_75
+ 11
+231.0
+ 21
+7.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+62
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+7.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+7.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+UTV_FIO
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+63
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+7.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+7.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+UTV_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+64
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+7.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+7.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+UTV_DATE
+ 70
+0
+ 74
+2
+  0
+LINE
+  5
+65
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+295.0
+ 20
+45.0
+ 30
+0.0
+ 11
+415.0
+ 21
+45.0
+ 31
+0.0
+  0
+ATTDEF
+  5
+66
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+355.0
+ 20
+52.5
+ 30
+0.0
+ 40
+7.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+355.0
+ 21
+52.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+OBOZN
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+67
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+330.0
+ 20
+32.5
+ 30
+0.0
+ 40
+7.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+330.0
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+NAIM
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+68
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+330.0
+ 20
+23.5
+ 30
+0.0
+ 40
+7.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+330.0
+ 21
+23.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+NAIM2
+ 70
+0
+ 74
+2
+  0
+LINE
+  5
+69
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+295.0
+ 20
+20.0
+ 30
+0.0
+ 11
+415.0
+ 21
+20.0
+ 31
+0.0
+  0
+LINE
+  5
+6A
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+365.0
+ 20
+45.0
+ 30
+0.0
+ 11
+365.0
+ 21
+5.0
+ 31
+0.0
+  0
+LINE
+  5
+6B
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+365.0
+ 20
+40.0
+ 30
+0.0
+ 11
+415.0
+ 21
+40.0
+ 31
+0.0
+  0
+LINE
+  5
+6C
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+365.0
+ 20
+25.0
+ 30
+0.0
+ 11
+415.0
+ 21
+25.0
+ 31
+0.0
+  0
+LINE
+  5
+6D
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+380.0
+ 20
+45.0
+ 30
+0.0
+ 11
+380.0
+ 21
+25.0
+ 31
+0.0
+  0
+LINE
+  5
+6E
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+397.0
+ 20
+45.0
+ 30
+0.0
+ 11
+397.0
+ 21
+25.0
+ 31
+0.0
+  0
+LINE
+  5
+6F
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+385.0
+ 20
+25.0
+ 30
+0.0
+ 11
+385.0
+ 21
+20.0
+ 31
+0.0
+  0
+TEXT
+  5
+70
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+372.5
+ 20
+42.5
+ 30
+0.0
+ 40
+2.5
+  1
+Лит.
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+372.5
+ 21
+42.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+71
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+388.5
+ 20
+42.5
+ 30
+0.0
+ 40
+2.5
+  1
+Масса
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+388.5
+ 21
+42.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+72
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+406.0
+ 20
+42.5
+ 30
+0.0
+ 40
+2.5
+  1
+Масштаб
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+406.0
+ 21
+42.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+73
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+370.0
+ 20
+40.0
+ 30
+0.0
+ 11
+370.0
+ 21
+25.0
+ 31
+0.0
+  0
+LINE
+  5
+74
+330
+33
+100
+AcDbEntity
+  8
+Рамка_тонкая
+100
+AcDbLine
+ 10
+375.0
+ 20
+40.0
+ 30
+0.0
+ 11
+375.0
+ 21
+25.0
+ 31
+0.0
+  0
+ATTDEF
+  5
+75
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+367.5
+ 20
+32.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+367.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+LIT1
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+76
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+372.5
+ 20
+32.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+372.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+LIT2
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+77
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+377.5
+ 20
+32.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+377.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+LIT3
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+78
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+388.5
+ 20
+32.5
+ 30
+0.0
+ 40
+5.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+388.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+MASS
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+79
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+406.0
+ 20
+32.5
+ 30
+0.0
+ 40
+5.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+406.0
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+MASHT
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+7A
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+366.5
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+Лист
+  7
+ГОСТ_А_75
+ 11
+366.5
+ 21
+22.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+7B
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+380.0
+ 20
+22.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+380.0
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+LIST
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+7C
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+386.5
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+Листов
+  7
+ГОСТ_А_75
+ 11
+386.5
+ 21
+22.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+7D
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+407.5
+ 20
+22.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+407.5
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+LISTOV
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+7E
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+330.0
+ 20
+12.5
+ 30
+0.0
+ 40
+5.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+330.0
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+MAT
+ 70
+0
+ 74
+2
+  0
+ATTDEF
+  5
+7F
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+390.0
+ 20
+12.5
+ 30
+0.0
+ 40
+5.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+390.0
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+ORG
+ 70
+0
+ 74
+2
+  0
+LWPOLYLINE
+  5
+80
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+20.0
+ 20
+278.0
+ 10
+90.0
+ 20
+278.0
+ 10
+90.0
+ 20
+292.0
+ 10
+20.0
+ 20
+292.0
+  0
+ATTDEF
+  5
+81
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+55.0
+ 20
+285.0
+ 30
+0.0
+ 40
+5.0
+  1
+
+ 50
+180.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+55.0
+ 21
+285.0
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+OBOZN26
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+82
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+300.0
+ 20
+2.5
+ 30
+0.0
+ 40
+2.5
+  1
+Копировал
+  7
+ГОСТ_А_75
+ 11
+300.0
+ 21
+2.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+83
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+337.0
+ 20
+2.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+337.0
+ 21
+2.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+KOPIROVAL
+ 70
+0
+ 74
+2
+  0
+TEXT
+  5
+84
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+370.0
+ 20
+2.5
+ 30
+0.0
+ 40
+2.5
+  1
+Формат
+  7
+ГОСТ_А_75
+ 11
+370.0
+ 21
+2.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+85
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+395.0
+ 20
+2.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+395.0
+ 21
+2.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+FORMAT
+ 70
+0
+ 74
+2
+  0
+LINE
+  5
+86
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+8.0
+ 20
+5.0
+ 30
+0.0
+ 11
+8.0
+ 21
+150.0
+ 31
+0.0
+  0
+LINE
+  5
+87
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+13.0
+ 20
+5.0
+ 30
+0.0
+ 11
+13.0
+ 21
+150.0
+ 31
+0.0
+  0
+LINE
+  5
+88
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+8.0
+ 20
+5.0
+ 30
+0.0
+ 11
+20.0
+ 21
+5.0
+ 31
+0.0
+  0
+LINE
+  5
+89
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+8.0
+ 20
+30.0
+ 30
+0.0
+ 11
+20.0
+ 21
+30.0
+ 31
+0.0
+  0
+TEXT
+  5
+8A
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+10.5
+ 20
+17.5
+ 30
+0.0
+ 40
+2.5
+  1
+Инв. № подл.
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+10.5
+ 21
+17.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+8B
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+17.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+17.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+INV_PODL
+ 70
+0
+ 74
+2
+  0
+LINE
+  5
+8C
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+8.0
+ 20
+65.0
+ 30
+0.0
+ 11
+20.0
+ 21
+65.0
+ 31
+0.0
+  0
+TEXT
+  5
+8D
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+10.5
+ 20
+47.5
+ 30
+0.0
+ 40
+2.5
+  1
+Подп. и дата
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+10.5
+ 21
+47.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+8E
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+47.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+47.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+PODP_PODL
+ 70
+0
+ 74
+2
+  0
+LINE
+  5
+8F
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+8.0
+ 20
+90.0
+ 30
+0.0
+ 11
+20.0
+ 21
+90.0
+ 31
+0.0
+  0
+TEXT
+  5
+90
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+10.5
+ 20
+77.5
+ 30
+0.0
+ 40
+2.5
+  1
+Взам. инв. №
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+10.5
+ 21
+77.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+91
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+77.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+77.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+VZAM_INV
+ 70
+0
+ 74
+2
+  0
+LINE
+  5
+92
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+8.0
+ 20
+115.0
+ 30
+0.0
+ 11
+20.0
+ 21
+115.0
+ 31
+0.0
+  0
+TEXT
+  5
+93
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+10.5
+ 20
+102.5
+ 30
+0.0
+ 40
+2.5
+  1
+Инв. № дубл.
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+10.5
+ 21
+102.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+94
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+102.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+102.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+INV_DUBL
+ 70
+0
+ 74
+2
+  0
+LINE
+  5
+95
+330
+33
+100
+AcDbEntity
+  8
+Рамка
+100
+AcDbLine
+ 10
+8.0
+ 20
+150.0
+ 30
+0.0
+ 11
+20.0
+ 21
+150.0
+ 31
+0.0
+  0
+TEXT
+  5
+96
+330
+33
+100
+AcDbEntity
+  8
+Надписи
+100
+AcDbText
+ 10
+10.5
+ 20
+132.5
+ 30
+0.0
+ 40
+2.5
+  1
+Подп. и дата
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+10.5
+ 21
+132.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ATTDEF
+  5
+97
+330
+33
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+132.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+132.5
+ 31
+0.0
+100
+AcDbAttributeDefinition
+  3
+
+  2
+PODP_DUBL
+ 70
+0
+ 74
+2
+  0
+ENDBLK
+  5
+35
+330
+33
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C6
+330
+1C5
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D1
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D1
+  1
+
+  0
+LINE
+  5
+1C8
+330
+1C5
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+25.0
+ 20
+169.2
+ 30
+0.0
+ 11
+25.0
+ 21
+160.0
+ 31
+0.0
+  0
+LINE
+  5
+1C9
+330
+1C5
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+97.0
+ 20
+169.2
+ 30
+0.0
+ 11
+97.0
+ 21
+160.0
+ 31
+0.0
+  0
+INSERT
+  5
+1CE
+330
+1C5
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbBlockReference
+  2
+_CLOSEDFILLED
+ 10
+25.0
+ 20
+162.0
+ 30
+0.0
+ 41
+3.0
+ 42
+3.0
+ 50
+180.0
+  0
+INSERT
+  5
+1D0
+330
+1C5
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbBlockReference
+  2
+_CLOSEDFILLED
+ 10
+97.0
+ 20
+162.0
+ 30
+0.0
+ 41
+3.0
+ 42
+3.0
+  0
+LINE
+  5
+1D2
+330
+1C5
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+28.0
+ 20
+162.0
+ 30
+0.0
+ 11
+94.0
+ 21
+162.0
+ 31
+0.0
+  0
+MTEXT
+  5
+1D3
+330
+1C5
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbMText
+ 10
+61.0
+ 20
+164.55
+ 30
+0.0
+ 40
+3.5
+ 71
+5
+  1
+180
+  7
+ГОСТ_А_75
+  0
+POINT
+  5
+1D4
+330
+1C5
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+25.0
+ 20
+162.0
+ 30
+0.0
+  0
+POINT
+  5
+1D5
+330
+1C5
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+25.0
+ 20
+170.0
+ 30
+0.0
+  0
+POINT
+  5
+1D6
+330
+1C5
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+97.0
+ 20
+170.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+1C7
+330
+1C5
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1CB
+330
+1CA
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDFILLED
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDFILLED
+  1
+
+  0
+SOLID
+  5
+1CD
+330
+1CA
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbTrace
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 30
+0.0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
+ 12
+-1.0
+ 22
+-0.16439898372402537
+ 32
+0.0
+ 13
+-1.0
+ 23
+-0.16439898372402537
+ 33
+0.0
+  0
+ENDBLK
+  5
+1CC
+330
+1CA
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1D9
+330
+1D8
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D2
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D2
+  1
+
+  0
+LINE
+  5
+1DB
+330
+1D8
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+97.0
+ 20
+169.2
+ 30
+0.0
+ 11
+97.0
+ 21
+160.0
+ 31
+0.0
+  0
+LINE
+  5
+1DC
+330
+1D8
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+157.0
+ 20
+169.2
+ 30
+0.0
+ 11
+157.0
+ 21
+160.0
+ 31
+0.0
+  0
+INSERT
+  5
+1DD
+330
+1D8
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbBlockReference
+  2
+_CLOSEDFILLED
+ 10
+97.0
+ 20
+162.0
+ 30
+0.0
+ 41
+3.0
+ 42
+3.0
+ 50
+180.0
+  0
+INSERT
+  5
+1DF
+330
+1D8
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbBlockReference
+  2
+_CLOSEDFILLED
+ 10
+157.0
+ 20
+162.0
+ 30
+0.0
+ 41
+3.0
+ 42
+3.0
+  0
+LINE
+  5
+1E1
+330
+1D8
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+100.0
+ 20
+162.0
+ 30
+0.0
+ 11
+154.0
+ 21
+162.0
+ 31
+0.0
+  0
+MTEXT
+  5
+1E2
+330
+1D8
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbMText
+ 10
+127.0
+ 20
+164.55
+ 30
+0.0
+ 40
+3.5
+ 71
+5
+  1
+150
+  7
+ГОСТ_А_75
+  0
+POINT
+  5
+1E3
+330
+1D8
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+97.0
+ 20
+162.0
+ 30
+0.0
+  0
+POINT
+  5
+1E4
+330
+1D8
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+97.0
+ 20
+170.0
+ 30
+0.0
+  0
+POINT
+  5
+1E5
+330
+1D8
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+157.0
+ 20
+170.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+1DA
+330
+1D8
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1E8
+330
+1E7
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D3
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D3
+  1
+
+  0
+LINE
+  5
+1EA
+330
+1E7
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+157.0
+ 20
+169.2
+ 30
+0.0
+ 11
+157.0
+ 21
+160.0
+ 31
+0.0
+  0
+LINE
+  5
+1EB
+330
+1E7
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+225.0
+ 20
+169.2
+ 30
+0.0
+ 11
+225.0
+ 21
+160.0
+ 31
+0.0
+  0
+INSERT
+  5
+1EC
+330
+1E7
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbBlockReference
+  2
+_CLOSEDFILLED
+ 10
+157.0
+ 20
+162.0
+ 30
+0.0
+ 41
+3.0
+ 42
+3.0
+ 50
+180.0
+  0
+INSERT
+  5
+1EE
+330
+1E7
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbBlockReference
+  2
+_CLOSEDFILLED
+ 10
+225.0
+ 20
+162.0
+ 30
+0.0
+ 41
+3.0
+ 42
+3.0
+  0
+LINE
+  5
+1F0
+330
+1E7
+100
+AcDbEntity
+  8
+0
+ 62
+7
+370
+25
+100
+AcDbLine
+ 10
+160.0
+ 20
+162.0
+ 30
+0.0
+ 11
+222.0
+ 21
+162.0
+ 31
+0.0
+  0
+MTEXT
+  5
+1F1
+330
+1E7
+100
+AcDbEntity
+  8
+0
+ 62
+7
+100
+AcDbMText
+ 10
+191.0
+ 20
+164.55
+ 30
+0.0
+ 40
+3.5
+ 71
+5
+  1
+170
+  7
+ГОСТ_А_75
+  0
+POINT
+  5
+1F2
+330
+1E7
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+157.0
+ 20
+162.0
+ 30
+0.0
+  0
+POINT
+  5
+1F3
+330
+1E7
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+157.0
+ 20
+170.0
+ 30
+0.0
+  0
+POINT
+  5
+1F4
+330
+1E7
+100
+AcDbEntity
+  8
+Defpoints
+100
+AcDbPoint
+ 10
+225.0
+ 20
+170.0
+ 30
+0.0
+  0
+ENDBLK
+  5
+1E9
+330
+1E7
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+INSERT
+  5
+98
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+ 66
+1
+  2
+ЛИСТ_A3_FORM1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  0
+ATTRIB
+  5
+9A
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+32.5
+ 30
+0.0
+ 40
+2.5
+  1
+Калаганский М.С.
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+RAZRAB_FIO
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+9B
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+32.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+RAZRAB_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+9C
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+32.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+RAZRAB_DATE
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+9D
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+27.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+27.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+PROV_FIO
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+9E
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+27.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+27.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+PROV_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+9F
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+27.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+27.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+PROV_DATE
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A0
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+TKONTR_FIO
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+TKONTR_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+22.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+TKONTR_DATE
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A3
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+17.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+17.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+SVOB_FIO
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A4
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+17.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+17.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+SVOB_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A5
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+17.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+17.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+SVOB_DATE
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A6
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+12.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+IKONTR_FIO
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A7
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+12.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+IKONTR_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A8
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+12.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+IKONTR_DATE
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+A9
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+258.5
+ 20
+7.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+258.5
+ 21
+7.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+UTV_FIO
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+AA
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+277.5
+ 20
+7.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+277.5
+ 21
+7.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+UTV_SIGN
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+AB
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+290.0
+ 20
+7.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+290.0
+ 21
+7.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+UTV_DATE
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+AC
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+355.0
+ 20
+52.5
+ 30
+0.0
+ 40
+7.0
+  1
+СТД.110001.000 СБ
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+355.0
+ 21
+52.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+OBOZN
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+AD
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+330.0
+ 20
+37.75
+ 30
+0.0
+ 40
+7.0
+  1
+Кассета
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+330.0
+ 21
+37.75
+ 31
+0.0
+100
+AcDbAttribute
+  2
+NAIM
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+AE
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+330.0
+ 20
+27.25
+ 30
+0.0
+ 40
+7.0
+  1
+всаса DN100
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+330.0
+ 21
+27.25
+ 31
+0.0
+100
+AcDbAttribute
+  2
+NAIM2
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+AF
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+367.5
+ 20
+32.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+367.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+LIT1
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B0
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+372.5
+ 20
+32.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+372.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+LIT2
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B1
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+377.5
+ 20
+32.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+377.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+LIT3
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B2
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+388.5
+ 20
+32.5
+ 30
+0.0
+ 40
+5.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+388.5
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+MASS
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B3
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+406.0
+ 20
+32.5
+ 30
+0.0
+ 40
+5.0
+  1
+1:2,5
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+406.0
+ 21
+32.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+MASHT
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B4
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+380.0
+ 20
+22.5
+ 30
+0.0
+ 40
+3.5
+  1
+1
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+380.0
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+LIST
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B5
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+407.5
+ 20
+22.5
+ 30
+0.0
+ 40
+3.5
+  1
+1
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+407.5
+ 21
+22.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+LISTOV
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B6
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+330.0
+ 20
+12.5
+ 30
+0.0
+ 40
+5.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+330.0
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+MAT
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B7
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+390.0
+ 20
+12.5
+ 30
+0.0
+ 40
+5.0
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+390.0
+ 21
+12.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+ORG
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B8
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+55.0
+ 20
+285.0
+ 30
+0.0
+ 40
+5.0
+  1
+СТД.110001.000 СБ
+ 50
+180.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+55.0
+ 21
+285.0
+ 31
+0.0
+100
+AcDbAttribute
+  2
+OBOZN26
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+B9
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+337.0
+ 20
+2.5
+ 30
+0.0
+ 40
+2.5
+  1
+
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+337.0
+ 21
+2.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+KOPIROVAL
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+BA
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+395.0
+ 20
+2.5
+ 30
+0.0
+ 40
+2.5
+  1
+А3
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+395.0
+ 21
+2.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+FORMAT
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+17.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+17.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+INV_PODL
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+BC
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+47.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+47.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+PODP_PODL
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+BD
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+77.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+77.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+VZAM_INV
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+BE
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+102.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+102.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+INV_DUBL
+ 70
+0
+ 74
+2
+  0
+ATTRIB
+  5
+BF
+330
+17
+100
+AcDbEntity
+  8
+Данные
+100
+AcDbText
+ 10
+16.5
+ 20
+132.5
+ 30
+0.0
+ 40
+3.5
+  1
+
+ 50
+90.0
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+16.5
+ 21
+132.5
+ 31
+0.0
+100
+AcDbAttribute
+  2
+PODP_DUBL
+ 70
+0
+ 74
+2
+  0
+SEQEND
+  5
+99
+330
+98
+100
+AcDbEntity
+  8
+0
+  0
+LWPOLYLINE
+  5
+C9
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+170.0
+ 10
+215.4
+ 20
+171.10317186399976
+ 10
+215.4
+ 20
+174.35736981229357
+ 10
+215.4
+ 20
+179.59941477140669
+ 10
+215.4
+ 20
+186.56644871821572
+ 10
+215.4
+ 20
+194.90911547882743
+ 10
+215.4
+ 20
+204.20907890592215
+ 10
+215.4
+ 20
+214.0
+ 10
+215.4
+ 20
+223.79092109407785
+ 10
+215.4
+ 20
+233.09088452117254
+ 10
+215.4
+ 20
+241.43355128178428
+ 10
+215.4
+ 20
+248.40058522859331
+ 10
+215.4
+ 20
+253.64263018770646
+ 10
+215.4
+ 20
+256.89682813600024
+ 10
+215.4
+ 20
+258.0
+  0
+LINE
+  5
+CA
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+225.0
+ 20
+258.0
+ 30
+0.0
+ 11
+215.4
+ 21
+258.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+170.0
+ 10
+225.0
+ 20
+171.10317186399976
+ 10
+225.0
+ 20
+174.35736981229357
+ 10
+225.0
+ 20
+179.59941477140669
+ 10
+225.0
+ 20
+186.56644871821572
+ 10
+225.0
+ 20
+194.90911547882743
+ 10
+225.0
+ 20
+204.20907890592215
+ 10
+225.0
+ 20
+214.0
+ 10
+225.0
+ 20
+223.79092109407785
+ 10
+225.0
+ 20
+233.09088452117254
+ 10
+225.0
+ 20
+241.43355128178428
+ 10
+225.0
+ 20
+248.40058522859331
+ 10
+225.0
+ 20
+253.64263018770646
+ 10
+225.0
+ 20
+256.89682813600024
+ 10
+225.0
+ 20
+258.0
+  0
+LWPOLYLINE
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+258.0
+ 10
+34.6
+ 20
+256.89682813600024
+ 10
+34.6
+ 20
+253.64263018770646
+ 10
+34.6
+ 20
+248.40058522859331
+ 10
+34.6
+ 20
+241.43355128178428
+ 10
+34.6
+ 20
+233.09088452117257
+ 10
+34.6
+ 20
+223.79092109407785
+ 10
+34.6
+ 20
+214.0
+ 10
+34.6
+ 20
+204.20907890592215
+ 10
+34.6
+ 20
+194.90911547882746
+ 10
+34.6
+ 20
+186.56644871821572
+ 10
+34.6
+ 20
+179.59941477140669
+ 10
+34.6
+ 20
+174.35736981229357
+ 10
+34.6
+ 20
+171.10317186399976
+ 10
+34.6
+ 20
+170.0
+  0
+LINE
+  5
+CD
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+25.0
+ 20
+170.0
+ 30
+0.0
+ 11
+34.6
+ 21
+170.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+CE
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+258.0
+ 10
+25.0
+ 20
+256.89682813600024
+ 10
+25.0
+ 20
+253.64263018770646
+ 10
+25.0
+ 20
+248.40058522859331
+ 10
+25.0
+ 20
+241.43355128178428
+ 10
+25.0
+ 20
+233.09088452117257
+ 10
+25.0
+ 20
+223.79092109407785
+ 10
+25.0
+ 20
+214.0
+ 10
+25.0
+ 20
+204.20907890592215
+ 10
+25.0
+ 20
+194.90911547882746
+ 10
+25.0
+ 20
+186.56644871821572
+ 10
+25.0
+ 20
+179.59941477140669
+ 10
+25.0
+ 20
+174.35736981229357
+ 10
+25.0
+ 20
+171.10317186399976
+ 10
+25.0
+ 20
+170.0
+  0
+LINE
+  5
+CF
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+215.4
+ 20
+236.8
+ 30
+0.0
+ 11
+34.6
+ 21
+236.8
+ 31
+0.0
+  0
+LINE
+  5
+D0
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+154.20000000000002
+ 20
+236.8
+ 30
+0.0
+ 11
+154.20000000000002
+ 21
+248.1969699288215
+ 31
+0.0
+  0
+CIRCLE
+  5
+D1
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbCircle
+ 10
+157.0
+ 20
+268.0
+ 30
+0.0
+ 40
+20.0
+  0
+LINE
+  5
+D2
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+109.0
+ 20
+202.0
+ 30
+0.0
+ 11
+109.0
+ 21
+226.0
+ 31
+0.0
+  0
+LINE
+  5
+D3
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+85.0
+ 20
+202.0
+ 30
+0.0
+ 11
+85.0
+ 21
+226.0
+ 31
+0.0
+  0
+LINE
+  5
+D4
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+109.0
+ 20
+202.0
+ 30
+0.0
+ 11
+85.0
+ 21
+202.0
+ 31
+0.0
+  0
+LINE
+  5
+D5
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+109.0
+ 20
+226.0
+ 30
+0.0
+ 11
+85.0
+ 21
+226.0
+ 31
+0.0
+  0
+LINE
+  5
+D6
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+225.0
+ 20
+170.0
+ 30
+0.0
+ 11
+215.4
+ 21
+170.0
+ 31
+0.0
+  0
+LINE
+  5
+D7
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+25.0
+ 20
+258.0
+ 30
+0.0
+ 11
+34.6
+ 21
+258.0
+ 31
+0.0
+  0
+LINE
+  5
+D8
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+215.4
+ 20
+191.2
+ 30
+0.0
+ 11
+34.6
+ 21
+191.2
+ 31
+0.0
+  0
+LINE
+  5
+D9
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+159.8
+ 20
+236.8
+ 30
+0.0
+ 11
+159.8
+ 21
+248.1969699288215
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+DA
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+258.0
+ 10
+215.4
+ 20
+256.89682813600024
+ 10
+215.4
+ 20
+253.64263018770646
+ 10
+215.4
+ 20
+248.40058522859331
+ 10
+215.4
+ 20
+241.43355128178428
+ 10
+215.4
+ 20
+233.09088452117257
+ 10
+215.4
+ 20
+223.79092109407785
+ 10
+215.4
+ 20
+214.0
+ 10
+215.4
+ 20
+204.20907890592215
+ 10
+215.4
+ 20
+194.90911547882743
+ 10
+215.4
+ 20
+186.56644871821572
+ 10
+215.4
+ 20
+179.59941477140669
+ 10
+215.4
+ 20
+174.35736981229357
+ 10
+215.4
+ 20
+171.10317186399976
+ 10
+215.4
+ 20
+170.0
+  0
+LWPOLYLINE
+  5
+DB
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+258.0
+ 10
+225.0
+ 20
+256.89682813600024
+ 10
+225.0
+ 20
+253.64263018770646
+ 10
+225.0
+ 20
+248.40058522859331
+ 10
+225.0
+ 20
+241.43355128178428
+ 10
+225.0
+ 20
+233.09088452117257
+ 10
+225.0
+ 20
+223.79092109407785
+ 10
+225.0
+ 20
+214.0
+ 10
+225.0
+ 20
+204.20907890592215
+ 10
+225.0
+ 20
+194.90911547882743
+ 10
+225.0
+ 20
+186.56644871821572
+ 10
+225.0
+ 20
+179.59941477140669
+ 10
+225.0
+ 20
+174.35736981229357
+ 10
+225.0
+ 20
+171.10317186399976
+ 10
+225.0
+ 20
+170.0
+  0
+LWPOLYLINE
+  5
+DC
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+203.8233964348568
+ 10
+215.4
+ 20
+203.73313691871135
+ 10
+215.4
+ 20
+203.4668843593055
+ 10
+215.4
+ 20
+203.0379897717417
+ 10
+215.4
+ 20
+202.46795972154823
+ 10
+215.4
+ 20
+201.78537789568
+ 10
+215.4
+ 20
+201.02447179709952
+ 10
+215.4
+ 20
+200.2233964348568
+ 10
+215.4
+ 20
+199.42232107261407
+ 10
+215.4
+ 20
+198.6614149740336
+ 10
+215.4
+ 20
+197.97883314816536
+ 10
+215.4
+ 20
+197.40880309797188
+ 10
+215.4
+ 20
+196.97990851040808
+ 10
+215.4
+ 20
+196.71365595100224
+ 10
+215.4
+ 20
+196.6233964348568
+  0
+LWPOLYLINE
+  5
+DD
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+196.6233964348568
+ 10
+215.4
+ 20
+196.71365595100224
+ 10
+215.4
+ 20
+196.97990851040808
+ 10
+215.4
+ 20
+197.40880309797188
+ 10
+215.4
+ 20
+197.97883314816536
+ 10
+215.4
+ 20
+198.6614149740336
+ 10
+215.4
+ 20
+199.42232107261407
+ 10
+215.4
+ 20
+200.2233964348568
+ 10
+215.4
+ 20
+201.02447179709952
+ 10
+215.4
+ 20
+201.78537789568
+ 10
+215.4
+ 20
+202.46795972154823
+ 10
+215.4
+ 20
+203.0379897717417
+ 10
+215.4
+ 20
+203.4668843593055
+ 10
+215.4
+ 20
+203.73313691871135
+ 10
+215.4
+ 20
+203.8233964348568
+  0
+LWPOLYLINE
+  5
+DE
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+184.34033682959367
+ 10
+215.4
+ 20
+184.25007731344823
+ 10
+215.4
+ 20
+183.98382475404236
+ 10
+215.4
+ 20
+183.55493016647856
+ 10
+215.4
+ 20
+182.9849001162851
+ 10
+215.4
+ 20
+182.30231829041685
+ 10
+215.4
+ 20
+181.5414121918364
+ 10
+215.4
+ 20
+180.74033682959367
+ 10
+215.4
+ 20
+179.93926146735095
+ 10
+215.4
+ 20
+179.17835536877047
+ 10
+215.4
+ 20
+178.4957735429022
+ 10
+215.4
+ 20
+177.92574349270876
+ 10
+215.4
+ 20
+177.49684890514496
+ 10
+215.4
+ 20
+177.23059634573912
+ 10
+215.4
+ 20
+177.14033682959365
+  0
+LWPOLYLINE
+  5
+DF
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+177.14033682959365
+ 10
+215.4
+ 20
+177.23059634573912
+ 10
+215.4
+ 20
+177.49684890514496
+ 10
+215.4
+ 20
+177.92574349270876
+ 10
+215.4
+ 20
+178.4957735429022
+ 10
+215.4
+ 20
+179.17835536877047
+ 10
+215.4
+ 20
+179.93926146735095
+ 10
+215.4
+ 20
+180.74033682959367
+ 10
+215.4
+ 20
+181.5414121918364
+ 10
+215.4
+ 20
+182.30231829041685
+ 10
+215.4
+ 20
+182.9849001162851
+ 10
+215.4
+ 20
+183.55493016647856
+ 10
+215.4
+ 20
+183.98382475404236
+ 10
+215.4
+ 20
+184.25007731344823
+ 10
+215.4
+ 20
+184.34033682959367
+  0
+LWPOLYLINE
+  5
+E0
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+231.37660356514326
+ 10
+215.4
+ 20
+231.28634404899782
+ 10
+215.4
+ 20
+231.02009148959195
+ 10
+215.4
+ 20
+230.59119690202814
+ 10
+215.4
+ 20
+230.0211668518347
+ 10
+215.4
+ 20
+229.33858502596644
+ 10
+215.4
+ 20
+228.577678927386
+ 10
+215.4
+ 20
+227.77660356514326
+ 10
+215.4
+ 20
+226.97552820290053
+ 10
+215.4
+ 20
+226.21462210432006
+ 10
+215.4
+ 20
+225.5320402784518
+ 10
+215.4
+ 20
+224.96201022825835
+ 10
+215.4
+ 20
+224.53311564069455
+ 10
+215.4
+ 20
+224.2668630812887
+ 10
+215.4
+ 20
+224.17660356514324
+  0
+LWPOLYLINE
+  5
+E1
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+224.17660356514324
+ 10
+215.4
+ 20
+224.2668630812887
+ 10
+215.4
+ 20
+224.53311564069455
+ 10
+215.4
+ 20
+224.96201022825835
+ 10
+215.4
+ 20
+225.5320402784518
+ 10
+215.4
+ 20
+226.21462210432006
+ 10
+215.4
+ 20
+226.97552820290053
+ 10
+215.4
+ 20
+227.77660356514326
+ 10
+215.4
+ 20
+228.577678927386
+ 10
+215.4
+ 20
+229.33858502596644
+ 10
+215.4
+ 20
+230.0211668518347
+ 10
+215.4
+ 20
+230.59119690202814
+ 10
+215.4
+ 20
+231.02009148959195
+ 10
+215.4
+ 20
+231.28634404899782
+ 10
+215.4
+ 20
+231.37660356514326
+  0
+LWPOLYLINE
+  5
+E2
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+250.85966317040635
+ 10
+215.4
+ 20
+250.76940365426088
+ 10
+215.4
+ 20
+250.50315109485507
+ 10
+215.4
+ 20
+250.07425650729124
+ 10
+215.4
+ 20
+249.5042264570978
+ 10
+215.4
+ 20
+248.82164463122956
+ 10
+215.4
+ 20
+248.06073853264905
+ 10
+215.4
+ 20
+247.25966317040633
+ 10
+215.4
+ 20
+246.4585878081636
+ 10
+215.4
+ 20
+245.69768170958315
+ 10
+215.4
+ 20
+245.01509988371492
+ 10
+215.4
+ 20
+244.44506983352144
+ 10
+215.4
+ 20
+244.01617524595764
+ 10
+215.4
+ 20
+243.74992268655177
+ 10
+215.4
+ 20
+243.65966317040636
+  0
+LWPOLYLINE
+  5
+E3
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+243.65966317040636
+ 10
+215.4
+ 20
+243.74992268655177
+ 10
+215.4
+ 20
+244.01617524595764
+ 10
+215.4
+ 20
+244.44506983352144
+ 10
+215.4
+ 20
+245.01509988371492
+ 10
+215.4
+ 20
+245.69768170958315
+ 10
+215.4
+ 20
+246.4585878081636
+ 10
+215.4
+ 20
+247.25966317040633
+ 10
+215.4
+ 20
+248.06073853264905
+ 10
+215.4
+ 20
+248.82164463122956
+ 10
+215.4
+ 20
+249.5042264570978
+ 10
+215.4
+ 20
+250.07425650729124
+ 10
+215.4
+ 20
+250.50315109485507
+ 10
+215.4
+ 20
+250.76940365426088
+ 10
+215.4
+ 20
+250.85966317040635
+  0
+LWPOLYLINE
+  5
+E4
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+203.82339643485676
+ 10
+215.4
+ 20
+203.7331369187113
+ 10
+215.4
+ 20
+203.46688435930545
+ 10
+215.4
+ 20
+203.03798977174165
+ 10
+215.4
+ 20
+202.4679597215482
+ 10
+215.4
+ 20
+201.78537789567994
+ 10
+215.4
+ 20
+201.02447179709947
+ 10
+215.4
+ 20
+200.22339643485674
+ 10
+215.4
+ 20
+199.422321072614
+ 10
+215.4
+ 20
+198.66141497403356
+ 10
+215.4
+ 20
+197.9788331481653
+ 10
+215.4
+ 20
+197.40880309797186
+ 10
+215.4
+ 20
+196.97990851040805
+ 10
+215.4
+ 20
+196.71365595100218
+ 10
+215.4
+ 20
+196.62339643485674
+  0
+LWPOLYLINE
+  5
+E5
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+196.62339643485674
+ 10
+215.4
+ 20
+196.71365595100218
+ 10
+215.4
+ 20
+196.97990851040805
+ 10
+215.4
+ 20
+197.40880309797186
+ 10
+215.4
+ 20
+197.9788331481653
+ 10
+215.4
+ 20
+198.66141497403356
+ 10
+215.4
+ 20
+199.422321072614
+ 10
+215.4
+ 20
+200.22339643485674
+ 10
+215.4
+ 20
+201.02447179709947
+ 10
+215.4
+ 20
+201.78537789567994
+ 10
+215.4
+ 20
+202.4679597215482
+ 10
+215.4
+ 20
+203.03798977174165
+ 10
+215.4
+ 20
+203.46688435930545
+ 10
+215.4
+ 20
+203.7331369187113
+ 10
+215.4
+ 20
+203.82339643485676
+  0
+LWPOLYLINE
+  5
+E6
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+203.8233964348568
+ 10
+225.0
+ 20
+203.73313691871135
+ 10
+225.0
+ 20
+203.4668843593055
+ 10
+225.0
+ 20
+203.0379897717417
+ 10
+225.0
+ 20
+202.46795972154823
+ 10
+225.0
+ 20
+201.78537789568
+ 10
+225.0
+ 20
+201.02447179709952
+ 10
+225.0
+ 20
+200.2233964348568
+ 10
+225.0
+ 20
+199.42232107261407
+ 10
+225.0
+ 20
+198.6614149740336
+ 10
+225.0
+ 20
+197.97883314816536
+ 10
+225.0
+ 20
+197.40880309797188
+ 10
+225.0
+ 20
+196.97990851040808
+ 10
+225.0
+ 20
+196.71365595100224
+ 10
+225.0
+ 20
+196.6233964348568
+  0
+LWPOLYLINE
+  5
+E7
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+196.6233964348568
+ 10
+225.0
+ 20
+196.71365595100224
+ 10
+225.0
+ 20
+196.97990851040808
+ 10
+225.0
+ 20
+197.40880309797188
+ 10
+225.0
+ 20
+197.97883314816536
+ 10
+225.0
+ 20
+198.6614149740336
+ 10
+225.0
+ 20
+199.42232107261407
+ 10
+225.0
+ 20
+200.2233964348568
+ 10
+225.0
+ 20
+201.02447179709952
+ 10
+225.0
+ 20
+201.78537789568
+ 10
+225.0
+ 20
+202.46795972154823
+ 10
+225.0
+ 20
+203.0379897717417
+ 10
+225.0
+ 20
+203.4668843593055
+ 10
+225.0
+ 20
+203.73313691871135
+ 10
+225.0
+ 20
+203.8233964348568
+  0
+LWPOLYLINE
+  5
+E8
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+184.34033682959367
+ 10
+225.0
+ 20
+184.25007731344823
+ 10
+225.0
+ 20
+183.98382475404236
+ 10
+225.0
+ 20
+183.55493016647856
+ 10
+225.0
+ 20
+182.9849001162851
+ 10
+225.0
+ 20
+182.30231829041685
+ 10
+225.0
+ 20
+181.5414121918364
+ 10
+225.0
+ 20
+180.74033682959367
+ 10
+225.0
+ 20
+179.93926146735095
+ 10
+225.0
+ 20
+179.17835536877047
+ 10
+225.0
+ 20
+178.4957735429022
+ 10
+225.0
+ 20
+177.92574349270876
+ 10
+225.0
+ 20
+177.49684890514496
+ 10
+225.0
+ 20
+177.23059634573912
+ 10
+225.0
+ 20
+177.14033682959365
+  0
+LWPOLYLINE
+  5
+E9
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+177.14033682959365
+ 10
+225.0
+ 20
+177.23059634573912
+ 10
+225.0
+ 20
+177.49684890514496
+ 10
+225.0
+ 20
+177.92574349270876
+ 10
+225.0
+ 20
+178.4957735429022
+ 10
+225.0
+ 20
+179.17835536877047
+ 10
+225.0
+ 20
+179.93926146735095
+ 10
+225.0
+ 20
+180.74033682959367
+ 10
+225.0
+ 20
+181.5414121918364
+ 10
+225.0
+ 20
+182.30231829041685
+ 10
+225.0
+ 20
+182.9849001162851
+ 10
+225.0
+ 20
+183.55493016647856
+ 10
+225.0
+ 20
+183.98382475404236
+ 10
+225.0
+ 20
+184.25007731344823
+ 10
+225.0
+ 20
+184.34033682959367
+  0
+LWPOLYLINE
+  5
+EA
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+231.37660356514326
+ 10
+225.0
+ 20
+231.28634404899782
+ 10
+225.0
+ 20
+231.02009148959195
+ 10
+225.0
+ 20
+230.59119690202814
+ 10
+225.0
+ 20
+230.0211668518347
+ 10
+225.0
+ 20
+229.33858502596644
+ 10
+225.0
+ 20
+228.577678927386
+ 10
+225.0
+ 20
+227.77660356514326
+ 10
+225.0
+ 20
+226.97552820290053
+ 10
+225.0
+ 20
+226.21462210432006
+ 10
+225.0
+ 20
+225.5320402784518
+ 10
+225.0
+ 20
+224.96201022825835
+ 10
+225.0
+ 20
+224.53311564069455
+ 10
+225.0
+ 20
+224.2668630812887
+ 10
+225.0
+ 20
+224.17660356514324
+  0
+LWPOLYLINE
+  5
+EB
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+224.17660356514324
+ 10
+225.0
+ 20
+224.2668630812887
+ 10
+225.0
+ 20
+224.53311564069455
+ 10
+225.0
+ 20
+224.96201022825835
+ 10
+225.0
+ 20
+225.5320402784518
+ 10
+225.0
+ 20
+226.21462210432006
+ 10
+225.0
+ 20
+226.97552820290053
+ 10
+225.0
+ 20
+227.77660356514326
+ 10
+225.0
+ 20
+228.577678927386
+ 10
+225.0
+ 20
+229.33858502596644
+ 10
+225.0
+ 20
+230.0211668518347
+ 10
+225.0
+ 20
+230.59119690202814
+ 10
+225.0
+ 20
+231.02009148959195
+ 10
+225.0
+ 20
+231.28634404899782
+ 10
+225.0
+ 20
+231.37660356514326
+  0
+LWPOLYLINE
+  5
+EC
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+250.85966317040635
+ 10
+225.0
+ 20
+250.76940365426088
+ 10
+225.0
+ 20
+250.50315109485507
+ 10
+225.0
+ 20
+250.07425650729124
+ 10
+225.0
+ 20
+249.5042264570978
+ 10
+225.0
+ 20
+248.82164463122956
+ 10
+225.0
+ 20
+248.06073853264905
+ 10
+225.0
+ 20
+247.25966317040633
+ 10
+225.0
+ 20
+246.4585878081636
+ 10
+225.0
+ 20
+245.69768170958315
+ 10
+225.0
+ 20
+245.01509988371492
+ 10
+225.0
+ 20
+244.44506983352144
+ 10
+225.0
+ 20
+244.01617524595764
+ 10
+225.0
+ 20
+243.74992268655177
+ 10
+225.0
+ 20
+243.65966317040636
+  0
+LWPOLYLINE
+  5
+ED
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+243.65966317040636
+ 10
+225.0
+ 20
+243.74992268655177
+ 10
+225.0
+ 20
+244.01617524595764
+ 10
+225.0
+ 20
+244.44506983352144
+ 10
+225.0
+ 20
+245.01509988371492
+ 10
+225.0
+ 20
+245.69768170958315
+ 10
+225.0
+ 20
+246.4585878081636
+ 10
+225.0
+ 20
+247.25966317040633
+ 10
+225.0
+ 20
+248.06073853264905
+ 10
+225.0
+ 20
+248.82164463122956
+ 10
+225.0
+ 20
+249.5042264570978
+ 10
+225.0
+ 20
+250.07425650729124
+ 10
+225.0
+ 20
+250.50315109485507
+ 10
+225.0
+ 20
+250.76940365426088
+ 10
+225.0
+ 20
+250.85966317040635
+  0
+LWPOLYLINE
+  5
+EE
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+203.82339643485676
+ 10
+225.0
+ 20
+203.7331369187113
+ 10
+225.0
+ 20
+203.46688435930545
+ 10
+225.0
+ 20
+203.03798977174165
+ 10
+225.0
+ 20
+202.4679597215482
+ 10
+225.0
+ 20
+201.78537789567994
+ 10
+225.0
+ 20
+201.02447179709947
+ 10
+225.0
+ 20
+200.22339643485674
+ 10
+225.0
+ 20
+199.422321072614
+ 10
+225.0
+ 20
+198.66141497403356
+ 10
+225.0
+ 20
+197.9788331481653
+ 10
+225.0
+ 20
+197.40880309797186
+ 10
+225.0
+ 20
+196.97990851040805
+ 10
+225.0
+ 20
+196.71365595100218
+ 10
+225.0
+ 20
+196.62339643485674
+  0
+LWPOLYLINE
+  5
+EF
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+196.62339643485674
+ 10
+225.0
+ 20
+196.71365595100218
+ 10
+225.0
+ 20
+196.97990851040805
+ 10
+225.0
+ 20
+197.40880309797186
+ 10
+225.0
+ 20
+197.9788331481653
+ 10
+225.0
+ 20
+198.66141497403356
+ 10
+225.0
+ 20
+199.422321072614
+ 10
+225.0
+ 20
+200.22339643485674
+ 10
+225.0
+ 20
+201.02447179709947
+ 10
+225.0
+ 20
+201.78537789567994
+ 10
+225.0
+ 20
+202.4679597215482
+ 10
+225.0
+ 20
+203.03798977174165
+ 10
+225.0
+ 20
+203.46688435930545
+ 10
+225.0
+ 20
+203.7331369187113
+ 10
+225.0
+ 20
+203.82339643485676
+  0
+LINE
+  5
+F0
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+203.8233964348568
+ 30
+0.0
+ 11
+215.4
+ 21
+203.8233964348568
+ 31
+0.0
+  0
+LINE
+  5
+F1
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+184.34033682959367
+ 30
+0.0
+ 11
+215.4
+ 21
+184.34033682959367
+ 31
+0.0
+  0
+LINE
+  5
+F2
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+231.37660356514326
+ 30
+0.0
+ 11
+215.4
+ 21
+231.37660356514326
+ 31
+0.0
+  0
+LINE
+  5
+F3
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+250.85966317040635
+ 30
+0.0
+ 11
+215.4
+ 21
+250.85966317040635
+ 31
+0.0
+  0
+LINE
+  5
+F4
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+203.82339643485676
+ 30
+0.0
+ 11
+215.4
+ 21
+203.82339643485676
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+F5
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+170.0
+ 10
+34.6
+ 20
+171.10317186399976
+ 10
+34.6
+ 20
+174.35736981229357
+ 10
+34.6
+ 20
+179.59941477140669
+ 10
+34.6
+ 20
+186.56644871821572
+ 10
+34.6
+ 20
+194.90911547882743
+ 10
+34.6
+ 20
+204.20907890592215
+ 10
+34.6
+ 20
+214.0
+ 10
+34.6
+ 20
+223.79092109407785
+ 10
+34.6
+ 20
+233.09088452117257
+ 10
+34.6
+ 20
+241.43355128178428
+ 10
+34.6
+ 20
+248.40058522859331
+ 10
+34.6
+ 20
+253.64263018770646
+ 10
+34.6
+ 20
+256.89682813600024
+ 10
+34.6
+ 20
+258.0
+  0
+LWPOLYLINE
+  5
+F6
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+170.0
+ 10
+25.0
+ 20
+171.10317186399976
+ 10
+25.0
+ 20
+174.35736981229357
+ 10
+25.0
+ 20
+179.59941477140669
+ 10
+25.0
+ 20
+186.56644871821572
+ 10
+25.0
+ 20
+194.90911547882743
+ 10
+25.0
+ 20
+204.20907890592215
+ 10
+25.0
+ 20
+214.0
+ 10
+25.0
+ 20
+223.79092109407785
+ 10
+25.0
+ 20
+233.09088452117257
+ 10
+25.0
+ 20
+241.43355128178428
+ 10
+25.0
+ 20
+248.40058522859331
+ 10
+25.0
+ 20
+253.64263018770646
+ 10
+25.0
+ 20
+256.89682813600024
+ 10
+25.0
+ 20
+258.0
+  0
+LWPOLYLINE
+  5
+F7
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+224.17660356514324
+ 10
+34.6
+ 20
+224.2668630812887
+ 10
+34.6
+ 20
+224.53311564069455
+ 10
+34.6
+ 20
+224.96201022825835
+ 10
+34.6
+ 20
+225.5320402784518
+ 10
+34.6
+ 20
+226.21462210432006
+ 10
+34.6
+ 20
+226.97552820290053
+ 10
+34.6
+ 20
+227.77660356514326
+ 10
+34.6
+ 20
+228.577678927386
+ 10
+34.6
+ 20
+229.33858502596644
+ 10
+34.6
+ 20
+230.0211668518347
+ 10
+34.6
+ 20
+230.59119690202814
+ 10
+34.6
+ 20
+231.02009148959195
+ 10
+34.6
+ 20
+231.28634404899782
+ 10
+34.6
+ 20
+231.37660356514326
+  0
+LWPOLYLINE
+  5
+F8
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+231.37660356514326
+ 10
+34.6
+ 20
+231.28634404899782
+ 10
+34.6
+ 20
+231.02009148959195
+ 10
+34.6
+ 20
+230.59119690202814
+ 10
+34.6
+ 20
+230.0211668518347
+ 10
+34.6
+ 20
+229.33858502596644
+ 10
+34.6
+ 20
+228.577678927386
+ 10
+34.6
+ 20
+227.77660356514326
+ 10
+34.6
+ 20
+226.97552820290053
+ 10
+34.6
+ 20
+226.21462210432006
+ 10
+34.6
+ 20
+225.5320402784518
+ 10
+34.6
+ 20
+224.96201022825835
+ 10
+34.6
+ 20
+224.53311564069455
+ 10
+34.6
+ 20
+224.2668630812887
+ 10
+34.6
+ 20
+224.17660356514324
+  0
+LWPOLYLINE
+  5
+F9
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+243.65966317040636
+ 10
+34.6
+ 20
+243.74992268655177
+ 10
+34.6
+ 20
+244.01617524595764
+ 10
+34.6
+ 20
+244.44506983352144
+ 10
+34.6
+ 20
+245.01509988371492
+ 10
+34.6
+ 20
+245.69768170958315
+ 10
+34.6
+ 20
+246.4585878081636
+ 10
+34.6
+ 20
+247.25966317040633
+ 10
+34.6
+ 20
+248.06073853264905
+ 10
+34.6
+ 20
+248.82164463122956
+ 10
+34.6
+ 20
+249.5042264570978
+ 10
+34.6
+ 20
+250.07425650729124
+ 10
+34.6
+ 20
+250.50315109485507
+ 10
+34.6
+ 20
+250.76940365426088
+ 10
+34.6
+ 20
+250.85966317040635
+  0
+LWPOLYLINE
+  5
+FA
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+250.85966317040635
+ 10
+34.6
+ 20
+250.76940365426088
+ 10
+34.6
+ 20
+250.50315109485507
+ 10
+34.6
+ 20
+250.07425650729124
+ 10
+34.6
+ 20
+249.5042264570978
+ 10
+34.6
+ 20
+248.82164463122956
+ 10
+34.6
+ 20
+248.06073853264905
+ 10
+34.6
+ 20
+247.25966317040633
+ 10
+34.6
+ 20
+246.4585878081636
+ 10
+34.6
+ 20
+245.69768170958315
+ 10
+34.6
+ 20
+245.01509988371492
+ 10
+34.6
+ 20
+244.44506983352144
+ 10
+34.6
+ 20
+244.01617524595764
+ 10
+34.6
+ 20
+243.74992268655177
+ 10
+34.6
+ 20
+243.65966317040636
+  0
+LWPOLYLINE
+  5
+FB
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+196.6233964348568
+ 10
+34.6
+ 20
+196.71365595100224
+ 10
+34.6
+ 20
+196.97990851040808
+ 10
+34.6
+ 20
+197.40880309797188
+ 10
+34.6
+ 20
+197.97883314816536
+ 10
+34.6
+ 20
+198.6614149740336
+ 10
+34.6
+ 20
+199.42232107261407
+ 10
+34.6
+ 20
+200.2233964348568
+ 10
+34.6
+ 20
+201.02447179709952
+ 10
+34.6
+ 20
+201.78537789568
+ 10
+34.6
+ 20
+202.46795972154823
+ 10
+34.6
+ 20
+203.0379897717417
+ 10
+34.6
+ 20
+203.4668843593055
+ 10
+34.6
+ 20
+203.73313691871135
+ 10
+34.6
+ 20
+203.8233964348568
+  0
+LWPOLYLINE
+  5
+FC
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+203.8233964348568
+ 10
+34.6
+ 20
+203.73313691871135
+ 10
+34.6
+ 20
+203.4668843593055
+ 10
+34.6
+ 20
+203.0379897717417
+ 10
+34.6
+ 20
+202.46795972154823
+ 10
+34.6
+ 20
+201.78537789568
+ 10
+34.6
+ 20
+201.02447179709952
+ 10
+34.6
+ 20
+200.2233964348568
+ 10
+34.6
+ 20
+199.42232107261407
+ 10
+34.6
+ 20
+198.6614149740336
+ 10
+34.6
+ 20
+197.97883314816536
+ 10
+34.6
+ 20
+197.40880309797188
+ 10
+34.6
+ 20
+196.97990851040808
+ 10
+34.6
+ 20
+196.71365595100224
+ 10
+34.6
+ 20
+196.6233964348568
+  0
+LWPOLYLINE
+  5
+FD
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+177.14033682959365
+ 10
+34.6
+ 20
+177.23059634573912
+ 10
+34.6
+ 20
+177.49684890514496
+ 10
+34.6
+ 20
+177.92574349270876
+ 10
+34.6
+ 20
+178.4957735429022
+ 10
+34.6
+ 20
+179.17835536877047
+ 10
+34.6
+ 20
+179.93926146735095
+ 10
+34.6
+ 20
+180.74033682959367
+ 10
+34.6
+ 20
+181.5414121918364
+ 10
+34.6
+ 20
+182.30231829041685
+ 10
+34.6
+ 20
+182.9849001162851
+ 10
+34.6
+ 20
+183.55493016647856
+ 10
+34.6
+ 20
+183.98382475404236
+ 10
+34.6
+ 20
+184.25007731344823
+ 10
+34.6
+ 20
+184.34033682959367
+  0
+LWPOLYLINE
+  5
+FE
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+184.34033682959367
+ 10
+34.6
+ 20
+184.25007731344823
+ 10
+34.6
+ 20
+183.98382475404236
+ 10
+34.6
+ 20
+183.55493016647856
+ 10
+34.6
+ 20
+182.9849001162851
+ 10
+34.6
+ 20
+182.30231829041685
+ 10
+34.6
+ 20
+181.5414121918364
+ 10
+34.6
+ 20
+180.74033682959367
+ 10
+34.6
+ 20
+179.93926146735095
+ 10
+34.6
+ 20
+179.17835536877047
+ 10
+34.6
+ 20
+178.4957735429022
+ 10
+34.6
+ 20
+177.92574349270876
+ 10
+34.6
+ 20
+177.49684890514496
+ 10
+34.6
+ 20
+177.23059634573912
+ 10
+34.6
+ 20
+177.14033682959365
+  0
+LWPOLYLINE
+  5
+FF
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+196.62339643485674
+ 10
+34.6
+ 20
+196.71365595100218
+ 10
+34.6
+ 20
+196.97990851040805
+ 10
+34.6
+ 20
+197.40880309797186
+ 10
+34.6
+ 20
+197.9788331481653
+ 10
+34.6
+ 20
+198.66141497403356
+ 10
+34.6
+ 20
+199.422321072614
+ 10
+34.6
+ 20
+200.22339643485674
+ 10
+34.6
+ 20
+201.02447179709947
+ 10
+34.6
+ 20
+201.78537789567994
+ 10
+34.6
+ 20
+202.4679597215482
+ 10
+34.6
+ 20
+203.03798977174165
+ 10
+34.6
+ 20
+203.46688435930545
+ 10
+34.6
+ 20
+203.7331369187113
+ 10
+34.6
+ 20
+203.82339643485676
+  0
+LWPOLYLINE
+  5
+100
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+203.82339643485676
+ 10
+34.6
+ 20
+203.7331369187113
+ 10
+34.6
+ 20
+203.46688435930545
+ 10
+34.6
+ 20
+203.03798977174165
+ 10
+34.6
+ 20
+202.4679597215482
+ 10
+34.6
+ 20
+201.78537789567994
+ 10
+34.6
+ 20
+201.02447179709947
+ 10
+34.6
+ 20
+200.22339643485674
+ 10
+34.6
+ 20
+199.422321072614
+ 10
+34.6
+ 20
+198.66141497403356
+ 10
+34.6
+ 20
+197.9788331481653
+ 10
+34.6
+ 20
+197.40880309797186
+ 10
+34.6
+ 20
+196.97990851040805
+ 10
+34.6
+ 20
+196.71365595100218
+ 10
+34.6
+ 20
+196.62339643485674
+  0
+LWPOLYLINE
+  5
+101
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+224.17660356514324
+ 10
+25.0
+ 20
+224.2668630812887
+ 10
+25.0
+ 20
+224.53311564069455
+ 10
+25.0
+ 20
+224.96201022825835
+ 10
+25.0
+ 20
+225.5320402784518
+ 10
+25.0
+ 20
+226.21462210432006
+ 10
+25.0
+ 20
+226.97552820290053
+ 10
+25.0
+ 20
+227.77660356514326
+ 10
+25.0
+ 20
+228.577678927386
+ 10
+25.0
+ 20
+229.33858502596644
+ 10
+25.0
+ 20
+230.0211668518347
+ 10
+25.0
+ 20
+230.59119690202814
+ 10
+25.0
+ 20
+231.02009148959195
+ 10
+25.0
+ 20
+231.28634404899782
+ 10
+25.0
+ 20
+231.37660356514326
+  0
+LWPOLYLINE
+  5
+102
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+231.37660356514326
+ 10
+25.0
+ 20
+231.28634404899782
+ 10
+25.0
+ 20
+231.02009148959195
+ 10
+25.0
+ 20
+230.59119690202814
+ 10
+25.0
+ 20
+230.0211668518347
+ 10
+25.0
+ 20
+229.33858502596644
+ 10
+25.0
+ 20
+228.577678927386
+ 10
+25.0
+ 20
+227.77660356514326
+ 10
+25.0
+ 20
+226.97552820290053
+ 10
+25.0
+ 20
+226.21462210432006
+ 10
+25.0
+ 20
+225.5320402784518
+ 10
+25.0
+ 20
+224.96201022825835
+ 10
+25.0
+ 20
+224.53311564069455
+ 10
+25.0
+ 20
+224.2668630812887
+ 10
+25.0
+ 20
+224.17660356514324
+  0
+LWPOLYLINE
+  5
+103
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+243.65966317040636
+ 10
+25.0
+ 20
+243.74992268655177
+ 10
+25.0
+ 20
+244.01617524595764
+ 10
+25.0
+ 20
+244.44506983352144
+ 10
+25.0
+ 20
+245.01509988371492
+ 10
+25.0
+ 20
+245.69768170958315
+ 10
+25.0
+ 20
+246.4585878081636
+ 10
+25.0
+ 20
+247.25966317040633
+ 10
+25.0
+ 20
+248.06073853264905
+ 10
+25.0
+ 20
+248.82164463122956
+ 10
+25.0
+ 20
+249.5042264570978
+ 10
+25.0
+ 20
+250.07425650729124
+ 10
+25.0
+ 20
+250.50315109485507
+ 10
+25.0
+ 20
+250.76940365426088
+ 10
+25.0
+ 20
+250.85966317040635
+  0
+LWPOLYLINE
+  5
+104
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+250.85966317040635
+ 10
+25.0
+ 20
+250.76940365426088
+ 10
+25.0
+ 20
+250.50315109485507
+ 10
+25.0
+ 20
+250.07425650729124
+ 10
+25.0
+ 20
+249.5042264570978
+ 10
+25.0
+ 20
+248.82164463122956
+ 10
+25.0
+ 20
+248.06073853264905
+ 10
+25.0
+ 20
+247.25966317040633
+ 10
+25.0
+ 20
+246.4585878081636
+ 10
+25.0
+ 20
+245.69768170958315
+ 10
+25.0
+ 20
+245.01509988371492
+ 10
+25.0
+ 20
+244.44506983352144
+ 10
+25.0
+ 20
+244.01617524595764
+ 10
+25.0
+ 20
+243.74992268655177
+ 10
+25.0
+ 20
+243.65966317040636
+  0
+LWPOLYLINE
+  5
+105
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+196.6233964348568
+ 10
+25.0
+ 20
+196.71365595100224
+ 10
+25.0
+ 20
+196.97990851040808
+ 10
+25.0
+ 20
+197.40880309797188
+ 10
+25.0
+ 20
+197.97883314816536
+ 10
+25.0
+ 20
+198.6614149740336
+ 10
+25.0
+ 20
+199.42232107261407
+ 10
+25.0
+ 20
+200.2233964348568
+ 10
+25.0
+ 20
+201.02447179709952
+ 10
+25.0
+ 20
+201.78537789568
+ 10
+25.0
+ 20
+202.46795972154823
+ 10
+25.0
+ 20
+203.0379897717417
+ 10
+25.0
+ 20
+203.4668843593055
+ 10
+25.0
+ 20
+203.73313691871135
+ 10
+25.0
+ 20
+203.8233964348568
+  0
+LWPOLYLINE
+  5
+106
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+203.8233964348568
+ 10
+25.0
+ 20
+203.73313691871135
+ 10
+25.0
+ 20
+203.4668843593055
+ 10
+25.0
+ 20
+203.0379897717417
+ 10
+25.0
+ 20
+202.46795972154823
+ 10
+25.0
+ 20
+201.78537789568
+ 10
+25.0
+ 20
+201.02447179709952
+ 10
+25.0
+ 20
+200.2233964348568
+ 10
+25.0
+ 20
+199.42232107261407
+ 10
+25.0
+ 20
+198.6614149740336
+ 10
+25.0
+ 20
+197.97883314816536
+ 10
+25.0
+ 20
+197.40880309797188
+ 10
+25.0
+ 20
+196.97990851040808
+ 10
+25.0
+ 20
+196.71365595100224
+ 10
+25.0
+ 20
+196.6233964348568
+  0
+LWPOLYLINE
+  5
+107
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+177.14033682959365
+ 10
+25.0
+ 20
+177.23059634573912
+ 10
+25.0
+ 20
+177.49684890514496
+ 10
+25.0
+ 20
+177.92574349270876
+ 10
+25.0
+ 20
+178.4957735429022
+ 10
+25.0
+ 20
+179.17835536877047
+ 10
+25.0
+ 20
+179.93926146735095
+ 10
+25.0
+ 20
+180.74033682959367
+ 10
+25.0
+ 20
+181.5414121918364
+ 10
+25.0
+ 20
+182.30231829041685
+ 10
+25.0
+ 20
+182.9849001162851
+ 10
+25.0
+ 20
+183.55493016647856
+ 10
+25.0
+ 20
+183.98382475404236
+ 10
+25.0
+ 20
+184.25007731344823
+ 10
+25.0
+ 20
+184.34033682959367
+  0
+LWPOLYLINE
+  5
+108
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+184.34033682959367
+ 10
+25.0
+ 20
+184.25007731344823
+ 10
+25.0
+ 20
+183.98382475404236
+ 10
+25.0
+ 20
+183.55493016647856
+ 10
+25.0
+ 20
+182.9849001162851
+ 10
+25.0
+ 20
+182.30231829041685
+ 10
+25.0
+ 20
+181.5414121918364
+ 10
+25.0
+ 20
+180.74033682959367
+ 10
+25.0
+ 20
+179.93926146735095
+ 10
+25.0
+ 20
+179.17835536877047
+ 10
+25.0
+ 20
+178.4957735429022
+ 10
+25.0
+ 20
+177.92574349270876
+ 10
+25.0
+ 20
+177.49684890514496
+ 10
+25.0
+ 20
+177.23059634573912
+ 10
+25.0
+ 20
+177.14033682959365
+  0
+LWPOLYLINE
+  5
+109
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+196.62339643485674
+ 10
+25.0
+ 20
+196.71365595100218
+ 10
+25.0
+ 20
+196.97990851040805
+ 10
+25.0
+ 20
+197.40880309797186
+ 10
+25.0
+ 20
+197.9788331481653
+ 10
+25.0
+ 20
+198.66141497403356
+ 10
+25.0
+ 20
+199.422321072614
+ 10
+25.0
+ 20
+200.22339643485674
+ 10
+25.0
+ 20
+201.02447179709947
+ 10
+25.0
+ 20
+201.78537789567994
+ 10
+25.0
+ 20
+202.4679597215482
+ 10
+25.0
+ 20
+203.03798977174165
+ 10
+25.0
+ 20
+203.46688435930545
+ 10
+25.0
+ 20
+203.7331369187113
+ 10
+25.0
+ 20
+203.82339643485676
+  0
+LWPOLYLINE
+  5
+10A
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+203.82339643485676
+ 10
+25.0
+ 20
+203.7331369187113
+ 10
+25.0
+ 20
+203.46688435930545
+ 10
+25.0
+ 20
+203.03798977174165
+ 10
+25.0
+ 20
+202.4679597215482
+ 10
+25.0
+ 20
+201.78537789567994
+ 10
+25.0
+ 20
+201.02447179709947
+ 10
+25.0
+ 20
+200.22339643485674
+ 10
+25.0
+ 20
+199.422321072614
+ 10
+25.0
+ 20
+198.66141497403356
+ 10
+25.0
+ 20
+197.9788331481653
+ 10
+25.0
+ 20
+197.40880309797186
+ 10
+25.0
+ 20
+196.97990851040805
+ 10
+25.0
+ 20
+196.71365595100218
+ 10
+25.0
+ 20
+196.62339643485674
+  0
+LINE
+  5
+10B
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+224.17660356514324
+ 30
+0.0
+ 11
+34.6
+ 21
+224.17660356514324
+ 31
+0.0
+  0
+LINE
+  5
+10C
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+243.65966317040636
+ 30
+0.0
+ 11
+34.6
+ 21
+243.65966317040636
+ 31
+0.0
+  0
+LINE
+  5
+10D
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+196.6233964348568
+ 30
+0.0
+ 11
+34.6
+ 21
+196.6233964348568
+ 31
+0.0
+  0
+LINE
+  5
+10E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+177.14033682959368
+ 30
+0.0
+ 11
+34.6
+ 21
+177.14033682959368
+ 31
+0.0
+  0
+LINE
+  5
+10F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+177.14033682959365
+ 30
+0.0
+ 11
+34.6
+ 21
+177.14033682959365
+ 31
+0.0
+  0
+LINE
+  5
+110
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+196.62339643485674
+ 30
+0.0
+ 11
+34.6
+ 21
+196.62339643485674
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+111
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+236.8
+ 10
+34.6
+ 20
+236.22835639774559
+ 10
+34.6
+ 20
+234.54209018817517
+ 10
+34.6
+ 20
+231.8257578002711
+ 10
+34.6
+ 20
+228.21556748237913
+ 10
+34.6
+ 20
+223.89254925188033
+ 10
+34.6
+ 20
+219.073477294204
+ 10
+34.6
+ 20
+214.0
+ 10
+34.6
+ 20
+208.926522705796
+ 10
+34.6
+ 20
+204.10745074811967
+ 10
+34.6
+ 20
+199.78443251762087
+ 10
+34.6
+ 20
+196.1742421997289
+ 10
+34.6
+ 20
+193.45790981182486
+ 10
+34.6
+ 20
+191.77164360225441
+ 10
+34.6
+ 20
+191.2
+  0
+LWPOLYLINE
+  5
+112
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+191.2
+ 10
+34.6
+ 20
+191.77164360225441
+ 10
+34.6
+ 20
+193.45790981182486
+ 10
+34.6
+ 20
+196.1742421997289
+ 10
+34.6
+ 20
+199.78443251762087
+ 10
+34.6
+ 20
+204.10745074811967
+ 10
+34.6
+ 20
+208.926522705796
+ 10
+34.6
+ 20
+214.0
+ 10
+34.6
+ 20
+219.073477294204
+ 10
+34.6
+ 20
+223.89254925188033
+ 10
+34.6
+ 20
+228.21556748237913
+ 10
+34.6
+ 20
+231.8257578002711
+ 10
+34.6
+ 20
+234.54209018817517
+ 10
+34.6
+ 20
+236.22835639774559
+ 10
+34.6
+ 20
+236.8
+  0
+LWPOLYLINE
+  5
+113
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+236.8
+ 10
+215.4
+ 20
+236.22835639774559
+ 10
+215.4
+ 20
+234.54209018817517
+ 10
+215.4
+ 20
+231.8257578002711
+ 10
+215.4
+ 20
+228.21556748237913
+ 10
+215.4
+ 20
+223.89254925188033
+ 10
+215.4
+ 20
+219.073477294204
+ 10
+215.4
+ 20
+214.0
+ 10
+215.4
+ 20
+208.926522705796
+ 10
+215.4
+ 20
+204.10745074811967
+ 10
+215.4
+ 20
+199.78443251762087
+ 10
+215.4
+ 20
+196.1742421997289
+ 10
+215.4
+ 20
+193.45790981182486
+ 10
+215.4
+ 20
+191.77164360225441
+ 10
+215.4
+ 20
+191.2
+  0
+LWPOLYLINE
+  5
+114
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+191.2
+ 10
+215.4
+ 20
+191.77164360225441
+ 10
+215.4
+ 20
+193.45790981182486
+ 10
+215.4
+ 20
+196.1742421997289
+ 10
+215.4
+ 20
+199.78443251762087
+ 10
+215.4
+ 20
+204.10745074811967
+ 10
+215.4
+ 20
+208.926522705796
+ 10
+215.4
+ 20
+214.0
+ 10
+215.4
+ 20
+219.073477294204
+ 10
+215.4
+ 20
+223.89254925188033
+ 10
+215.4
+ 20
+228.21556748237913
+ 10
+215.4
+ 20
+231.8257578002711
+ 10
+215.4
+ 20
+234.54209018817517
+ 10
+215.4
+ 20
+236.22835639774559
+ 10
+215.4
+ 20
+236.8
+  0
+CIRCLE
+  5
+115
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbCircle
+ 10
+157.0
+ 20
+214.0
+ 30
+0.0
+ 40
+3.6
+  0
+LINE
+  5
+116
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+164.20000000000002
+ 20
+206.8
+ 30
+0.0
+ 11
+164.20000000000002
+ 21
+221.2
+ 31
+0.0
+  0
+LINE
+  5
+117
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+149.8
+ 20
+206.8
+ 30
+0.0
+ 11
+149.8
+ 21
+221.2
+ 31
+0.0
+  0
+LINE
+  5
+118
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+164.20000000000002
+ 20
+206.8
+ 30
+0.0
+ 11
+149.8
+ 21
+206.8
+ 31
+0.0
+  0
+LINE
+  5
+119
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+164.20000000000002
+ 20
+221.2
+ 30
+0.0
+ 11
+149.8
+ 21
+221.2
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+11A
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+154.20000000000002
+ 20
+250.0
+ 10
+154.2702018458909
+ 20
+250.0
+ 10
+154.47728716987322
+ 20
+250.0
+ 10
+154.81087184908947
+ 20
+250.0
+ 10
+155.25422855479556
+ 20
+250.0
+ 10
+155.78512553047085
+ 20
+250.0
+ 10
+156.37694138492233
+ 20
+250.0
+ 10
+157.0
+ 20
+250.0
+ 10
+157.62305861507767
+ 20
+250.0
+ 10
+158.21487446952915
+ 20
+250.0
+ 10
+158.74577144520444
+ 20
+250.0
+ 10
+159.18912815091053
+ 20
+250.0
+ 10
+159.52271283012678
+ 20
+250.0
+ 10
+159.7297981541091
+ 20
+250.0
+ 10
+159.8
+ 20
+250.0
+  0
+LWPOLYLINE
+  5
+11B
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+159.8
+ 20
+250.0
+ 10
+159.7297981541091
+ 20
+250.0
+ 10
+159.52271283012678
+ 20
+250.0
+ 10
+159.18912815091053
+ 20
+250.0
+ 10
+158.74577144520444
+ 20
+250.0
+ 10
+158.21487446952915
+ 20
+250.0
+ 10
+157.62305861507767
+ 20
+250.0
+ 10
+157.0
+ 20
+250.0
+ 10
+156.37694138492233
+ 20
+250.0
+ 10
+155.78512553047085
+ 20
+250.0
+ 10
+155.25422855479556
+ 20
+250.0
+ 10
+154.81087184908947
+ 20
+250.0
+ 10
+154.47728716987322
+ 20
+250.0
+ 10
+154.2702018458909
+ 20
+250.0
+ 10
+154.20000000000002
+ 20
+250.0
+  0
+LINE
+  5
+11C
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+154.20000000000002
+ 20
+214.0
+ 30
+0.0
+ 11
+154.20000000000002
+ 21
+236.8
+ 31
+0.0
+  0
+LINE
+  5
+11D
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+154.20000000000002
+ 20
+248.1969699288215
+ 30
+0.0
+ 11
+154.20000000000002
+ 21
+250.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+11E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+154.20000000000002
+ 20
+214.0
+ 10
+154.2702018458909
+ 20
+214.0
+ 10
+154.47728716987322
+ 20
+214.0
+ 10
+154.81087184908947
+ 20
+214.0
+ 10
+155.25422855479556
+ 20
+214.0
+ 10
+155.78512553047085
+ 20
+214.0
+ 10
+156.37694138492233
+ 20
+214.0
+ 10
+157.0
+ 20
+214.0
+ 10
+157.62305861507767
+ 20
+214.0
+ 10
+158.21487446952915
+ 20
+214.0
+ 10
+158.74577144520444
+ 20
+214.0
+ 10
+159.18912815091053
+ 20
+214.0
+ 10
+159.52271283012678
+ 20
+214.0
+ 10
+159.7297981541091
+ 20
+214.0
+ 10
+159.8
+ 20
+214.0
+  0
+LWPOLYLINE
+  5
+11F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+159.8
+ 20
+214.0
+ 10
+159.7297981541091
+ 20
+214.0
+ 10
+159.52271283012678
+ 20
+214.0
+ 10
+159.18912815091053
+ 20
+214.0
+ 10
+158.74577144520444
+ 20
+214.0
+ 10
+158.21487446952915
+ 20
+214.0
+ 10
+157.62305861507767
+ 20
+214.0
+ 10
+157.0
+ 20
+214.0
+ 10
+156.37694138492233
+ 20
+214.0
+ 10
+155.78512553047085
+ 20
+214.0
+ 10
+155.25422855479556
+ 20
+214.0
+ 10
+154.81087184908947
+ 20
+214.0
+ 10
+154.47728716987322
+ 20
+214.0
+ 10
+154.2702018458909
+ 20
+214.0
+ 10
+154.20000000000002
+ 20
+214.0
+  0
+CIRCLE
+  5
+120
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbCircle
+ 10
+157.0
+ 20
+268.0
+ 30
+0.0
+ 40
+20.0
+  0
+CIRCLE
+  5
+121
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbCircle
+ 10
+157.0
+ 20
+268.0
+ 30
+0.0
+ 40
+16.8
+  0
+CIRCLE
+  5
+122
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbCircle
+ 10
+97.0
+ 20
+214.0
+ 30
+0.0
+ 40
+5.6000000000000005
+  0
+LINE
+  5
+123
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+109.0
+ 20
+202.0
+ 30
+0.0
+ 11
+109.0
+ 21
+226.0
+ 31
+0.0
+  0
+LINE
+  5
+124
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+85.0
+ 20
+202.0
+ 30
+0.0
+ 11
+85.0
+ 21
+226.0
+ 31
+0.0
+  0
+LINE
+  5
+125
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+109.0
+ 20
+202.0
+ 30
+0.0
+ 11
+85.0
+ 21
+202.0
+ 31
+0.0
+  0
+LINE
+  5
+126
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+109.0
+ 20
+226.0
+ 30
+0.0
+ 11
+85.0
+ 21
+226.0
+ 31
+0.0
+  0
+LINE
+  5
+127
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+196.6233964348568
+ 30
+0.0
+ 11
+215.4
+ 21
+196.6233964348568
+ 31
+0.0
+  0
+LINE
+  5
+128
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+177.14033682959365
+ 30
+0.0
+ 11
+215.4
+ 21
+177.14033682959365
+ 31
+0.0
+  0
+LINE
+  5
+129
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+224.17660356514324
+ 30
+0.0
+ 11
+215.4
+ 21
+224.17660356514324
+ 31
+0.0
+  0
+LINE
+  5
+12A
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+243.65966317040636
+ 30
+0.0
+ 11
+215.4
+ 21
+243.65966317040636
+ 31
+0.0
+  0
+LINE
+  5
+12B
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+196.62339643485674
+ 30
+0.0
+ 11
+215.4
+ 21
+196.62339643485674
+ 31
+0.0
+  0
+LINE
+  5
+12C
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+231.37660356514326
+ 30
+0.0
+ 11
+34.6
+ 21
+231.37660356514326
+ 31
+0.0
+  0
+LINE
+  5
+12D
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+250.85966317040635
+ 30
+0.0
+ 11
+34.6
+ 21
+250.85966317040635
+ 31
+0.0
+  0
+LINE
+  5
+12E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+203.8233964348568
+ 30
+0.0
+ 11
+34.6
+ 21
+203.8233964348568
+ 31
+0.0
+  0
+LINE
+  5
+12F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+184.34033682959367
+ 30
+0.0
+ 11
+34.6
+ 21
+184.34033682959367
+ 31
+0.0
+  0
+LINE
+  5
+130
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+203.82339643485676
+ 30
+0.0
+ 11
+34.6
+ 21
+203.82339643485676
+ 31
+0.0
+  0
+LINE
+  5
+131
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+159.8
+ 20
+214.0
+ 30
+0.0
+ 11
+159.8
+ 21
+236.8
+ 31
+0.0
+  0
+LINE
+  5
+132
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+159.8
+ 20
+248.1969699288215
+ 30
+0.0
+ 11
+159.8
+ 21
+250.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+133
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+90.0
+ 10
+215.4
+ 20
+94.9264369485455
+ 10
+215.4
+ 20
+99.79092109407785
+ 10
+215.4
+ 20
+104.53227872602739
+ 10
+215.4
+ 20
+109.09088452117257
+ 10
+215.4
+ 20
+113.40941136667479
+ 10
+215.4
+ 20
+117.43355128178428
+ 10
+215.4
+ 20
+121.11269837220806
+ 10
+215.4
+ 20
+124.40058522859326
+ 10
+215.4
+ 20
+127.25586476604448
+ 10
+215.4
+ 20
+129.64263018770643
+ 10
+215.4
+ 20
+131.53086653356814
+ 10
+215.4
+ 20
+132.8968281360002
+ 10
+215.4
+ 20
+133.72333723530264
+ 10
+215.4
+ 20
+134.0
+  0
+LWPOLYLINE
+  5
+134
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+46.0
+ 10
+215.4
+ 20
+46.27666276469735
+ 10
+215.4
+ 20
+47.10317186399979
+ 10
+215.4
+ 20
+48.469133466431856
+ 10
+215.4
+ 20
+50.357369812293555
+ 10
+215.4
+ 20
+52.744135233955504
+ 10
+215.4
+ 20
+55.59941477140664
+ 10
+215.4
+ 20
+58.88730162779193
+ 10
+215.4
+ 20
+62.566448718215725
+ 10
+215.4
+ 20
+66.5905886333252
+ 10
+215.4
+ 20
+70.90911547882742
+ 10
+215.4
+ 20
+75.46772127397261
+ 10
+215.4
+ 20
+80.20907890592215
+ 10
+215.4
+ 20
+85.0735630514544
+ 10
+215.4
+ 20
+90.0
+  0
+LWPOLYLINE
+  5
+135
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+90.0
+ 10
+225.0
+ 20
+94.9264369485455
+ 10
+225.0
+ 20
+99.79092109407785
+ 10
+225.0
+ 20
+104.53227872602739
+ 10
+225.0
+ 20
+109.09088452117257
+ 10
+225.0
+ 20
+113.40941136667479
+ 10
+225.0
+ 20
+117.43355128178428
+ 10
+225.0
+ 20
+121.11269837220806
+ 10
+225.0
+ 20
+124.40058522859326
+ 10
+225.0
+ 20
+127.25586476604448
+ 10
+225.0
+ 20
+129.64263018770643
+ 10
+225.0
+ 20
+131.53086653356814
+ 10
+225.0
+ 20
+132.8968281360002
+ 10
+225.0
+ 20
+133.72333723530264
+ 10
+225.0
+ 20
+134.0
+  0
+LWPOLYLINE
+  5
+136
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+46.0
+ 10
+225.0
+ 20
+46.27666276469735
+ 10
+225.0
+ 20
+47.10317186399979
+ 10
+225.0
+ 20
+48.469133466431856
+ 10
+225.0
+ 20
+50.357369812293555
+ 10
+225.0
+ 20
+52.744135233955504
+ 10
+225.0
+ 20
+55.59941477140664
+ 10
+225.0
+ 20
+58.88730162779193
+ 10
+225.0
+ 20
+62.566448718215725
+ 10
+225.0
+ 20
+66.5905886333252
+ 10
+225.0
+ 20
+70.90911547882742
+ 10
+225.0
+ 20
+75.46772127397261
+ 10
+225.0
+ 20
+80.20907890592215
+ 10
+225.0
+ 20
+85.0735630514544
+ 10
+225.0
+ 20
+90.0
+  0
+LWPOLYLINE
+  5
+137
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+134.0
+ 10
+34.6
+ 20
+132.8968281360002
+ 10
+34.6
+ 20
+129.64263018770643
+ 10
+34.6
+ 20
+124.40058522859336
+ 10
+34.6
+ 20
+117.43355128178428
+ 10
+34.6
+ 20
+109.09088452117257
+ 10
+34.6
+ 20
+99.79092109407785
+ 10
+34.6
+ 20
+90.0
+ 10
+34.6
+ 20
+80.20907890592215
+ 10
+34.6
+ 20
+70.90911547882742
+ 10
+34.6
+ 20
+62.566448718215725
+ 10
+34.6
+ 20
+55.59941477140673
+ 10
+34.6
+ 20
+50.357369812293555
+ 10
+34.6
+ 20
+47.10317186399979
+ 10
+34.6
+ 20
+46.0
+  0
+LWPOLYLINE
+  5
+138
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+134.0
+ 10
+25.0
+ 20
+132.8968281360002
+ 10
+25.0
+ 20
+129.64263018770643
+ 10
+25.0
+ 20
+124.40058522859336
+ 10
+25.0
+ 20
+117.43355128178428
+ 10
+25.0
+ 20
+109.09088452117257
+ 10
+25.0
+ 20
+99.79092109407785
+ 10
+25.0
+ 20
+90.0
+ 10
+25.0
+ 20
+80.20907890592215
+ 10
+25.0
+ 20
+70.90911547882742
+ 10
+25.0
+ 20
+62.566448718215725
+ 10
+25.0
+ 20
+55.59941477140673
+ 10
+25.0
+ 20
+50.357369812293555
+ 10
+25.0
+ 20
+47.10317186399979
+ 10
+25.0
+ 20
+46.0
+  0
+LWPOLYLINE
+  5
+139
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+137.0
+ 20
+152.8
+ 10
+137.50144175636353
+ 20
+152.8
+ 10
+138.98062264195158
+ 20
+152.8
+ 10
+141.36337035063946
+ 20
+152.8
+ 10
+144.53020396282537
+ 20
+152.8
+ 10
+148.32232521764882
+ 20
+152.8
+ 10
+152.5495813208737
+ 20
+152.8
+ 10
+157.0
+ 20
+152.8
+ 10
+161.45041867912633
+ 20
+152.8
+ 10
+165.6776747823512
+ 20
+152.8
+ 10
+169.46979603717463
+ 20
+152.8
+ 10
+172.63662964936057
+ 20
+152.8
+ 10
+175.01937735804842
+ 20
+152.8
+ 10
+176.4985582436365
+ 20
+152.8
+ 10
+177.0
+ 20
+152.8
+  0
+LWPOLYLINE
+  5
+13A
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+137.0
+ 20
+135.2
+ 10
+137.50144175636353
+ 20
+135.2
+ 10
+138.98062264195158
+ 20
+135.2
+ 10
+141.36337035063946
+ 20
+135.2
+ 10
+144.53020396282537
+ 20
+135.2
+ 10
+148.32232521764882
+ 20
+135.2
+ 10
+152.5495813208737
+ 20
+135.2
+ 10
+157.0
+ 20
+135.2
+ 10
+161.45041867912633
+ 20
+135.2
+ 10
+165.6776747823512
+ 20
+135.2
+ 10
+169.46979603717463
+ 20
+135.2
+ 10
+172.63662964936057
+ 20
+135.2
+ 10
+175.01937735804842
+ 20
+135.2
+ 10
+176.4985582436365
+ 20
+135.2
+ 10
+177.0
+ 20
+135.2
+  0
+LWPOLYLINE
+  5
+13B
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+140.2
+ 20
+154.0
+ 10
+140.6212110753454
+ 20
+154.0
+ 10
+141.8637230192394
+ 20
+154.0
+ 10
+143.8652310945371
+ 20
+154.0
+ 10
+146.52537132877325
+ 20
+154.0
+ 10
+149.71075318282502
+ 20
+154.0
+ 10
+153.26164830953394
+ 20
+154.0
+ 10
+157.0
+ 20
+154.0
+ 10
+160.73835169046606
+ 20
+154.0
+ 10
+164.28924681717498
+ 20
+154.0
+ 10
+167.47462867122678
+ 20
+154.0
+ 10
+170.1347689054629
+ 20
+154.0
+ 10
+172.1362769807606
+ 20
+154.0
+ 10
+173.3787889246546
+ 20
+154.0
+ 10
+173.8
+ 20
+154.0
+  0
+LINE
+  5
+13C
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+109.0
+ 20
+31.19999999999999
+ 30
+0.0
+ 11
+109.0
+ 21
+7.199999999999989
+ 31
+0.0
+  0
+LINE
+  5
+13D
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+85.0
+ 20
+31.19999999999999
+ 30
+0.0
+ 11
+85.0
+ 21
+7.199999999999989
+ 31
+0.0
+  0
+LINE
+  5
+13E
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+109.0
+ 20
+31.19999999999999
+ 30
+0.0
+ 11
+85.0
+ 21
+31.19999999999999
+ 31
+0.0
+  0
+LINE
+  5
+13F
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+109.0
+ 20
+7.199999999999989
+ 30
+0.0
+ 11
+85.0
+ 21
+7.199999999999989
+ 31
+0.0
+  0
+LINE
+  5
+140
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+225.0
+ 20
+134.0
+ 30
+0.0
+ 11
+215.4
+ 21
+134.0
+ 31
+0.0
+  0
+LINE
+  5
+141
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+225.0
+ 20
+46.0
+ 30
+0.0
+ 11
+215.4
+ 21
+46.0
+ 31
+0.0
+  0
+LINE
+  5
+142
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+25.0
+ 20
+46.0
+ 30
+0.0
+ 11
+34.6
+ 21
+46.0
+ 31
+0.0
+  0
+LINE
+  5
+143
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+25.0
+ 20
+134.0
+ 30
+0.0
+ 11
+34.6
+ 21
+134.0
+ 31
+0.0
+  0
+LINE
+  5
+144
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+215.4
+ 20
+112.8
+ 30
+0.0
+ 11
+34.6
+ 21
+112.8
+ 31
+0.0
+  0
+LINE
+  5
+145
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+215.4
+ 20
+67.19999999999999
+ 30
+0.0
+ 11
+34.6
+ 21
+67.19999999999999
+ 31
+0.0
+  0
+LINE
+  5
+146
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+160.6
+ 20
+112.8
+ 30
+0.0
+ 11
+160.6
+ 21
+135.2
+ 31
+0.0
+  0
+LINE
+  5
+147
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+153.4
+ 20
+112.8
+ 30
+0.0
+ 11
+153.4
+ 21
+135.2
+ 31
+0.0
+  0
+LINE
+  5
+148
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+177.0
+ 20
+135.2
+ 30
+0.0
+ 11
+177.0
+ 21
+152.8
+ 31
+0.0
+  0
+LINE
+  5
+149
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+137.0
+ 20
+135.2
+ 30
+0.0
+ 11
+137.0
+ 21
+152.8
+ 31
+0.0
+  0
+LINE
+  5
+14A
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+173.8
+ 20
+152.8
+ 30
+0.0
+ 11
+173.8
+ 21
+154.0
+ 31
+0.0
+  0
+LINE
+  5
+14B
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+140.2
+ 20
+152.8
+ 30
+0.0
+ 11
+140.2
+ 21
+154.0
+ 31
+0.0
+  0
+LINE
+  5
+14C
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+91.4
+ 20
+68.0
+ 30
+0.0
+ 11
+91.4
+ 21
+31.19999999999999
+ 31
+0.0
+  0
+LINE
+  5
+14D
+330
+17
+100
+AcDbEntity
+  8
+Вид
+100
+AcDbLine
+ 10
+102.60000000000001
+ 20
+68.0
+ 30
+0.0
+ 11
+102.60000000000001
+ 21
+31.19999999999999
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+14E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+134.0
+ 10
+215.4
+ 20
+132.8968281360002
+ 10
+215.4
+ 20
+129.64263018770643
+ 10
+215.4
+ 20
+124.40058522859336
+ 10
+215.4
+ 20
+117.43355128178428
+ 10
+215.4
+ 20
+109.09088452117257
+ 10
+215.4
+ 20
+99.79092109407785
+ 10
+215.4
+ 20
+90.0
+ 10
+215.4
+ 20
+80.20907890592215
+ 10
+215.4
+ 20
+70.90911547882742
+ 10
+215.4
+ 20
+62.566448718215725
+ 10
+215.4
+ 20
+55.59941477140673
+ 10
+215.4
+ 20
+50.357369812293555
+ 10
+215.4
+ 20
+47.10317186399979
+ 10
+215.4
+ 20
+46.0
+  0
+LWPOLYLINE
+  5
+14F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+134.0
+ 10
+225.0
+ 20
+132.8968281360002
+ 10
+225.0
+ 20
+129.64263018770643
+ 10
+225.0
+ 20
+124.40058522859336
+ 10
+225.0
+ 20
+117.43355128178428
+ 10
+225.0
+ 20
+109.09088452117257
+ 10
+225.0
+ 20
+99.79092109407785
+ 10
+225.0
+ 20
+90.0
+ 10
+225.0
+ 20
+80.20907890592215
+ 10
+225.0
+ 20
+70.90911547882742
+ 10
+225.0
+ 20
+62.566448718215725
+ 10
+225.0
+ 20
+55.59941477140673
+ 10
+225.0
+ 20
+50.357369812293555
+ 10
+225.0
+ 20
+47.10317186399979
+ 10
+225.0
+ 20
+46.0
+  0
+LWPOLYLINE
+  5
+150
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+56.7403368295937
+ 10
+215.4
+ 20
+57.143408943565646
+ 10
+215.4
+ 20
+57.54141219183647
+ 10
+215.4
+ 20
+57.92934145263234
+ 10
+215.4
+ 20
+58.30231829041695
+ 10
+215.4
+ 20
+58.65565230504889
+ 10
+215.4
+ 20
+58.98490011628519
+ 10
+215.4
+ 20
+59.28592124186525
+ 10
+215.4
+ 20
+59.5549301664786
+ 10
+215.4
+ 20
+59.788543946815565
+ 10
+215.4
+ 20
+59.983824754042416
+ 10
+215.4
+ 20
+60.138316818703785
+ 10
+215.4
+ 20
+60.2500773134483
+ 10
+215.4
+ 20
+60.3177007852094
+ 10
+215.4
+ 20
+60.340336829593696
+  0
+LWPOLYLINE
+  5
+151
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+60.340336829593696
+ 10
+215.4
+ 20
+60.2500773134483
+ 10
+215.4
+ 20
+59.983824754042416
+ 10
+215.4
+ 20
+59.5549301664786
+ 10
+215.4
+ 20
+58.98490011628519
+ 10
+215.4
+ 20
+58.30231829041695
+ 10
+215.4
+ 20
+57.54141219183647
+ 10
+215.4
+ 20
+56.7403368295937
+ 10
+215.4
+ 20
+55.93926146735093
+ 10
+215.4
+ 20
+55.178355368770454
+ 10
+215.4
+ 20
+54.495773542902214
+ 10
+215.4
+ 20
+53.925743492708804
+ 10
+215.4
+ 20
+53.49684890514499
+ 10
+215.4
+ 20
+53.2305963457391
+ 10
+215.4
+ 20
+53.14033682959371
+  0
+LWPOLYLINE
+  5
+152
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+53.14033682959371
+ 10
+215.4
+ 20
+53.162972873978006
+ 10
+215.4
+ 20
+53.2305963457391
+ 10
+215.4
+ 20
+53.34235684048362
+ 10
+215.4
+ 20
+53.49684890514499
+ 10
+215.4
+ 20
+53.69212971237184
+ 10
+215.4
+ 20
+53.925743492708804
+ 10
+215.4
+ 20
+54.19475241732215
+ 10
+215.4
+ 20
+54.495773542902214
+ 10
+215.4
+ 20
+54.825021354138514
+ 10
+215.4
+ 20
+55.178355368770454
+ 10
+215.4
+ 20
+55.55133220655506
+ 10
+215.4
+ 20
+55.93926146735093
+ 10
+215.4
+ 20
+56.33726471562176
+ 10
+215.4
+ 20
+56.7403368295937
+  0
+LWPOLYLINE
+  5
+153
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+76.22339643485674
+ 10
+215.4
+ 20
+76.62646854882868
+ 10
+215.4
+ 20
+77.02447179709952
+ 10
+215.4
+ 20
+77.41240105789538
+ 10
+215.4
+ 20
+77.78537789567999
+ 10
+215.4
+ 20
+78.13871191031194
+ 10
+215.4
+ 20
+78.46795972154823
+ 10
+215.4
+ 20
+78.76898084712829
+ 10
+215.4
+ 20
+79.03798977174165
+ 10
+215.4
+ 20
+79.27160355207862
+ 10
+215.4
+ 20
+79.46688435930545
+ 10
+215.4
+ 20
+79.62137642396682
+ 10
+215.4
+ 20
+79.73313691871135
+ 10
+215.4
+ 20
+79.80076039047243
+ 10
+215.4
+ 20
+79.82339643485675
+  0
+LWPOLYLINE
+  5
+154
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+79.82339643485675
+ 10
+215.4
+ 20
+79.73313691871135
+ 10
+215.4
+ 20
+79.46688435930545
+ 10
+215.4
+ 20
+79.03798977174165
+ 10
+215.4
+ 20
+78.46795972154823
+ 10
+215.4
+ 20
+77.78537789567999
+ 10
+215.4
+ 20
+77.02447179709952
+ 10
+215.4
+ 20
+76.22339643485674
+ 10
+215.4
+ 20
+75.42232107261397
+ 10
+215.4
+ 20
+74.6614149740335
+ 10
+215.4
+ 20
+73.97883314816526
+ 10
+215.4
+ 20
+73.40880309797184
+ 10
+215.4
+ 20
+72.97990851040804
+ 10
+215.4
+ 20
+72.71365595100214
+ 10
+215.4
+ 20
+72.62339643485674
+  0
+LWPOLYLINE
+  5
+155
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+72.62339643485674
+ 10
+215.4
+ 20
+72.64603247924106
+ 10
+215.4
+ 20
+72.71365595100214
+ 10
+215.4
+ 20
+72.82541644574667
+ 10
+215.4
+ 20
+72.97990851040804
+ 10
+215.4
+ 20
+73.17518931763487
+ 10
+215.4
+ 20
+73.40880309797184
+ 10
+215.4
+ 20
+73.6778120225852
+ 10
+215.4
+ 20
+73.97883314816526
+ 10
+215.4
+ 20
+74.30808095940155
+ 10
+215.4
+ 20
+74.6614149740335
+ 10
+215.4
+ 20
+75.03439181181811
+ 10
+215.4
+ 20
+75.42232107261397
+ 10
+215.4
+ 20
+75.82032432088481
+ 10
+215.4
+ 20
+76.22339643485674
+  0
+LWPOLYLINE
+  5
+156
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+103.77660356514325
+ 10
+215.4
+ 20
+104.17967567911518
+ 10
+215.4
+ 20
+104.57767892738602
+ 10
+215.4
+ 20
+104.96560818818187
+ 10
+215.4
+ 20
+105.3385850259665
+ 10
+215.4
+ 20
+105.69191904059844
+ 10
+215.4
+ 20
+106.02116685183472
+ 10
+215.4
+ 20
+106.32218797741479
+ 10
+215.4
+ 20
+106.59119690202814
+ 10
+215.4
+ 20
+106.82481068236511
+ 10
+215.4
+ 20
+107.02009148959195
+ 10
+215.4
+ 20
+107.17458355425333
+ 10
+215.4
+ 20
+107.28634404899785
+ 10
+215.4
+ 20
+107.35396752075894
+ 10
+215.4
+ 20
+107.37660356514326
+  0
+LWPOLYLINE
+  5
+157
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+107.37660356514326
+ 10
+215.4
+ 20
+107.28634404899785
+ 10
+215.4
+ 20
+107.02009148959195
+ 10
+215.4
+ 20
+106.59119690202814
+ 10
+215.4
+ 20
+106.02116685183472
+ 10
+215.4
+ 20
+105.3385850259665
+ 10
+215.4
+ 20
+104.57767892738602
+ 10
+215.4
+ 20
+103.77660356514325
+ 10
+215.4
+ 20
+102.97552820290048
+ 10
+215.4
+ 20
+102.21462210432
+ 10
+215.4
+ 20
+101.53204027845177
+ 10
+215.4
+ 20
+100.96201022825835
+ 10
+215.4
+ 20
+100.53311564069455
+ 10
+215.4
+ 20
+100.26686308128865
+ 10
+215.4
+ 20
+100.17660356514324
+  0
+LWPOLYLINE
+  5
+158
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+100.17660356514324
+ 10
+215.4
+ 20
+100.19923960952755
+ 10
+215.4
+ 20
+100.26686308128865
+ 10
+215.4
+ 20
+100.37862357603316
+ 10
+215.4
+ 20
+100.53311564069455
+ 10
+215.4
+ 20
+100.72839644792138
+ 10
+215.4
+ 20
+100.96201022825835
+ 10
+215.4
+ 20
+101.23101915287171
+ 10
+215.4
+ 20
+101.53204027845177
+ 10
+215.4
+ 20
+101.86128808968806
+ 10
+215.4
+ 20
+102.21462210432
+ 10
+215.4
+ 20
+102.58759894210462
+ 10
+215.4
+ 20
+102.97552820290048
+ 10
+215.4
+ 20
+103.37353145117132
+ 10
+215.4
+ 20
+103.77660356514325
+  0
+LWPOLYLINE
+  5
+159
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+123.2596631704063
+ 10
+215.4
+ 20
+123.66273528437823
+ 10
+215.4
+ 20
+124.06073853264907
+ 10
+215.4
+ 20
+124.44866779344493
+ 10
+215.4
+ 20
+124.82164463122953
+ 10
+215.4
+ 20
+125.17497864586149
+ 10
+215.4
+ 20
+125.50422645709777
+ 10
+215.4
+ 20
+125.80524758267784
+ 10
+215.4
+ 20
+126.0742565072912
+ 10
+215.4
+ 20
+126.30787028762816
+ 10
+215.4
+ 20
+126.503151094855
+ 10
+215.4
+ 20
+126.65764315951637
+ 10
+215.4
+ 20
+126.7694036542609
+ 10
+215.4
+ 20
+126.83702712602198
+ 10
+215.4
+ 20
+126.8596631704063
+  0
+LWPOLYLINE
+  5
+15A
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+126.8596631704063
+ 10
+215.4
+ 20
+126.7694036542609
+ 10
+215.4
+ 20
+126.503151094855
+ 10
+215.4
+ 20
+126.0742565072912
+ 10
+215.4
+ 20
+125.50422645709777
+ 10
+215.4
+ 20
+124.82164463122953
+ 10
+215.4
+ 20
+124.06073853264907
+ 10
+215.4
+ 20
+123.2596631704063
+ 10
+215.4
+ 20
+122.45858780816351
+ 10
+215.4
+ 20
+121.69768170958304
+ 10
+215.4
+ 20
+121.01509988371481
+ 10
+215.4
+ 20
+120.44506983352139
+ 10
+215.4
+ 20
+120.01617524595758
+ 10
+215.4
+ 20
+119.74992268655168
+ 10
+215.4
+ 20
+119.65966317040629
+  0
+LWPOLYLINE
+  5
+15B
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+119.65966317040629
+ 10
+215.4
+ 20
+119.68229921479059
+ 10
+215.4
+ 20
+119.74992268655168
+ 10
+215.4
+ 20
+119.8616831812962
+ 10
+215.4
+ 20
+120.01617524595758
+ 10
+215.4
+ 20
+120.21145605318443
+ 10
+215.4
+ 20
+120.44506983352139
+ 10
+215.4
+ 20
+120.71407875813475
+ 10
+215.4
+ 20
+121.01509988371481
+ 10
+215.4
+ 20
+121.3443476949511
+ 10
+215.4
+ 20
+121.69768170958304
+ 10
+215.4
+ 20
+122.07065854736766
+ 10
+215.4
+ 20
+122.45858780816351
+ 10
+215.4
+ 20
+122.85659105643435
+ 10
+215.4
+ 20
+123.2596631704063
+  0
+LWPOLYLINE
+  5
+15C
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+56.7403368295937
+ 10
+225.0
+ 20
+57.143408943565646
+ 10
+225.0
+ 20
+57.54141219183647
+ 10
+225.0
+ 20
+57.92934145263234
+ 10
+225.0
+ 20
+58.30231829041695
+ 10
+225.0
+ 20
+58.65565230504889
+ 10
+225.0
+ 20
+58.98490011628519
+ 10
+225.0
+ 20
+59.28592124186525
+ 10
+225.0
+ 20
+59.5549301664786
+ 10
+225.0
+ 20
+59.788543946815565
+ 10
+225.0
+ 20
+59.983824754042416
+ 10
+225.0
+ 20
+60.138316818703785
+ 10
+225.0
+ 20
+60.2500773134483
+ 10
+225.0
+ 20
+60.3177007852094
+ 10
+225.0
+ 20
+60.340336829593696
+  0
+LWPOLYLINE
+  5
+15D
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+60.340336829593696
+ 10
+225.0
+ 20
+60.2500773134483
+ 10
+225.0
+ 20
+59.983824754042416
+ 10
+225.0
+ 20
+59.5549301664786
+ 10
+225.0
+ 20
+58.98490011628519
+ 10
+225.0
+ 20
+58.30231829041695
+ 10
+225.0
+ 20
+57.54141219183647
+ 10
+225.0
+ 20
+56.7403368295937
+ 10
+225.0
+ 20
+55.93926146735093
+ 10
+225.0
+ 20
+55.178355368770454
+ 10
+225.0
+ 20
+54.495773542902214
+ 10
+225.0
+ 20
+53.925743492708804
+ 10
+225.0
+ 20
+53.49684890514499
+ 10
+225.0
+ 20
+53.2305963457391
+ 10
+225.0
+ 20
+53.14033682959371
+  0
+LWPOLYLINE
+  5
+15E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+53.14033682959371
+ 10
+225.0
+ 20
+53.162972873978006
+ 10
+225.0
+ 20
+53.2305963457391
+ 10
+225.0
+ 20
+53.34235684048362
+ 10
+225.0
+ 20
+53.49684890514499
+ 10
+225.0
+ 20
+53.69212971237184
+ 10
+225.0
+ 20
+53.925743492708804
+ 10
+225.0
+ 20
+54.19475241732215
+ 10
+225.0
+ 20
+54.495773542902214
+ 10
+225.0
+ 20
+54.825021354138514
+ 10
+225.0
+ 20
+55.178355368770454
+ 10
+225.0
+ 20
+55.55133220655506
+ 10
+225.0
+ 20
+55.93926146735093
+ 10
+225.0
+ 20
+56.33726471562176
+ 10
+225.0
+ 20
+56.7403368295937
+  0
+LWPOLYLINE
+  5
+15F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+76.22339643485674
+ 10
+225.0
+ 20
+76.62646854882868
+ 10
+225.0
+ 20
+77.02447179709952
+ 10
+225.0
+ 20
+77.41240105789538
+ 10
+225.0
+ 20
+77.78537789567999
+ 10
+225.0
+ 20
+78.13871191031194
+ 10
+225.0
+ 20
+78.46795972154823
+ 10
+225.0
+ 20
+78.76898084712829
+ 10
+225.0
+ 20
+79.03798977174165
+ 10
+225.0
+ 20
+79.27160355207862
+ 10
+225.0
+ 20
+79.46688435930545
+ 10
+225.0
+ 20
+79.62137642396682
+ 10
+225.0
+ 20
+79.73313691871135
+ 10
+225.0
+ 20
+79.80076039047243
+ 10
+225.0
+ 20
+79.82339643485675
+  0
+LWPOLYLINE
+  5
+160
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+79.82339643485675
+ 10
+225.0
+ 20
+79.73313691871135
+ 10
+225.0
+ 20
+79.46688435930545
+ 10
+225.0
+ 20
+79.03798977174165
+ 10
+225.0
+ 20
+78.46795972154823
+ 10
+225.0
+ 20
+77.78537789567999
+ 10
+225.0
+ 20
+77.02447179709952
+ 10
+225.0
+ 20
+76.22339643485674
+ 10
+225.0
+ 20
+75.42232107261397
+ 10
+225.0
+ 20
+74.6614149740335
+ 10
+225.0
+ 20
+73.97883314816526
+ 10
+225.0
+ 20
+73.40880309797184
+ 10
+225.0
+ 20
+72.97990851040804
+ 10
+225.0
+ 20
+72.71365595100214
+ 10
+225.0
+ 20
+72.62339643485674
+  0
+LWPOLYLINE
+  5
+161
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+72.62339643485674
+ 10
+225.0
+ 20
+72.64603247924106
+ 10
+225.0
+ 20
+72.71365595100214
+ 10
+225.0
+ 20
+72.82541644574667
+ 10
+225.0
+ 20
+72.97990851040804
+ 10
+225.0
+ 20
+73.17518931763487
+ 10
+225.0
+ 20
+73.40880309797184
+ 10
+225.0
+ 20
+73.6778120225852
+ 10
+225.0
+ 20
+73.97883314816526
+ 10
+225.0
+ 20
+74.30808095940155
+ 10
+225.0
+ 20
+74.6614149740335
+ 10
+225.0
+ 20
+75.03439181181811
+ 10
+225.0
+ 20
+75.42232107261397
+ 10
+225.0
+ 20
+75.82032432088481
+ 10
+225.0
+ 20
+76.22339643485674
+  0
+LWPOLYLINE
+  5
+162
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+103.77660356514325
+ 10
+225.0
+ 20
+104.17967567911518
+ 10
+225.0
+ 20
+104.57767892738602
+ 10
+225.0
+ 20
+104.96560818818187
+ 10
+225.0
+ 20
+105.3385850259665
+ 10
+225.0
+ 20
+105.69191904059844
+ 10
+225.0
+ 20
+106.02116685183472
+ 10
+225.0
+ 20
+106.32218797741479
+ 10
+225.0
+ 20
+106.59119690202814
+ 10
+225.0
+ 20
+106.82481068236511
+ 10
+225.0
+ 20
+107.02009148959195
+ 10
+225.0
+ 20
+107.17458355425333
+ 10
+225.0
+ 20
+107.28634404899785
+ 10
+225.0
+ 20
+107.35396752075894
+ 10
+225.0
+ 20
+107.37660356514326
+  0
+LWPOLYLINE
+  5
+163
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+107.37660356514326
+ 10
+225.0
+ 20
+107.28634404899785
+ 10
+225.0
+ 20
+107.02009148959195
+ 10
+225.0
+ 20
+106.59119690202814
+ 10
+225.0
+ 20
+106.02116685183472
+ 10
+225.0
+ 20
+105.3385850259665
+ 10
+225.0
+ 20
+104.57767892738602
+ 10
+225.0
+ 20
+103.77660356514325
+ 10
+225.0
+ 20
+102.97552820290048
+ 10
+225.0
+ 20
+102.21462210432
+ 10
+225.0
+ 20
+101.53204027845177
+ 10
+225.0
+ 20
+100.96201022825835
+ 10
+225.0
+ 20
+100.53311564069455
+ 10
+225.0
+ 20
+100.26686308128865
+ 10
+225.0
+ 20
+100.17660356514324
+  0
+LWPOLYLINE
+  5
+164
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+100.17660356514324
+ 10
+225.0
+ 20
+100.19923960952755
+ 10
+225.0
+ 20
+100.26686308128865
+ 10
+225.0
+ 20
+100.37862357603316
+ 10
+225.0
+ 20
+100.53311564069455
+ 10
+225.0
+ 20
+100.72839644792138
+ 10
+225.0
+ 20
+100.96201022825835
+ 10
+225.0
+ 20
+101.23101915287171
+ 10
+225.0
+ 20
+101.53204027845177
+ 10
+225.0
+ 20
+101.86128808968806
+ 10
+225.0
+ 20
+102.21462210432
+ 10
+225.0
+ 20
+102.58759894210462
+ 10
+225.0
+ 20
+102.97552820290048
+ 10
+225.0
+ 20
+103.37353145117132
+ 10
+225.0
+ 20
+103.77660356514325
+  0
+LWPOLYLINE
+  5
+165
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+123.2596631704063
+ 10
+225.0
+ 20
+123.66273528437823
+ 10
+225.0
+ 20
+124.06073853264907
+ 10
+225.0
+ 20
+124.44866779344493
+ 10
+225.0
+ 20
+124.82164463122953
+ 10
+225.0
+ 20
+125.17497864586149
+ 10
+225.0
+ 20
+125.50422645709777
+ 10
+225.0
+ 20
+125.80524758267784
+ 10
+225.0
+ 20
+126.0742565072912
+ 10
+225.0
+ 20
+126.30787028762816
+ 10
+225.0
+ 20
+126.503151094855
+ 10
+225.0
+ 20
+126.65764315951637
+ 10
+225.0
+ 20
+126.7694036542609
+ 10
+225.0
+ 20
+126.83702712602198
+ 10
+225.0
+ 20
+126.8596631704063
+  0
+LWPOLYLINE
+  5
+166
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+126.8596631704063
+ 10
+225.0
+ 20
+126.7694036542609
+ 10
+225.0
+ 20
+126.503151094855
+ 10
+225.0
+ 20
+126.0742565072912
+ 10
+225.0
+ 20
+125.50422645709777
+ 10
+225.0
+ 20
+124.82164463122953
+ 10
+225.0
+ 20
+124.06073853264907
+ 10
+225.0
+ 20
+123.2596631704063
+ 10
+225.0
+ 20
+122.45858780816351
+ 10
+225.0
+ 20
+121.69768170958304
+ 10
+225.0
+ 20
+121.01509988371481
+ 10
+225.0
+ 20
+120.44506983352139
+ 10
+225.0
+ 20
+120.01617524595758
+ 10
+225.0
+ 20
+119.74992268655168
+ 10
+225.0
+ 20
+119.65966317040629
+  0
+LWPOLYLINE
+  5
+167
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+225.0
+ 20
+119.65966317040629
+ 10
+225.0
+ 20
+119.68229921479059
+ 10
+225.0
+ 20
+119.74992268655168
+ 10
+225.0
+ 20
+119.8616831812962
+ 10
+225.0
+ 20
+120.01617524595758
+ 10
+225.0
+ 20
+120.21145605318443
+ 10
+225.0
+ 20
+120.44506983352139
+ 10
+225.0
+ 20
+120.71407875813475
+ 10
+225.0
+ 20
+121.01509988371481
+ 10
+225.0
+ 20
+121.3443476949511
+ 10
+225.0
+ 20
+121.69768170958304
+ 10
+225.0
+ 20
+122.07065854736766
+ 10
+225.0
+ 20
+122.45858780816351
+ 10
+225.0
+ 20
+122.85659105643435
+ 10
+225.0
+ 20
+123.2596631704063
+  0
+LWPOLYLINE
+  5
+168
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+90.0
+ 10
+34.6
+ 20
+94.9264369485455
+ 10
+34.6
+ 20
+99.79092109407785
+ 10
+34.6
+ 20
+104.53227872602739
+ 10
+34.6
+ 20
+109.09088452117257
+ 10
+34.6
+ 20
+113.40941136667479
+ 10
+34.6
+ 20
+117.43355128178428
+ 10
+34.6
+ 20
+121.11269837220806
+ 10
+34.6
+ 20
+124.40058522859326
+ 10
+34.6
+ 20
+127.25586476604448
+ 10
+34.6
+ 20
+129.64263018770643
+ 10
+34.6
+ 20
+131.53086653356814
+ 10
+34.6
+ 20
+132.8968281360002
+ 10
+34.6
+ 20
+133.72333723530264
+ 10
+34.6
+ 20
+134.0
+  0
+LWPOLYLINE
+  5
+169
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+46.0
+ 10
+34.6
+ 20
+46.27666276469735
+ 10
+34.6
+ 20
+47.10317186399979
+ 10
+34.6
+ 20
+48.469133466431856
+ 10
+34.6
+ 20
+50.357369812293555
+ 10
+34.6
+ 20
+52.744135233955504
+ 10
+34.6
+ 20
+55.59941477140664
+ 10
+34.6
+ 20
+58.88730162779193
+ 10
+34.6
+ 20
+62.566448718215725
+ 10
+34.6
+ 20
+66.5905886333252
+ 10
+34.6
+ 20
+70.90911547882742
+ 10
+34.6
+ 20
+75.46772127397261
+ 10
+34.6
+ 20
+80.20907890592215
+ 10
+34.6
+ 20
+85.0735630514544
+ 10
+34.6
+ 20
+90.0
+  0
+LWPOLYLINE
+  5
+16A
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+90.0
+ 10
+25.0
+ 20
+94.9264369485455
+ 10
+25.0
+ 20
+99.79092109407785
+ 10
+25.0
+ 20
+104.53227872602739
+ 10
+25.0
+ 20
+109.09088452117257
+ 10
+25.0
+ 20
+113.40941136667479
+ 10
+25.0
+ 20
+117.43355128178428
+ 10
+25.0
+ 20
+121.11269837220806
+ 10
+25.0
+ 20
+124.40058522859326
+ 10
+25.0
+ 20
+127.25586476604448
+ 10
+25.0
+ 20
+129.64263018770643
+ 10
+25.0
+ 20
+131.53086653356814
+ 10
+25.0
+ 20
+132.8968281360002
+ 10
+25.0
+ 20
+133.72333723530264
+ 10
+25.0
+ 20
+134.0
+  0
+LWPOLYLINE
+  5
+16B
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+46.0
+ 10
+25.0
+ 20
+46.27666276469735
+ 10
+25.0
+ 20
+47.10317186399979
+ 10
+25.0
+ 20
+48.469133466431856
+ 10
+25.0
+ 20
+50.357369812293555
+ 10
+25.0
+ 20
+52.744135233955504
+ 10
+25.0
+ 20
+55.59941477140664
+ 10
+25.0
+ 20
+58.88730162779193
+ 10
+25.0
+ 20
+62.566448718215725
+ 10
+25.0
+ 20
+66.5905886333252
+ 10
+25.0
+ 20
+70.90911547882742
+ 10
+25.0
+ 20
+75.46772127397261
+ 10
+25.0
+ 20
+80.20907890592215
+ 10
+25.0
+ 20
+85.0735630514544
+ 10
+25.0
+ 20
+90.0
+  0
+LWPOLYLINE
+  5
+16C
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+56.7403368295937
+ 10
+34.6
+ 20
+57.143408943565646
+ 10
+34.6
+ 20
+57.54141219183647
+ 10
+34.6
+ 20
+57.92934145263234
+ 10
+34.6
+ 20
+58.30231829041695
+ 10
+34.6
+ 20
+58.65565230504889
+ 10
+34.6
+ 20
+58.98490011628519
+ 10
+34.6
+ 20
+59.28592124186525
+ 10
+34.6
+ 20
+59.5549301664786
+ 10
+34.6
+ 20
+59.788543946815565
+ 10
+34.6
+ 20
+59.983824754042416
+ 10
+34.6
+ 20
+60.138316818703785
+ 10
+34.6
+ 20
+60.2500773134483
+ 10
+34.6
+ 20
+60.3177007852094
+ 10
+34.6
+ 20
+60.340336829593696
+  0
+LWPOLYLINE
+  5
+16D
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+60.340336829593696
+ 10
+34.6
+ 20
+60.2500773134483
+ 10
+34.6
+ 20
+59.983824754042416
+ 10
+34.6
+ 20
+59.5549301664786
+ 10
+34.6
+ 20
+58.98490011628519
+ 10
+34.6
+ 20
+58.30231829041695
+ 10
+34.6
+ 20
+57.54141219183647
+ 10
+34.6
+ 20
+56.7403368295937
+ 10
+34.6
+ 20
+55.93926146735093
+ 10
+34.6
+ 20
+55.178355368770454
+ 10
+34.6
+ 20
+54.495773542902214
+ 10
+34.6
+ 20
+53.925743492708804
+ 10
+34.6
+ 20
+53.49684890514499
+ 10
+34.6
+ 20
+53.2305963457391
+ 10
+34.6
+ 20
+53.14033682959371
+  0
+LWPOLYLINE
+  5
+16E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+53.14033682959371
+ 10
+34.6
+ 20
+53.162972873978006
+ 10
+34.6
+ 20
+53.2305963457391
+ 10
+34.6
+ 20
+53.34235684048362
+ 10
+34.6
+ 20
+53.49684890514499
+ 10
+34.6
+ 20
+53.69212971237184
+ 10
+34.6
+ 20
+53.925743492708804
+ 10
+34.6
+ 20
+54.19475241732215
+ 10
+34.6
+ 20
+54.495773542902214
+ 10
+34.6
+ 20
+54.825021354138514
+ 10
+34.6
+ 20
+55.178355368770454
+ 10
+34.6
+ 20
+55.55133220655506
+ 10
+34.6
+ 20
+55.93926146735093
+ 10
+34.6
+ 20
+56.33726471562176
+ 10
+34.6
+ 20
+56.7403368295937
+  0
+LWPOLYLINE
+  5
+16F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+76.22339643485674
+ 10
+34.6
+ 20
+76.62646854882868
+ 10
+34.6
+ 20
+77.02447179709952
+ 10
+34.6
+ 20
+77.41240105789538
+ 10
+34.6
+ 20
+77.78537789567999
+ 10
+34.6
+ 20
+78.13871191031194
+ 10
+34.6
+ 20
+78.46795972154823
+ 10
+34.6
+ 20
+78.76898084712829
+ 10
+34.6
+ 20
+79.03798977174165
+ 10
+34.6
+ 20
+79.27160355207862
+ 10
+34.6
+ 20
+79.46688435930545
+ 10
+34.6
+ 20
+79.62137642396682
+ 10
+34.6
+ 20
+79.73313691871135
+ 10
+34.6
+ 20
+79.80076039047243
+ 10
+34.6
+ 20
+79.82339643485675
+  0
+LWPOLYLINE
+  5
+170
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+79.82339643485675
+ 10
+34.6
+ 20
+79.73313691871135
+ 10
+34.6
+ 20
+79.46688435930545
+ 10
+34.6
+ 20
+79.03798977174165
+ 10
+34.6
+ 20
+78.46795972154823
+ 10
+34.6
+ 20
+77.78537789567999
+ 10
+34.6
+ 20
+77.02447179709952
+ 10
+34.6
+ 20
+76.22339643485674
+ 10
+34.6
+ 20
+75.42232107261397
+ 10
+34.6
+ 20
+74.6614149740335
+ 10
+34.6
+ 20
+73.97883314816526
+ 10
+34.6
+ 20
+73.40880309797184
+ 10
+34.6
+ 20
+72.97990851040804
+ 10
+34.6
+ 20
+72.71365595100214
+ 10
+34.6
+ 20
+72.62339643485674
+  0
+LWPOLYLINE
+  5
+171
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+72.62339643485674
+ 10
+34.6
+ 20
+72.64603247924106
+ 10
+34.6
+ 20
+72.71365595100214
+ 10
+34.6
+ 20
+72.82541644574667
+ 10
+34.6
+ 20
+72.97990851040804
+ 10
+34.6
+ 20
+73.17518931763487
+ 10
+34.6
+ 20
+73.40880309797184
+ 10
+34.6
+ 20
+73.6778120225852
+ 10
+34.6
+ 20
+73.97883314816526
+ 10
+34.6
+ 20
+74.30808095940155
+ 10
+34.6
+ 20
+74.6614149740335
+ 10
+34.6
+ 20
+75.03439181181811
+ 10
+34.6
+ 20
+75.42232107261397
+ 10
+34.6
+ 20
+75.82032432088481
+ 10
+34.6
+ 20
+76.22339643485674
+  0
+LWPOLYLINE
+  5
+172
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+103.77660356514325
+ 10
+34.6
+ 20
+104.17967567911518
+ 10
+34.6
+ 20
+104.57767892738602
+ 10
+34.6
+ 20
+104.96560818818187
+ 10
+34.6
+ 20
+105.3385850259665
+ 10
+34.6
+ 20
+105.69191904059844
+ 10
+34.6
+ 20
+106.02116685183472
+ 10
+34.6
+ 20
+106.32218797741479
+ 10
+34.6
+ 20
+106.59119690202814
+ 10
+34.6
+ 20
+106.82481068236511
+ 10
+34.6
+ 20
+107.02009148959195
+ 10
+34.6
+ 20
+107.17458355425333
+ 10
+34.6
+ 20
+107.28634404899785
+ 10
+34.6
+ 20
+107.35396752075894
+ 10
+34.6
+ 20
+107.37660356514326
+  0
+LWPOLYLINE
+  5
+173
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+107.37660356514326
+ 10
+34.6
+ 20
+107.28634404899785
+ 10
+34.6
+ 20
+107.02009148959195
+ 10
+34.6
+ 20
+106.59119690202814
+ 10
+34.6
+ 20
+106.02116685183472
+ 10
+34.6
+ 20
+105.3385850259665
+ 10
+34.6
+ 20
+104.57767892738602
+ 10
+34.6
+ 20
+103.77660356514325
+ 10
+34.6
+ 20
+102.97552820290048
+ 10
+34.6
+ 20
+102.21462210432
+ 10
+34.6
+ 20
+101.53204027845177
+ 10
+34.6
+ 20
+100.96201022825835
+ 10
+34.6
+ 20
+100.53311564069455
+ 10
+34.6
+ 20
+100.26686308128865
+ 10
+34.6
+ 20
+100.17660356514324
+  0
+LWPOLYLINE
+  5
+174
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+100.17660356514324
+ 10
+34.6
+ 20
+100.19923960952755
+ 10
+34.6
+ 20
+100.26686308128865
+ 10
+34.6
+ 20
+100.37862357603316
+ 10
+34.6
+ 20
+100.53311564069455
+ 10
+34.6
+ 20
+100.72839644792138
+ 10
+34.6
+ 20
+100.96201022825835
+ 10
+34.6
+ 20
+101.23101915287171
+ 10
+34.6
+ 20
+101.53204027845177
+ 10
+34.6
+ 20
+101.86128808968806
+ 10
+34.6
+ 20
+102.21462210432
+ 10
+34.6
+ 20
+102.58759894210462
+ 10
+34.6
+ 20
+102.97552820290048
+ 10
+34.6
+ 20
+103.37353145117132
+ 10
+34.6
+ 20
+103.77660356514325
+  0
+LWPOLYLINE
+  5
+175
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+123.2596631704063
+ 10
+34.6
+ 20
+123.66273528437823
+ 10
+34.6
+ 20
+124.06073853264907
+ 10
+34.6
+ 20
+124.44866779344493
+ 10
+34.6
+ 20
+124.82164463122953
+ 10
+34.6
+ 20
+125.17497864586149
+ 10
+34.6
+ 20
+125.50422645709777
+ 10
+34.6
+ 20
+125.80524758267784
+ 10
+34.6
+ 20
+126.0742565072912
+ 10
+34.6
+ 20
+126.30787028762816
+ 10
+34.6
+ 20
+126.503151094855
+ 10
+34.6
+ 20
+126.65764315951637
+ 10
+34.6
+ 20
+126.7694036542609
+ 10
+34.6
+ 20
+126.83702712602198
+ 10
+34.6
+ 20
+126.8596631704063
+  0
+LWPOLYLINE
+  5
+176
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+126.8596631704063
+ 10
+34.6
+ 20
+126.7694036542609
+ 10
+34.6
+ 20
+126.503151094855
+ 10
+34.6
+ 20
+126.0742565072912
+ 10
+34.6
+ 20
+125.50422645709777
+ 10
+34.6
+ 20
+124.82164463122953
+ 10
+34.6
+ 20
+124.06073853264907
+ 10
+34.6
+ 20
+123.2596631704063
+ 10
+34.6
+ 20
+122.45858780816351
+ 10
+34.6
+ 20
+121.69768170958304
+ 10
+34.6
+ 20
+121.01509988371481
+ 10
+34.6
+ 20
+120.44506983352139
+ 10
+34.6
+ 20
+120.01617524595758
+ 10
+34.6
+ 20
+119.74992268655168
+ 10
+34.6
+ 20
+119.65966317040629
+  0
+LWPOLYLINE
+  5
+177
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+119.65966317040629
+ 10
+34.6
+ 20
+119.68229921479059
+ 10
+34.6
+ 20
+119.74992268655168
+ 10
+34.6
+ 20
+119.8616831812962
+ 10
+34.6
+ 20
+120.01617524595758
+ 10
+34.6
+ 20
+120.21145605318443
+ 10
+34.6
+ 20
+120.44506983352139
+ 10
+34.6
+ 20
+120.71407875813475
+ 10
+34.6
+ 20
+121.01509988371481
+ 10
+34.6
+ 20
+121.3443476949511
+ 10
+34.6
+ 20
+121.69768170958304
+ 10
+34.6
+ 20
+122.07065854736766
+ 10
+34.6
+ 20
+122.45858780816351
+ 10
+34.6
+ 20
+122.85659105643435
+ 10
+34.6
+ 20
+123.2596631704063
+  0
+LWPOLYLINE
+  5
+178
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+56.7403368295937
+ 10
+25.0
+ 20
+57.143408943565646
+ 10
+25.0
+ 20
+57.54141219183647
+ 10
+25.0
+ 20
+57.92934145263234
+ 10
+25.0
+ 20
+58.30231829041695
+ 10
+25.0
+ 20
+58.65565230504889
+ 10
+25.0
+ 20
+58.98490011628519
+ 10
+25.0
+ 20
+59.28592124186525
+ 10
+25.0
+ 20
+59.5549301664786
+ 10
+25.0
+ 20
+59.788543946815565
+ 10
+25.0
+ 20
+59.983824754042416
+ 10
+25.0
+ 20
+60.138316818703785
+ 10
+25.0
+ 20
+60.2500773134483
+ 10
+25.0
+ 20
+60.3177007852094
+ 10
+25.0
+ 20
+60.340336829593696
+  0
+LWPOLYLINE
+  5
+179
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+60.340336829593696
+ 10
+25.0
+ 20
+60.2500773134483
+ 10
+25.0
+ 20
+59.983824754042416
+ 10
+25.0
+ 20
+59.5549301664786
+ 10
+25.0
+ 20
+58.98490011628519
+ 10
+25.0
+ 20
+58.30231829041695
+ 10
+25.0
+ 20
+57.54141219183647
+ 10
+25.0
+ 20
+56.7403368295937
+ 10
+25.0
+ 20
+55.93926146735093
+ 10
+25.0
+ 20
+55.178355368770454
+ 10
+25.0
+ 20
+54.495773542902214
+ 10
+25.0
+ 20
+53.925743492708804
+ 10
+25.0
+ 20
+53.49684890514499
+ 10
+25.0
+ 20
+53.2305963457391
+ 10
+25.0
+ 20
+53.14033682959371
+  0
+LWPOLYLINE
+  5
+17A
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+53.14033682959371
+ 10
+25.0
+ 20
+53.162972873978006
+ 10
+25.0
+ 20
+53.2305963457391
+ 10
+25.0
+ 20
+53.34235684048362
+ 10
+25.0
+ 20
+53.49684890514499
+ 10
+25.0
+ 20
+53.69212971237184
+ 10
+25.0
+ 20
+53.925743492708804
+ 10
+25.0
+ 20
+54.19475241732215
+ 10
+25.0
+ 20
+54.495773542902214
+ 10
+25.0
+ 20
+54.825021354138514
+ 10
+25.0
+ 20
+55.178355368770454
+ 10
+25.0
+ 20
+55.55133220655506
+ 10
+25.0
+ 20
+55.93926146735093
+ 10
+25.0
+ 20
+56.33726471562176
+ 10
+25.0
+ 20
+56.7403368295937
+  0
+LWPOLYLINE
+  5
+17B
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+76.22339643485674
+ 10
+25.0
+ 20
+76.62646854882868
+ 10
+25.0
+ 20
+77.02447179709952
+ 10
+25.0
+ 20
+77.41240105789538
+ 10
+25.0
+ 20
+77.78537789567999
+ 10
+25.0
+ 20
+78.13871191031194
+ 10
+25.0
+ 20
+78.46795972154823
+ 10
+25.0
+ 20
+78.76898084712829
+ 10
+25.0
+ 20
+79.03798977174165
+ 10
+25.0
+ 20
+79.27160355207862
+ 10
+25.0
+ 20
+79.46688435930545
+ 10
+25.0
+ 20
+79.62137642396682
+ 10
+25.0
+ 20
+79.73313691871135
+ 10
+25.0
+ 20
+79.80076039047243
+ 10
+25.0
+ 20
+79.82339643485675
+  0
+LWPOLYLINE
+  5
+17C
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+79.82339643485675
+ 10
+25.0
+ 20
+79.73313691871135
+ 10
+25.0
+ 20
+79.46688435930545
+ 10
+25.0
+ 20
+79.03798977174165
+ 10
+25.0
+ 20
+78.46795972154823
+ 10
+25.0
+ 20
+77.78537789567999
+ 10
+25.0
+ 20
+77.02447179709952
+ 10
+25.0
+ 20
+76.22339643485674
+ 10
+25.0
+ 20
+75.42232107261397
+ 10
+25.0
+ 20
+74.6614149740335
+ 10
+25.0
+ 20
+73.97883314816526
+ 10
+25.0
+ 20
+73.40880309797184
+ 10
+25.0
+ 20
+72.97990851040804
+ 10
+25.0
+ 20
+72.71365595100214
+ 10
+25.0
+ 20
+72.62339643485674
+  0
+LWPOLYLINE
+  5
+17D
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+72.62339643485674
+ 10
+25.0
+ 20
+72.64603247924106
+ 10
+25.0
+ 20
+72.71365595100214
+ 10
+25.0
+ 20
+72.82541644574667
+ 10
+25.0
+ 20
+72.97990851040804
+ 10
+25.0
+ 20
+73.17518931763487
+ 10
+25.0
+ 20
+73.40880309797184
+ 10
+25.0
+ 20
+73.6778120225852
+ 10
+25.0
+ 20
+73.97883314816526
+ 10
+25.0
+ 20
+74.30808095940155
+ 10
+25.0
+ 20
+74.6614149740335
+ 10
+25.0
+ 20
+75.03439181181811
+ 10
+25.0
+ 20
+75.42232107261397
+ 10
+25.0
+ 20
+75.82032432088481
+ 10
+25.0
+ 20
+76.22339643485674
+  0
+LWPOLYLINE
+  5
+17E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+103.77660356514325
+ 10
+25.0
+ 20
+104.17967567911518
+ 10
+25.0
+ 20
+104.57767892738602
+ 10
+25.0
+ 20
+104.96560818818187
+ 10
+25.0
+ 20
+105.3385850259665
+ 10
+25.0
+ 20
+105.69191904059844
+ 10
+25.0
+ 20
+106.02116685183472
+ 10
+25.0
+ 20
+106.32218797741479
+ 10
+25.0
+ 20
+106.59119690202814
+ 10
+25.0
+ 20
+106.82481068236511
+ 10
+25.0
+ 20
+107.02009148959195
+ 10
+25.0
+ 20
+107.17458355425333
+ 10
+25.0
+ 20
+107.28634404899785
+ 10
+25.0
+ 20
+107.35396752075894
+ 10
+25.0
+ 20
+107.37660356514326
+  0
+LWPOLYLINE
+  5
+17F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+107.37660356514326
+ 10
+25.0
+ 20
+107.28634404899785
+ 10
+25.0
+ 20
+107.02009148959195
+ 10
+25.0
+ 20
+106.59119690202814
+ 10
+25.0
+ 20
+106.02116685183472
+ 10
+25.0
+ 20
+105.3385850259665
+ 10
+25.0
+ 20
+104.57767892738602
+ 10
+25.0
+ 20
+103.77660356514325
+ 10
+25.0
+ 20
+102.97552820290048
+ 10
+25.0
+ 20
+102.21462210432
+ 10
+25.0
+ 20
+101.53204027845177
+ 10
+25.0
+ 20
+100.96201022825835
+ 10
+25.0
+ 20
+100.53311564069455
+ 10
+25.0
+ 20
+100.26686308128865
+ 10
+25.0
+ 20
+100.17660356514324
+  0
+LWPOLYLINE
+  5
+180
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+100.17660356514324
+ 10
+25.0
+ 20
+100.19923960952755
+ 10
+25.0
+ 20
+100.26686308128865
+ 10
+25.0
+ 20
+100.37862357603316
+ 10
+25.0
+ 20
+100.53311564069455
+ 10
+25.0
+ 20
+100.72839644792138
+ 10
+25.0
+ 20
+100.96201022825835
+ 10
+25.0
+ 20
+101.23101915287171
+ 10
+25.0
+ 20
+101.53204027845177
+ 10
+25.0
+ 20
+101.86128808968806
+ 10
+25.0
+ 20
+102.21462210432
+ 10
+25.0
+ 20
+102.58759894210462
+ 10
+25.0
+ 20
+102.97552820290048
+ 10
+25.0
+ 20
+103.37353145117132
+ 10
+25.0
+ 20
+103.77660356514325
+  0
+LWPOLYLINE
+  5
+181
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+123.2596631704063
+ 10
+25.0
+ 20
+123.66273528437823
+ 10
+25.0
+ 20
+124.06073853264907
+ 10
+25.0
+ 20
+124.44866779344493
+ 10
+25.0
+ 20
+124.82164463122953
+ 10
+25.0
+ 20
+125.17497864586149
+ 10
+25.0
+ 20
+125.50422645709777
+ 10
+25.0
+ 20
+125.80524758267784
+ 10
+25.0
+ 20
+126.0742565072912
+ 10
+25.0
+ 20
+126.30787028762816
+ 10
+25.0
+ 20
+126.503151094855
+ 10
+25.0
+ 20
+126.65764315951637
+ 10
+25.0
+ 20
+126.7694036542609
+ 10
+25.0
+ 20
+126.83702712602198
+ 10
+25.0
+ 20
+126.8596631704063
+  0
+LWPOLYLINE
+  5
+182
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+126.8596631704063
+ 10
+25.0
+ 20
+126.7694036542609
+ 10
+25.0
+ 20
+126.503151094855
+ 10
+25.0
+ 20
+126.0742565072912
+ 10
+25.0
+ 20
+125.50422645709777
+ 10
+25.0
+ 20
+124.82164463122953
+ 10
+25.0
+ 20
+124.06073853264907
+ 10
+25.0
+ 20
+123.2596631704063
+ 10
+25.0
+ 20
+122.45858780816351
+ 10
+25.0
+ 20
+121.69768170958304
+ 10
+25.0
+ 20
+121.01509988371481
+ 10
+25.0
+ 20
+120.44506983352139
+ 10
+25.0
+ 20
+120.01617524595758
+ 10
+25.0
+ 20
+119.74992268655168
+ 10
+25.0
+ 20
+119.65966317040629
+  0
+LWPOLYLINE
+  5
+183
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+25.0
+ 20
+119.65966317040629
+ 10
+25.0
+ 20
+119.68229921479059
+ 10
+25.0
+ 20
+119.74992268655168
+ 10
+25.0
+ 20
+119.8616831812962
+ 10
+25.0
+ 20
+120.01617524595758
+ 10
+25.0
+ 20
+120.21145605318443
+ 10
+25.0
+ 20
+120.44506983352139
+ 10
+25.0
+ 20
+120.71407875813475
+ 10
+25.0
+ 20
+121.01509988371481
+ 10
+25.0
+ 20
+121.3443476949511
+ 10
+25.0
+ 20
+121.69768170958304
+ 10
+25.0
+ 20
+122.07065854736766
+ 10
+25.0
+ 20
+122.45858780816351
+ 10
+25.0
+ 20
+122.85659105643435
+ 10
+25.0
+ 20
+123.2596631704063
+  0
+LWPOLYLINE
+  5
+184
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+90.0
+ 10
+34.6
+ 20
+92.5527900551554
+ 10
+34.6
+ 20
+95.07347729420398
+ 10
+34.6
+ 20
+97.53036261257785
+ 10
+34.6
+ 20
+99.89254925188033
+ 10
+34.6
+ 20
+102.13033134454963
+ 10
+34.6
+ 20
+104.21556748237907
+ 10
+34.6
+ 20
+106.12203461105327
+ 10
+34.6
+ 20
+107.82575780027109
+ 10
+34.6
+ 20
+109.30531174240485
+ 10
+34.6
+ 20
+110.5420901881752
+ 10
+34.6
+ 20
+111.52053993103081
+ 10
+34.6
+ 20
+112.22835639774557
+ 10
+34.6
+ 20
+112.65663838556593
+ 10
+34.6
+ 20
+112.8
+  0
+LWPOLYLINE
+  5
+185
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+112.8
+ 10
+34.6
+ 20
+112.22835639774557
+ 10
+34.6
+ 20
+110.5420901881752
+ 10
+34.6
+ 20
+107.82575780027109
+ 10
+34.6
+ 20
+104.21556748237907
+ 10
+34.6
+ 20
+99.89254925188033
+ 10
+34.6
+ 20
+95.07347729420398
+ 10
+34.6
+ 20
+90.0
+ 10
+34.6
+ 20
+84.92652270579602
+ 10
+34.6
+ 20
+80.10745074811966
+ 10
+34.6
+ 20
+75.78443251762091
+ 10
+34.6
+ 20
+72.1742421997289
+ 10
+34.6
+ 20
+69.4579098118248
+ 10
+34.6
+ 20
+67.77164360225441
+ 10
+34.6
+ 20
+67.19999999999999
+  0
+LWPOLYLINE
+  5
+186
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+34.6
+ 20
+67.19999999999999
+ 10
+34.6
+ 20
+67.34336161443406
+ 10
+34.6
+ 20
+67.77164360225441
+ 10
+34.6
+ 20
+68.47946006896917
+ 10
+34.6
+ 20
+69.4579098118248
+ 10
+34.6
+ 20
+70.69468825759513
+ 10
+34.6
+ 20
+72.1742421997289
+ 10
+34.6
+ 20
+73.87796538894672
+ 10
+34.6
+ 20
+75.78443251762091
+ 10
+34.6
+ 20
+77.86966865545027
+ 10
+34.6
+ 20
+80.10745074811966
+ 10
+34.6
+ 20
+82.46963738742215
+ 10
+34.6
+ 20
+84.92652270579602
+ 10
+34.6
+ 20
+87.4472099448446
+ 10
+34.6
+ 20
+90.0
+  0
+LWPOLYLINE
+  5
+187
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+90.0
+ 10
+215.4
+ 20
+92.5527900551554
+ 10
+215.4
+ 20
+95.07347729420398
+ 10
+215.4
+ 20
+97.53036261257785
+ 10
+215.4
+ 20
+99.89254925188033
+ 10
+215.4
+ 20
+102.13033134454963
+ 10
+215.4
+ 20
+104.21556748237907
+ 10
+215.4
+ 20
+106.12203461105327
+ 10
+215.4
+ 20
+107.82575780027109
+ 10
+215.4
+ 20
+109.30531174240485
+ 10
+215.4
+ 20
+110.5420901881752
+ 10
+215.4
+ 20
+111.52053993103081
+ 10
+215.4
+ 20
+112.22835639774557
+ 10
+215.4
+ 20
+112.65663838556593
+ 10
+215.4
+ 20
+112.8
+  0
+LWPOLYLINE
+  5
+188
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+112.8
+ 10
+215.4
+ 20
+112.22835639774557
+ 10
+215.4
+ 20
+110.5420901881752
+ 10
+215.4
+ 20
+107.82575780027109
+ 10
+215.4
+ 20
+104.21556748237907
+ 10
+215.4
+ 20
+99.89254925188033
+ 10
+215.4
+ 20
+95.07347729420398
+ 10
+215.4
+ 20
+90.0
+ 10
+215.4
+ 20
+84.92652270579602
+ 10
+215.4
+ 20
+80.10745074811966
+ 10
+215.4
+ 20
+75.78443251762091
+ 10
+215.4
+ 20
+72.1742421997289
+ 10
+215.4
+ 20
+69.4579098118248
+ 10
+215.4
+ 20
+67.77164360225441
+ 10
+215.4
+ 20
+67.19999999999999
+  0
+LWPOLYLINE
+  5
+189
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+215.4
+ 20
+67.19999999999999
+ 10
+215.4
+ 20
+67.34336161443406
+ 10
+215.4
+ 20
+67.77164360225441
+ 10
+215.4
+ 20
+68.47946006896917
+ 10
+215.4
+ 20
+69.4579098118248
+ 10
+215.4
+ 20
+70.69468825759513
+ 10
+215.4
+ 20
+72.1742421997289
+ 10
+215.4
+ 20
+73.87796538894672
+ 10
+215.4
+ 20
+75.78443251762091
+ 10
+215.4
+ 20
+77.86966865545027
+ 10
+215.4
+ 20
+80.10745074811966
+ 10
+215.4
+ 20
+82.46963738742215
+ 10
+215.4
+ 20
+84.92652270579602
+ 10
+215.4
+ 20
+87.4472099448446
+ 10
+215.4
+ 20
+90.0
+  0
+LWPOLYLINE
+  5
+18A
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+157.0
+ 20
+144.0
+ 10
+156.59692788602806
+ 20
+144.0
+ 10
+156.19892463775724
+ 20
+144.0
+ 10
+155.81099537696136
+ 20
+144.0
+ 10
+155.43801853917677
+ 20
+144.0
+ 10
+155.08468452454483
+ 20
+144.0
+ 10
+154.7554367133085
+ 20
+144.0
+ 10
+154.45441558772845
+ 20
+144.0
+ 10
+154.18540666311512
+ 20
+144.0
+ 10
+153.95179288277814
+ 20
+144.0
+ 10
+153.75651207555129
+ 20
+144.0
+ 10
+153.60202001088993
+ 20
+144.0
+ 10
+153.49025951614541
+ 20
+144.0
+ 10
+153.42263604438432
+ 20
+144.0
+ 10
+153.4
+ 20
+144.0
+  0
+LWPOLYLINE
+  5
+18B
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+153.4
+ 20
+144.0
+ 10
+153.49025951614541
+ 20
+144.0
+ 10
+153.75651207555129
+ 20
+144.0
+ 10
+154.18540666311512
+ 20
+144.0
+ 10
+154.7554367133085
+ 20
+144.0
+ 10
+155.43801853917677
+ 20
+144.0
+ 10
+156.19892463775724
+ 20
+144.0
+ 10
+157.0
+ 20
+144.0
+ 10
+157.80107536224278
+ 20
+144.0
+ 10
+158.56198146082326
+ 20
+144.0
+ 10
+159.2445632866915
+ 20
+144.0
+ 10
+159.8145933368849
+ 20
+144.0
+ 10
+160.24348792444871
+ 20
+144.0
+ 10
+160.5097404838546
+ 20
+144.0
+ 10
+160.6
+ 20
+144.0
+  0
+LWPOLYLINE
+  5
+18C
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+160.6
+ 20
+144.0
+ 10
+160.5773639556157
+ 20
+144.0
+ 10
+160.5097404838546
+ 20
+144.0
+ 10
+160.3979799891101
+ 20
+144.0
+ 10
+160.24348792444871
+ 20
+144.0
+ 10
+160.04820711722186
+ 20
+144.0
+ 10
+159.8145933368849
+ 20
+144.0
+ 10
+159.54558441227155
+ 20
+144.0
+ 10
+159.2445632866915
+ 20
+144.0
+ 10
+158.9153154754552
+ 20
+144.0
+ 10
+158.56198146082326
+ 20
+144.0
+ 10
+158.18900462303864
+ 20
+144.0
+ 10
+157.80107536224278
+ 20
+144.0
+ 10
+157.40307211397194
+ 20
+144.0
+ 10
+157.0
+ 20
+144.0
+  0
+LWPOLYLINE
+  5
+18D
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+157.0
+ 20
+112.0
+ 10
+156.59692788602806
+ 20
+112.0
+ 10
+156.19892463775724
+ 20
+112.0
+ 10
+155.81099537696136
+ 20
+112.0
+ 10
+155.43801853917677
+ 20
+112.0
+ 10
+155.08468452454483
+ 20
+112.0
+ 10
+154.7554367133085
+ 20
+112.0
+ 10
+154.45441558772845
+ 20
+112.0
+ 10
+154.18540666311512
+ 20
+112.0
+ 10
+153.95179288277814
+ 20
+112.0
+ 10
+153.75651207555129
+ 20
+112.0
+ 10
+153.60202001088993
+ 20
+112.0
+ 10
+153.49025951614541
+ 20
+112.0
+ 10
+153.42263604438432
+ 20
+112.0
+ 10
+153.4
+ 20
+112.0
+  0
+LWPOLYLINE
+  5
+18E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+153.4
+ 20
+112.0
+ 10
+153.49025951614541
+ 20
+112.0
+ 10
+153.75651207555129
+ 20
+112.0
+ 10
+154.18540666311512
+ 20
+112.0
+ 10
+154.7554367133085
+ 20
+112.0
+ 10
+155.43801853917677
+ 20
+112.0
+ 10
+156.19892463775724
+ 20
+112.0
+ 10
+157.0
+ 20
+112.0
+ 10
+157.80107536224278
+ 20
+112.0
+ 10
+158.56198146082326
+ 20
+112.0
+ 10
+159.2445632866915
+ 20
+112.0
+ 10
+159.8145933368849
+ 20
+112.0
+ 10
+160.24348792444871
+ 20
+112.0
+ 10
+160.5097404838546
+ 20
+112.0
+ 10
+160.6
+ 20
+112.0
+  0
+LWPOLYLINE
+  5
+18F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+160.6
+ 20
+112.0
+ 10
+160.5773639556157
+ 20
+112.0
+ 10
+160.5097404838546
+ 20
+112.0
+ 10
+160.3979799891101
+ 20
+112.0
+ 10
+160.24348792444871
+ 20
+112.0
+ 10
+160.04820711722186
+ 20
+112.0
+ 10
+159.8145933368849
+ 20
+112.0
+ 10
+159.54558441227155
+ 20
+112.0
+ 10
+159.2445632866915
+ 20
+112.0
+ 10
+158.9153154754552
+ 20
+112.0
+ 10
+158.56198146082326
+ 20
+112.0
+ 10
+158.18900462303864
+ 20
+112.0
+ 10
+157.80107536224278
+ 20
+112.0
+ 10
+157.40307211397194
+ 20
+112.0
+ 10
+157.0
+ 20
+112.0
+  0
+LINE
+  5
+190
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+164.20000000000002
+ 20
+151.2
+ 30
+0.0
+ 11
+164.20000000000002
+ 21
+136.8
+ 31
+0.0
+  0
+LINE
+  5
+191
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+149.8
+ 20
+151.2
+ 30
+0.0
+ 11
+149.8
+ 21
+136.8
+ 31
+0.0
+  0
+LINE
+  5
+192
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+164.20000000000002
+ 20
+151.2
+ 30
+0.0
+ 11
+149.8
+ 21
+151.2
+ 31
+0.0
+  0
+LINE
+  5
+193
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+164.20000000000002
+ 20
+136.8
+ 30
+0.0
+ 11
+149.8
+ 21
+136.8
+ 31
+0.0
+  0
+CIRCLE
+  5
+194
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbCircle
+ 10
+157.0
+ 20
+144.0
+ 30
+0.0
+ 40
+2.8000000000000003
+  0
+LWPOLYLINE
+  5
+195
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+157.0
+ 20
+152.8
+ 10
+154.76071047793386
+ 20
+152.8
+ 10
+152.5495813208737
+ 20
+152.8
+ 10
+150.39441876089668
+ 20
+152.8
+ 10
+148.32232521764882
+ 20
+152.8
+ 10
+146.35935846969323
+ 20
+152.8
+ 10
+144.53020396282537
+ 20
+152.8
+ 10
+142.85786437626905
+ 20
+152.8
+ 10
+141.36337035063946
+ 20
+152.8
+ 10
+140.06551601543435
+ 20
+152.8
+ 10
+138.98062264195158
+ 20
+152.8
+ 10
+138.12233339383266
+ 20
+152.8
+ 10
+137.50144175636353
+ 20
+152.8
+ 10
+137.12575580213516
+ 20
+152.8
+ 10
+137.0
+ 20
+152.8
+  0
+LWPOLYLINE
+  5
+196
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+177.0
+ 20
+152.8
+ 10
+176.87424419786484
+ 20
+152.8
+ 10
+176.4985582436365
+ 20
+152.8
+ 10
+175.87766660616737
+ 20
+152.8
+ 10
+175.01937735804842
+ 20
+152.8
+ 10
+173.93448398456567
+ 20
+152.8
+ 10
+172.63662964936057
+ 20
+152.8
+ 10
+171.14213562373098
+ 20
+152.8
+ 10
+169.46979603717463
+ 20
+152.8
+ 10
+167.64064153030677
+ 20
+152.8
+ 10
+165.6776747823512
+ 20
+152.8
+ 10
+163.60558123910332
+ 20
+152.8
+ 10
+161.45041867912633
+ 20
+152.8
+ 10
+159.23928952206617
+ 20
+152.8
+ 10
+157.0
+ 20
+152.8
+  0
+LWPOLYLINE
+  5
+197
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+157.0
+ 20
+135.2
+ 10
+154.76071047793386
+ 20
+135.2
+ 10
+152.5495813208737
+ 20
+135.2
+ 10
+150.39441876089668
+ 20
+135.2
+ 10
+148.32232521764882
+ 20
+135.2
+ 10
+146.35935846969323
+ 20
+135.2
+ 10
+144.53020396282537
+ 20
+135.2
+ 10
+142.85786437626905
+ 20
+135.2
+ 10
+141.36337035063946
+ 20
+135.2
+ 10
+140.06551601543435
+ 20
+135.2
+ 10
+138.98062264195158
+ 20
+135.2
+ 10
+138.12233339383266
+ 20
+135.2
+ 10
+137.50144175636353
+ 20
+135.2
+ 10
+137.12575580213516
+ 20
+135.2
+ 10
+137.0
+ 20
+135.2
+  0
+LWPOLYLINE
+  5
+198
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+177.0
+ 20
+135.2
+ 10
+176.87424419786484
+ 20
+135.2
+ 10
+176.4985582436365
+ 20
+135.2
+ 10
+175.87766660616737
+ 20
+135.2
+ 10
+175.01937735804842
+ 20
+135.2
+ 10
+173.93448398456567
+ 20
+135.2
+ 10
+172.63662964936057
+ 20
+135.2
+ 10
+171.14213562373098
+ 20
+135.2
+ 10
+169.46979603717463
+ 20
+135.2
+ 10
+167.64064153030677
+ 20
+135.2
+ 10
+165.6776747823512
+ 20
+135.2
+ 10
+163.60558123910332
+ 20
+135.2
+ 10
+161.45041867912633
+ 20
+135.2
+ 10
+159.23928952206617
+ 20
+135.2
+ 10
+157.0
+ 20
+135.2
+  0
+LWPOLYLINE
+  5
+199
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+157.0
+ 20
+154.0
+ 10
+155.11899680146445
+ 20
+154.0
+ 10
+153.26164830953394
+ 20
+154.0
+ 10
+151.4513117591532
+ 20
+154.0
+ 10
+149.71075318282502
+ 20
+154.0
+ 10
+148.06186111454235
+ 20
+154.0
+ 10
+146.52537132877325
+ 20
+154.0
+ 10
+145.120606076066
+ 20
+154.0
+ 10
+143.8652310945371
+ 20
+154.0
+ 10
+142.7750334529648
+ 20
+154.0
+ 10
+141.8637230192394
+ 20
+154.0
+ 10
+141.1427600508194
+ 20
+154.0
+ 10
+140.6212110753454
+ 20
+154.0
+ 10
+140.3056348737935
+ 20
+154.0
+ 10
+140.2
+ 20
+154.0
+  0
+LWPOLYLINE
+  5
+19A
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+173.8
+ 20
+154.0
+ 10
+173.69436512620652
+ 20
+154.0
+ 10
+173.3787889246546
+ 20
+154.0
+ 10
+172.85723994918064
+ 20
+154.0
+ 10
+172.1362769807606
+ 20
+154.0
+ 10
+171.2249665470352
+ 20
+154.0
+ 10
+170.1347689054629
+ 20
+154.0
+ 10
+168.879393923934
+ 20
+154.0
+ 10
+167.47462867122678
+ 20
+154.0
+ 10
+165.93813888545765
+ 20
+154.0
+ 10
+164.28924681717498
+ 20
+154.0
+ 10
+162.5486882408468
+ 20
+154.0
+ 10
+160.73835169046606
+ 20
+154.0
+ 10
+158.88100319853558
+ 20
+154.0
+ 10
+157.0
+ 20
+154.0
+  0
+LWPOLYLINE
+  5
+19B
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+157.0
+ 20
+152.8
+ 10
+155.11899680146445
+ 20
+152.8
+ 10
+153.26164830953394
+ 20
+152.8
+ 10
+151.4513117591532
+ 20
+152.8
+ 10
+149.71075318282502
+ 20
+152.8
+ 10
+148.06186111454235
+ 20
+152.8
+ 10
+146.52537132877325
+ 20
+152.8
+ 10
+145.120606076066
+ 20
+152.8
+ 10
+143.8652310945371
+ 20
+152.8
+ 10
+142.7750334529648
+ 20
+152.8
+ 10
+141.8637230192394
+ 20
+152.8
+ 10
+141.1427600508194
+ 20
+152.8
+ 10
+140.6212110753454
+ 20
+152.8
+ 10
+140.3056348737935
+ 20
+152.8
+ 10
+140.2
+ 20
+152.8
+  0
+LWPOLYLINE
+  5
+19C
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+140.2
+ 20
+152.8
+ 10
+140.6212110753454
+ 20
+152.8
+ 10
+141.8637230192394
+ 20
+152.8
+ 10
+143.8652310945371
+ 20
+152.8
+ 10
+146.52537132877325
+ 20
+152.8
+ 10
+149.71075318282502
+ 20
+152.8
+ 10
+153.26164830953394
+ 20
+152.8
+ 10
+157.0
+ 20
+152.8
+ 10
+160.73835169046606
+ 20
+152.8
+ 10
+164.28924681717498
+ 20
+152.8
+ 10
+167.47462867122678
+ 20
+152.8
+ 10
+170.1347689054629
+ 20
+152.8
+ 10
+172.1362769807606
+ 20
+152.8
+ 10
+173.3787889246546
+ 20
+152.8
+ 10
+173.8
+ 20
+152.8
+  0
+LWPOLYLINE
+  5
+19D
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+173.8
+ 20
+152.8
+ 10
+173.69436512620652
+ 20
+152.8
+ 10
+173.3787889246546
+ 20
+152.8
+ 10
+172.85723994918064
+ 20
+152.8
+ 10
+172.1362769807606
+ 20
+152.8
+ 10
+171.2249665470352
+ 20
+152.8
+ 10
+170.1347689054629
+ 20
+152.8
+ 10
+168.879393923934
+ 20
+152.8
+ 10
+167.47462867122678
+ 20
+152.8
+ 10
+165.93813888545765
+ 20
+152.8
+ 10
+164.28924681717498
+ 20
+152.8
+ 10
+162.5486882408468
+ 20
+152.8
+ 10
+160.73835169046606
+ 20
+152.8
+ 10
+158.88100319853558
+ 20
+152.8
+ 10
+157.0
+ 20
+152.8
+  0
+LWPOLYLINE
+  5
+19E
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+97.0
+ 20
+31.19999999999999
+ 10
+96.3729989338215
+ 20
+31.19999999999999
+ 10
+95.75388276984468
+ 20
+31.19999999999999
+ 10
+95.15043725305104
+ 20
+31.19999999999999
+ 10
+94.5702510609417
+ 20
+31.19999999999999
+ 10
+94.02062037151408
+ 20
+31.19999999999999
+ 10
+93.5084571095911
+ 20
+31.19999999999999
+ 10
+93.0402020253553
+ 20
+31.19999999999999
+ 10
+92.62174369817903
+ 20
+31.19999999999999
+ 10
+92.25834448432161
+ 20
+31.19999999999999
+ 10
+91.95457433974643
+ 20
+31.19999999999999
+ 10
+91.71425335027315
+ 20
+31.19999999999999
+ 10
+91.54040369178183
+ 20
+31.19999999999999
+ 10
+91.43521162459784
+ 20
+31.19999999999999
+ 10
+91.4
+ 20
+31.19999999999999
+  0
+LWPOLYLINE
+  5
+19F
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+91.4
+ 20
+31.19999999999999
+ 10
+91.54040369178183
+ 20
+31.19999999999999
+ 10
+91.95457433974643
+ 20
+31.19999999999999
+ 10
+92.62174369817903
+ 20
+31.19999999999999
+ 10
+93.5084571095911
+ 20
+31.19999999999999
+ 10
+94.5702510609417
+ 20
+31.19999999999999
+ 10
+95.75388276984468
+ 20
+31.19999999999999
+ 10
+97.0
+ 20
+31.19999999999999
+ 10
+98.24611723015532
+ 20
+31.19999999999999
+ 10
+99.4297489390583
+ 20
+31.19999999999999
+ 10
+100.4915428904089
+ 20
+31.19999999999999
+ 10
+101.37825630182097
+ 20
+31.19999999999999
+ 10
+102.04542566025357
+ 20
+31.19999999999999
+ 10
+102.45959630821818
+ 20
+31.19999999999999
+ 10
+102.60000000000001
+ 20
+31.19999999999999
+  0
+LWPOLYLINE
+  5
+1A0
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+102.60000000000001
+ 20
+31.19999999999999
+ 10
+102.56478837540217
+ 20
+31.19999999999999
+ 10
+102.45959630821818
+ 20
+31.19999999999999
+ 10
+102.28574664972685
+ 20
+31.19999999999999
+ 10
+102.04542566025357
+ 20
+31.19999999999999
+ 10
+101.7416555156784
+ 20
+31.19999999999999
+ 10
+101.37825630182097
+ 20
+31.19999999999999
+ 10
+100.9597979746447
+ 20
+31.19999999999999
+ 10
+100.4915428904089
+ 20
+31.19999999999999
+ 10
+99.97937962848592
+ 20
+31.19999999999999
+ 10
+99.4297489390583
+ 20
+31.19999999999999
+ 10
+98.84956274694896
+ 20
+31.19999999999999
+ 10
+98.24611723015532
+ 20
+31.19999999999999
+ 10
+97.6270010661785
+ 20
+31.19999999999999
+ 10
+97.0
+ 20
+31.19999999999999
+  0
+LWPOLYLINE
+  5
+1A1
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+97.0
+ 20
+68.0
+ 10
+96.3729989338215
+ 20
+68.0
+ 10
+95.75388276984468
+ 20
+68.0
+ 10
+95.15043725305104
+ 20
+68.0
+ 10
+94.5702510609417
+ 20
+68.0
+ 10
+94.02062037151408
+ 20
+68.0
+ 10
+93.5084571095911
+ 20
+68.0
+ 10
+93.0402020253553
+ 20
+68.0
+ 10
+92.62174369817903
+ 20
+68.0
+ 10
+92.25834448432161
+ 20
+68.0
+ 10
+91.95457433974643
+ 20
+68.0
+ 10
+91.71425335027315
+ 20
+68.0
+ 10
+91.54040369178183
+ 20
+68.0
+ 10
+91.43521162459784
+ 20
+68.0
+ 10
+91.4
+ 20
+68.0
+  0
+LWPOLYLINE
+  5
+1A2
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+91.4
+ 20
+68.0
+ 10
+91.54040369178183
+ 20
+68.0
+ 10
+91.95457433974643
+ 20
+68.0
+ 10
+92.62174369817903
+ 20
+68.0
+ 10
+93.5084571095911
+ 20
+68.0
+ 10
+94.5702510609417
+ 20
+68.0
+ 10
+95.75388276984468
+ 20
+68.0
+ 10
+97.0
+ 20
+68.0
+ 10
+98.24611723015532
+ 20
+68.0
+ 10
+99.4297489390583
+ 20
+68.0
+ 10
+100.4915428904089
+ 20
+68.0
+ 10
+101.37825630182097
+ 20
+68.0
+ 10
+102.04542566025357
+ 20
+68.0
+ 10
+102.45959630821818
+ 20
+68.0
+ 10
+102.60000000000001
+ 20
+68.0
+  0
+LWPOLYLINE
+  5
+1A3
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbPolyline
+ 90
+15
+ 70
+0
+ 10
+102.60000000000001
+ 20
+68.0
+ 10
+102.56478837540217
+ 20
+68.0
+ 10
+102.45959630821818
+ 20
+68.0
+ 10
+102.28574664972685
+ 20
+68.0
+ 10
+102.04542566025357
+ 20
+68.0
+ 10
+101.7416555156784
+ 20
+68.0
+ 10
+101.37825630182097
+ 20
+68.0
+ 10
+100.9597979746447
+ 20
+68.0
+ 10
+100.4915428904089
+ 20
+68.0
+ 10
+99.97937962848592
+ 20
+68.0
+ 10
+99.4297489390583
+ 20
+68.0
+ 10
+98.84956274694896
+ 20
+68.0
+ 10
+98.24611723015532
+ 20
+68.0
+ 10
+97.6270010661785
+ 20
+68.0
+ 10
+97.0
+ 20
+68.0
+  0
+LINE
+  5
+1A4
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+109.0
+ 20
+31.19999999999999
+ 30
+0.0
+ 11
+109.0
+ 21
+7.199999999999989
+ 31
+0.0
+  0
+LINE
+  5
+1A5
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+85.0
+ 20
+31.19999999999999
+ 30
+0.0
+ 11
+85.0
+ 21
+7.199999999999989
+ 31
+0.0
+  0
+LINE
+  5
+1A6
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+109.0
+ 20
+31.19999999999999
+ 30
+0.0
+ 11
+85.0
+ 21
+31.19999999999999
+ 31
+0.0
+  0
+LINE
+  5
+1A7
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+109.0
+ 20
+7.199999999999989
+ 30
+0.0
+ 11
+85.0
+ 21
+7.199999999999989
+ 31
+0.0
+  0
+LINE
+  5
+1A8
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+60.340336829593696
+ 30
+0.0
+ 11
+215.4
+ 21
+60.340336829593696
+ 31
+0.0
+  0
+LINE
+  5
+1A9
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+53.14033682959371
+ 30
+0.0
+ 11
+215.4
+ 21
+53.14033682959371
+ 31
+0.0
+  0
+LINE
+  5
+1AA
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+79.82339643485675
+ 30
+0.0
+ 11
+215.4
+ 21
+79.82339643485675
+ 31
+0.0
+  0
+LINE
+  5
+1AB
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+72.62339643485674
+ 30
+0.0
+ 11
+215.4
+ 21
+72.62339643485674
+ 31
+0.0
+  0
+LINE
+  5
+1AC
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+107.37660356514326
+ 30
+0.0
+ 11
+215.4
+ 21
+107.37660356514326
+ 31
+0.0
+  0
+LINE
+  5
+1AD
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+100.17660356514324
+ 30
+0.0
+ 11
+215.4
+ 21
+100.17660356514324
+ 31
+0.0
+  0
+LINE
+  5
+1AE
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+126.8596631704063
+ 30
+0.0
+ 11
+215.4
+ 21
+126.8596631704063
+ 31
+0.0
+  0
+LINE
+  5
+1AF
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+225.0
+ 20
+119.65966317040629
+ 30
+0.0
+ 11
+215.4
+ 21
+119.65966317040629
+ 31
+0.0
+  0
+LINE
+  5
+1B0
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+53.14033682959371
+ 30
+0.0
+ 11
+34.6
+ 21
+53.14033682959371
+ 31
+0.0
+  0
+LINE
+  5
+1B1
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+60.340336829593696
+ 30
+0.0
+ 11
+34.6
+ 21
+60.340336829593696
+ 31
+0.0
+  0
+LINE
+  5
+1B2
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+72.62339643485674
+ 30
+0.0
+ 11
+34.6
+ 21
+72.62339643485674
+ 31
+0.0
+  0
+LINE
+  5
+1B3
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+79.82339643485675
+ 30
+0.0
+ 11
+34.6
+ 21
+79.82339643485675
+ 31
+0.0
+  0
+LINE
+  5
+1B4
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+100.17660356514324
+ 30
+0.0
+ 11
+34.6
+ 21
+100.17660356514324
+ 31
+0.0
+  0
+LINE
+  5
+1B5
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+107.37660356514326
+ 30
+0.0
+ 11
+34.6
+ 21
+107.37660356514326
+ 31
+0.0
+  0
+LINE
+  5
+1B6
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+119.65966317040629
+ 30
+0.0
+ 11
+34.6
+ 21
+119.65966317040629
+ 31
+0.0
+  0
+LINE
+  5
+1B7
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+25.0
+ 20
+126.8596631704063
+ 30
+0.0
+ 11
+34.6
+ 21
+126.8596631704063
+ 31
+0.0
+  0
+LINE
+  5
+1B8
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+160.6
+ 20
+112.0
+ 30
+0.0
+ 11
+160.6
+ 21
+112.8
+ 31
+0.0
+  0
+LINE
+  5
+1B9
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+160.6
+ 20
+135.2
+ 30
+0.0
+ 11
+160.6
+ 21
+144.0
+ 31
+0.0
+  0
+LINE
+  5
+1BA
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+153.4
+ 20
+112.0
+ 30
+0.0
+ 11
+153.4
+ 21
+112.8
+ 31
+0.0
+  0
+LINE
+  5
+1BB
+330
+17
+100
+AcDbEntity
+  8
+Вид штрих
+100
+AcDbLine
+ 10
+153.4
+ 20
+135.2
+ 30
+0.0
+ 11
+153.4
+ 21
+144.0
+ 31
+0.0
+  0
+LINE
+  5
+1BC
+330
+17
+100
+AcDbEntity
+  8
+Осевые
+100
+AcDbLine
+ 10
+21.0
+ 20
+214.0
+ 30
+0.0
+ 11
+229.0
+ 21
+214.0
+ 31
+0.0
+  0
+LINE
+  5
+1BD
+330
+17
+100
+AcDbEntity
+  8
+Осевые
+100
+AcDbLine
+ 10
+21.0
+ 20
+90.0
+ 30
+0.0
+ 11
+229.0
+ 21
+90.0
+ 31
+0.0
+  0
+LINE
+  5
+1BE
+330
+17
+100
+AcDbEntity
+  8
+Осевые
+100
+AcDbLine
+ 10
+157.0
+ 20
+109.8
+ 30
+0.0
+ 11
+157.0
+ 21
+156.0
+ 31
+0.0
+  0
+LINE
+  5
+1BF
+330
+17
+100
+AcDbEntity
+  8
+Осевые
+100
+AcDbLine
+ 10
+97.0
+ 20
+5.199999999999989
+ 30
+0.0
+ 11
+97.0
+ 21
+71.0
+ 31
+0.0
+  0
+LINE
+  5
+1C0
+330
+17
+100
+AcDbEntity
+  8
+Осевые
+100
+AcDbLine
+ 10
+157.0
+ 20
+244.0
+ 30
+0.0
+ 11
+157.0
+ 21
+290.0
+ 31
+0.0
+  0
+LINE
+  5
+1C1
+330
+17
+100
+AcDbEntity
+  8
+Осевые
+100
+AcDbLine
+ 10
+133.0
+ 20
+268.0
+ 30
+0.0
+ 11
+181.0
+ 21
+268.0
+ 31
+0.0
+  0
+LINE
+  5
+1C2
+330
+17
+100
+AcDbEntity
+  8
+Осевые
+100
+AcDbLine
+ 10
+97.0
+ 20
+206.0
+ 30
+0.0
+ 11
+97.0
+ 21
+222.0
+ 31
+0.0
+  0
+LINE
+  5
+1C3
+330
+17
+100
+AcDbEntity
+  8
+Осевые
+100
+AcDbLine
+ 10
+89.0
+ 20
+214.0
+ 30
+0.0
+ 11
+105.0
+ 21
+214.0
+ 31
+0.0
+  0
+DIMENSION
+  5
+1C4
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbDimension
+280
+0
+  2
+*D1
+  3
+ГОСТ_1_2_5
+ 10
+25.0
+ 20
+162.0
+ 30
+0.0
+ 11
+61.0
+ 21
+164.55
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+25.0
+ 23
+170.0
+ 33
+0.0
+ 14
+97.0
+ 24
+170.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+1D7
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbDimension
+280
+0
+  2
+*D2
+  3
+ГОСТ_1_2_5
+ 10
+97.0
+ 20
+162.0
+ 30
+0.0
+ 11
+127.0
+ 21
+164.55
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+97.0
+ 23
+170.0
+ 33
+0.0
+ 14
+157.0
+ 24
+170.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+DIMENSION
+  5
+1E6
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbDimension
+280
+0
+  2
+*D3
+  3
+ГОСТ_1_2_5
+ 10
+157.0
+ 20
+162.0
+ 30
+0.0
+ 11
+191.0
+ 21
+164.55
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+157.0
+ 23
+170.0
+ 33
+0.0
+ 14
+225.0
+ 24
+170.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+  0
+LWPOLYLINE
+  5
+1F5
+330
+17
+100
+AcDbEntity
+  8
+Полки
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+223.0
+ 20
+220.0
+ 10
+240.0
+ 20
+232.0
+ 10
+240.0
+ 20
+232.0
+ 10
+258.0
+ 20
+232.0
+  0
+TEXT
+  5
+1F6
+330
+17
+100
+AcDbEntity
+  8
+Полки
+ 62
+7
+100
+AcDbText
+ 10
+249.0
+ 20
+232.5
+ 30
+0.0
+ 40
+7.0
+  1
+1
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+249.0
+ 21
+232.5
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LWPOLYLINE
+  5
+1F7
+330
+17
+100
+AcDbEntity
+  8
+Полки
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+86.0
+ 20
+214.0
+ 10
+130.0
+ 20
+240.0
+ 10
+130.0
+ 20
+240.0
+ 10
+148.0
+ 20
+240.0
+  0
+TEXT
+  5
+1F8
+330
+17
+100
+AcDbEntity
+  8
+Полки
+ 62
+7
+100
+AcDbText
+ 10
+139.0
+ 20
+240.5
+ 30
+0.0
+ 40
+7.0
+  1
+2
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+139.0
+ 21
+240.5
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LWPOLYLINE
+  5
+1F9
+330
+17
+100
+AcDbEntity
+  8
+Полки
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+171.0
+ 20
+254.0
+ 10
+185.0
+ 20
+240.0
+ 10
+185.0
+ 20
+240.0
+ 10
+203.0
+ 20
+240.0
+  0
+TEXT
+  5
+1FA
+330
+17
+100
+AcDbEntity
+  8
+Полки
+ 62
+7
+100
+AcDbText
+ 10
+194.0
+ 20
+240.5
+ 30
+0.0
+ 40
+7.0
+  1
+3
+  7
+ГОСТ_А_75
+ 72
+1
+ 11
+194.0
+ 21
+240.5
+ 31
+0.0
+100
+AcDbText
+ 73
+1
+  0
+LWPOLYLINE
+  5
+1FB
+330
+17
+100
+AcDbEntity
+  8
+Полки
+100
+AcDbPolyline
+ 90
+3
+ 70
+0
+ 10
+26.6
+ 20
+258.0
+ 10
+30.0
+ 20
+270.0
+ 10
+95.0
+ 20
+270.0
+  0
+SOLID
+  5
+1FC
+330
+17
+100
+AcDbEntity
+  8
+Полки
+100
+AcDbTrace
+ 10
+25.900000000000002
+ 20
+257.3
+ 30
+0.0
+ 11
+27.3
+ 21
+257.3
+ 31
+0.0
+ 12
+27.3
+ 22
+258.7
+ 32
+0.0
+ 13
+25.900000000000002
+ 23
+258.7
+ 33
+0.0
+  0
+TEXT
+  5
+1FD
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+31.0
+ 20
+271.5
+ 30
+0.0
+ 40
+3.5
+  1
+Фланцы DN100 PN16 ГОСТ 33259
+  7
+ГОСТ_А_75
+ 11
+31.0
+ 21
+271.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+1FE
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+238.0
+ 20
+283.0
+ 30
+0.0
+ 40
+3.5
+  1
+Технические требования (условные):
+  7
+ГОСТ_А_75
+ 11
+238.0
+ 21
+283.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+1FF
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+238.0
+ 20
+277.0
+ 30
+0.0
+ 40
+3.5
+  1
+1. Фланцы приварить к трубе сплошным швом; катет 4 мм.
+  7
+ГОСТ_А_75
+ 11
+238.0
+ 21
+277.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+200
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+238.0
+ 20
+271.0
+ 30
+0.0
+ 40
+3.5
+  1
+2. Между швами и ответными фланцами - не менее 100 мм.
+  7
+ГОСТ_А_75
+ 11
+238.0
+ 21
+271.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+201
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+238.0
+ 20
+265.0
+ 30
+0.0
+ 40
+3.5
+  1
+3. Отборы поз. 2, 3 приварить до окраски.
+  7
+ГОСТ_А_75
+ 11
+238.0
+ 21
+265.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+202
+330
+17
+100
+AcDbEntity
+  8
+Текст
+100
+AcDbText
+ 10
+238.0
+ 20
+259.0
+ 30
+0.0
+ 40
+3.5
+  1
+4. Испытание гидравлическое - по программе монтажа.
+  7
+ГОСТ_А_75
+ 11
+238.0
+ 21
+259.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+203
+330
+17
+100
+AcDbEntity
+  8
+Текст
+ 62
+8
+100
+AcDbText
+ 10
+295.0
+ 20
+170.0
+ 30
+0.0
+ 40
+10.0
+  1
+ПРОТОТИП #3
+ 50
+30.0
+  7
+ГОСТ_А_75
+ 11
+295.0
+ 21
+170.0
+ 31
+0.0
+100
+AcDbText
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+A
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_COLOR
+350
+B
+  3
+ACAD_GROUP
+350
+C
+  3
+ACAD_LAYOUT
+350
+D
+  3
+ACAD_MATERIAL
+350
+E
+  3
+ACAD_MLEADERSTYLE
+350
+F
+  3
+ACAD_MLINESTYLE
+350
+10
+  3
+ACAD_PLOTSETTINGS
+350
+11
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  3
+ACAD_SCALELIST
+350
+14
+  3
+ACAD_TABLESTYLE
+350
+15
+  3
+ACAD_VISUALSTYLE
+350
+16
+  3
+EZDXF_META
+350
+2D
+  0
+DICTIONARY
+  5
+B
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+C
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+D
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1A
+  3
+Layout1
+350
+1E
+  0
+DICTIONARY
+  5
+E
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1F
+  3
+ByLayer
+350
+20
+  3
+Global
+350
+21
+  0
+DICTIONARY
+  5
+F
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+2C
+  0
+DICTIONARY
+  5
+10
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+22
+  0
+DICTIONARY
+  5
+11
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+13
+100
+AcDbDictionaryWithDefault
+340
+13
+  0
+ACDBPLACEHOLDER
+  5
+13
+330
+12
+  0
+DICTIONARY
+  5
+14
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+15
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+16
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+LAYOUT
+  5
+1A
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+17
+  0
+LAYOUT
+  5
+1E
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+1B
+  0
+MATERIAL
+  5
+1F
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+20
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+21
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+Global
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MLINESTYLE
+  5
+22
+102
+{ACAD_REACTORS
+330
+10
+102
+}
+330
+10
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+MLEADERSTYLE
+  5
+2C
+102
+{ACAD_REACTORS
+330
+F
+102
+}
+330
+F
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+Standard
+ 44
+4.0
+300
+
+342
+29
+174
+1
+175
+1
+176
+0
+178
+1
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+294
+1
+141
+0.0
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+3.75
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+2D
+330
+A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+CREATED_BY_EZDXF
+350
+2E
+  3
+WRITTEN_BY_EZDXF
+350
+206
+  0
+DICTIONARYVAR
+  5
+2E
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-28T09:02:46.458412+00:00
+  0
+DICTIONARYVAR
+  5
+206
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-28T09:02:46.668594+00:00
+  0
+ENDSEC
+  0
+EOF
