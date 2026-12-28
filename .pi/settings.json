@@ -1,0 +1,6 @@
+{
+  "subagents": {
+    "defaultModel": "zai/glm-5.3-flash",
+    "defaultThinking": "max"
+  }
+}
