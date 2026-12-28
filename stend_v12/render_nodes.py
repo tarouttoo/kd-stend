@@ -12,7 +12,12 @@ def pick(names=(),pref=(),box=None):
     return out
 def clip(solid,b): return solid.intersect(S.box(b[0],b[1],b[2],b[3]-b[0],b[4]-b[1],b[5]-b[2]))
 import re
-J={'J1':'Отбор PDT1 (до фильтра)','J2':'Отбор PDT1 (после фильтра)','J7':'Врезка линии Н4','J8':'Тройник (развилка)','J9':'Тройник (слияние)','J10':'Врезка охлаждения','J11':'Тройник',
+J={'J1':'Отбор PDT1 (до фильтра)','J2':'Отбор PDT1 (после фильтра)','J8':'Тройник (развилка)','J9':'Тройник (слияние)',
+   'J10':'Врезка охлаждения (Ду50)','J11':'Тройник','J12':'Врезка Ду10 (точка опрессовки)',
+   'KR8':'КР8 кран точки опрессовки','UV2':'УВ2 ЭМ-клапан (в узле опрессовки)',
+   'RV1':'РВ1 седельный Ду150','RV4':'РВ4 Ду50','VN6':'ВН6 муфтовый Ду50','VN7':'ВН7 муфтовый Ду50',
+   'KO1':'КО1 обратный PN63','N2':'Н2 MAGNA3 50-120 F (Ду50)','TO1':'ТО1 (переходы на Ду50)',
+   'Zaglushka SPPK1 (R10)':'Заглушка СППК1 (Р10)',
    'v bak B1':'слив в Б1','B1 zabor':'Б1 (забор)','Shkaf ShU/PCh':'Шкаф ШУ/ПЧ','Pult':'Пульт','Stellazh kasset':'Стеллаж кассет','Kran-balka 1 t':'Кран-балка 1 т'}
 def ru(t):
     if t in J: return J[t]
@@ -73,37 +78,34 @@ XR,Y0,YM,ZA,ZM,ZH=S.XR,1500,2720,600,1300,2680
 XI,XL=200,350
 # 0 общий вид
 render('uzel_0_obshchiy_vid.png','Общий вид и направление потока',[p for p in P if not p.name.startswith(('Ekran','Kran','Tal'))],
- ['B1 zabor','N1','VN4','FT1','FT2','N4','TO1','B2'],
- flows=[[(XI,3300,900),(XI,1800,900)],[(400,Y0,850),(1500,Y0,850)],[(2300,Y0,850),(3500,Y0,850)],[(XR,Y0,900),(XR,Y0,2400)],[(XR,1700,2850),(XR,2600,2850)],[(3400,YM,1500),(1000,YM,1500)],[(600,3350,1950),(1800,3350,1950)]])
+ ['B1 zabor','N1','VN4','FT1','FT2','TO1','B2'],
+ flows=[[(XI,3300,900),(XI,1800,900)],[(400,Y0,850),(1500,Y0,850)],[(2300,Y0,850),(3500,Y0,850)],[(XR,Y0,900),(XR,Y0,2400)],[(XR,1700,2850),(XR,2600,2850)],[(3400,YM,1500),(1000,YM,1500)]])
 render('uzel_1_bak_vsas.png','1. Бак B1 и всасывающая линия',
  pick(('Vsas DN100','B1 patrubok vsasa','B1 bak otkrytyy','B1 peregorodka','Opory baka B1','F1','VN2','RV1','VN3','TE1','TI1','KR2','PDT1','PDT1 stoyka','PDT1 plus','PDT1 minus','LT1','LSL1','LSH1','TE2','Traversa datchikov urovnya')),
  ['F1','PDT1','VN2','RV1','VN3','TI1','TE1','KR2','LT1','LSH1','LSL1','B1 zabor'],flows=[[(XI,3600,850),(XI,2900,850)],[(XI,2700,850),(XI,1900,850)],[(300,Y0,850),(1100,Y0,850)]],ed=(.75,-.45,.6))
 render('uzel_2_nasos_N1.png','2. Испытываемый насос N1',
- pick(('Kasseta vsasa','Kasseta napora v','KR3','PI1','PT1','PT1 stoyka','PT1 impuls','Mufta N1','Ograzhdenie mufty N1','ZS1','LS1','SE1','VT1','VT2','Smennaya plita nasosa','Stol: plita s napravlyayushchimi','Stol: 4 vintovyh domkrata','Teleskop napora (hod 450)','Karetka teleskopa'),('N1 ',)),
- ['M1','N1','ZS1','SE1','LS1','VT1','VT2','PI1','PT1','KR3'],flows=[[(1100,Y0,800),(1600,Y0,800)],[(2150,Y0,800),(3300,Y0,800)]],ed=(-.2,-.9,.4))
+ pick(('Kasseta vsasa','Kasseta napora v','KR3','PI1','KR12','PT1','PT1 stoyka','PT1 impuls','KR9','Mufta N1','Ograzhdenie mufty N1','ZS1','LS1','SE1','VT1','VT2','Smennaya plita nasosa','Stol: plita s napravlyayushchimi','Stol: 4 vintovyh domkrata','Teleskop napora (hod 450)','Karetka teleskopa'),('N1 ',)),
+ ['M1','N1','ZS1','SE1','LS1','VT1','VT2','PI1','KR12','KR3','PT1','KR9'],flows=[[(1100,Y0,800),(1600,Y0,800)],[(2150,Y0,800),(3300,Y0,800)]],ed=(-.2,-.9,.4))
 render('uzel_3_stoyak_napora.png','3. Напорный стояк у насоса',
- pick(('Obshchaya napornaya','KR4','KR5','PI2','PT2','PT2 stoyka','PT2 impuls','PT3','PT3 stoyka','PT3 impuls','UV1','VN4','Kolonna stoyaka u stola','Port KMG na stoyake','Zaglushka verhnego porta (rezhim VM)')),
- ['KR4',('KR5',(XR,1335,1000)),'PI2','PT2','PT3','UV1','VN4'],flows=[[(XR+180,Y0,800),(XR+180,Y0,1350)],[(XR+180,Y0,1600),(XR+180,Y0,2400)]],ed=(-.75,-.6,.3),
+ pick(('Obshchaya napornaya','KR4','KR5','PI2','KR13','PT2','PT2 stoyka','PT2 impuls','KR10','PT3','PT3 stoyka','PT3 impuls','KR11','UV1','VN4','Kolonna stoyaka u stola','Port KMG na stoyake','Zaglushka verhnego porta (rezhim VM)')),
+ ['KR4',('KR5',(XR,1335,1000)),'KR13','PI2','KR10','PT2','KR11','PT3','UV1','VN4'],flows=[[(XR+180,Y0,800),(XR+180,Y0,1350)],[(XR+180,Y0,1600),(XR+180,Y0,2400)]],ed=(-.75,-.6,.3),
  clips={'Obshchaya napornaya':(3300,1250,450,4000,1850,2750)})
-render('uzel_4_verh_zashchita.png','4. Верхний участок и защита',
- pick(('Obshchaya napornaya','TE3','KO1','UV2','PSH1','Otvod SPPK1','SPPK1 klapan','Otvetnyy flanec SPPK1','Sbros SPPK1 v bak','Opora verhnego uchastka','Kolonna zadnego stoyaka')),
- ['TE3','KO1','UV2','SPPK1','PSH1'],flows=[[(XR,1600,2850),(XR,2600,2850)],[(3100,2420,2420),(1900,3150,2420)]],ed=(-.85,-.4,.4),
- clips={'Obshchaya napornaya':(3400,1450,1250,4000,2900,2800),'Sbros SPPK1 v bak':(2400,2300,2000,3700,3300,2500),'Kolonna zadnego stoyaka':(3000,2500,1000,4200,3000,1600)})
+render('uzel_4_verh_zashchita.png','4. Верхний участок: точка опрессовки J12/КР8, СППК1',
+ pick(('Obshchaya napornaya','VN4','UV1','TE3','KO1','J12','KR8','UV2','PSH1','Otvod SPPK1','SPPK1 klapan','Otvetnyy flanec SPPK1','Sbros SPPK1 v bak','Zaglushka SPPK1 (R10)','Opora verhnego uchastka','Kolonna zadnego stoyaka')),  # VN4/UV1 - иначе стояк разорван вырезом под клапан
+ ['TE3','KO1','J12','KR8','UV2','PSH1','SPPK1','Zaglushka SPPK1 (R10)'],flows=[[(XR,1600,2850),(XR,2600,2850)],[(3100,2420,2420),(1900,3150,2420)]],ed=(-.85,-.4,.4),
+ clips={'Obshchaya napornaya':(3400,1450,1250,4000,2900,3050),'Sbros SPPK1 v bak':(2400,2300,2000,3700,3300,2500),'Kolonna zadnego stoyaka':(3000,2500,1000,4200,3000,1600)})
 render('uzel_5_izmeritelnaya.png','5. Измерительная секция (расходомеры)',
  pick(('Obshchaya napornaya','Vetka DN32','FT1','RV2','VN10','FT2','RV3','VN11','UV3','Opory skolzyashchie')),
- ['FT1','RV2','VN10','FT2','RV3','VN11','J8','J9','UV3',('v bak B1',(1950,3350,1600))],
+ ['FT1','RV2','VN10','FT2','RV3','VN11','J8','J9','J10','UV3',('v bak B1',(1950,3350,1600))],
  flows=[[(3300,YM,1520),(2800,YM,1520)],[(2300,YM,1520),(1700,YM,1520)],[(3200,YM,720),(2300,YM,720)],[(1800,YM,720),(900,YM,720)],[(600,3350,1960),(1800,3350,1960)]],ed=(-.3,-.85,.45),
  dims=[((3225,YM,ZM),(2575,YM,ZM),'6,5 Ду (нужно 5)',.23),((2575,YM,ZM),(2165,YM,ZM),'4,1 Ду (нужно 2)',.16),((3282,YM,900),(2900,YM,900),'11,9 Ду (нужно 5)',-.09),((2900,YM,900),(2405,YM,900),'15,5 Ду (нужно 2)',-.16)],
  clips={'Obshchaya napornaya':(200,2600,300,3600,3500,1900),'Opory skolzyashchie':(400,2450,0,3600,2950,1400)})
-render('uzel_6_skvazhinnyy_N4.png','6. Линия скважинного насоса N4',
- pick(('N4 skvazhinnyy nasos','Napor N4','KO2','KR7','VN9','PT4','PT4 stoyka','PT4 impuls','B1 bak otkrytyy','B1 peregorodka','Opory baka B1')),
- ['N4','M2','KO2','KR7','PT4','VN9','J7'],flows=[[(950,3600,2050),(950,3050,2050)],[(1200,3000,2100),(2900,3000,2100)]],ed=(-.35,-.75,.55),ghost=('B1 bak otkrytyy',))
-render('uzel_7_ohlazhdenie.png','7. Контур охлаждения',
+render('uzel_6_ohlazhdenie.png','6. Контур охлаждения (Ду50)',
  pick(('Ohl vsas','VN6','Otvetnye flancy N2','N2 nasos ohlazhdeniya','N2 napor na TO1','TO1 nazhimnye plity','TO1 paket plastin','TO1 styazhki i opory','Ohl vozvrat na J10','VN7','KR6','Holodonositel podvod','RV4','Holodonositel otvod')),
- ['N2','M3','TO1','VN6','VN7','KR6','RV4',('J10',(1650,3350,1900))],flows=[[(1040,2350,520),(1450,2350,520)],[(1500,2550,260),(2050,2550,260)],[(100,2030,560),(1100,2030,560)],[(2100,2550,500),(2100,2550,1800)]],ed=(-.45,-.7,.6))
-render('uzel_8_opressovka.png','8. Узел опрессовки (автономный)',
+ ['N2','M3','TO1','VN6','VN7','KR6','RV4',('J10',(1650,3350,1900))],flows=[[(1040,2350,520),(1450,2350,520)],[(1450,2605,260),(2050,2605,260)],[(100,2030,560),(1100,2030,560)],[(2106,2605,500),(2106,2605,1800)]],ed=(-.5,.65,.55))  # ed с +y: иначе ВН7/КР6 скрыты за пакетом ТО1
+render('uzel_7_opressovka.png','7. Узел опрессовки (автономный)',
  pick(('Opressovka telezhka','B2 bachok','N3 nasos opressovki','B2-N3','Napor N3 J11','PSH2','J11-SPPK2-B2','SPPK2 klapan','Zaglushka vyhoda opressovki')),
  ['B2','N3','M4','PSH2','SPPK2','J11'],ed=(.5,-.7,.5))
-render('uzel_9_upravlenie.png','9. Управление и обслуживание',
+render('uzel_8_upravlenie.png','8. Управление и обслуживание',
  [p for p in P if p.name.startswith(('ShU','Vvodnoy','Pult','Knopka','Avariynyy','Stellazh','Sklad','Kran','Tal'))],
- [('Shkaf ShU/PCh',(500,700,1900)),('Pult',(1560,700,1200)),('Stellazh kasset',(3700,100,1800)),('Kran-balka 1 t',(2000,1500,3000))])
+ [('Shkaf ShU/PCh',(500,700,1900)),('Pult',(1560,700,1200)),('Stellazh kasset',(3700,100,1800)),('Kran-balka 1 t',(2000,1500,3000)),('Второй отбор под PI1 (штуцер + кран)',(3366,110,1610))])  # точка - второй (-Y) штуцер складской кассеты Ду32
