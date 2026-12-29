@@ -41,7 +41,7 @@
 
 ## 5. Коммит
 
-Коммит на `feature/model-v12` + push (merge в main не делался): файлы `stend_v12.py`, `render_nodes.py`, `Izmeneniya_i_razmery_v12.md`, этот отчёт. Стиль репо, ссылки #13 и АДР-0008 — см. `git log -1` (хэш и текст — в истории ветки).
+Коммит `bc4004b` на `feature/model-v12` + push в origin (4338a2d..bc4004b; merge в main не делался): файлы `stend_v12.py`, `render_nodes.py`, `Izmeneniya_i_razmery_v12.md`, этот отчёт.
 
 ## 6. Открытые вопросы / риски
 
