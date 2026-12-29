@@ -17,6 +17,7 @@ J={'J1':'Отбор PDT1 (до фильтра)','J2':'Отбор PDT1 (посл�
    'KR8':'КР8 кран точки опрессовки','UV2':'УВ2 ЭМ-клапан (в узле опрессовки)',
    'RV1':'РВ1 седельный Ду150','RV4':'РВ4 Ду50','VN6':'ВН6 муфтовый Ду50','VN7':'ВН7 муфтовый Ду50',
    'KO1':'КО1 обратный PN63','N2':'Н2 MAGNA3 50-120 F (Ду50)','TO1':'ТО1 (переходы на Ду50)',
+   'Shlang vsasa N3 iz B1':'Шланг всаса Н3 из Б1 (условный, Ду32–50)',
    'Zaglushka SPPK1 (R10)':'Заглушка СППК1 (Р10)',
    'v bak B1':'слив в Б1','B1 zabor':'Б1 (забор)','Shkaf ShU/PCh':'Шкаф ШУ/ПЧ','Pult':'Пульт','Stellazh kasset':'Стеллаж кассет','Kran-balka 1 t':'Кран-балка 1 т'}
 def ru(t):
@@ -78,7 +79,7 @@ XR,Y0,YM,ZA,ZM,ZH=S.XR,1500,2720,600,1300,2680
 XI,XL=200,350
 # 0 общий вид
 render('uzel_0_obshchiy_vid.png','Общий вид и направление потока',[p for p in P if not p.name.startswith(('Ekran','Kran','Tal'))],
- ['B1 zabor','N1','VN4','FT1','FT2','TO1','B2'],
+ ['B1 zabor','N1','VN4','FT1','FT2','TO1','Shlang vsasa N3 iz B1'],
  flows=[[(XI,3300,900),(XI,1800,900)],[(400,Y0,850),(1500,Y0,850)],[(2300,Y0,850),(3500,Y0,850)],[(XR,Y0,900),(XR,Y0,2400)],[(XR,1700,2850),(XR,2600,2850)],[(3400,YM,1500),(1000,YM,1500)]])
 render('uzel_1_bak_vsas.png','1. Бак B1 и всасывающая линия',
  pick(('Vsas DN100','B1 patrubok vsasa','B1 bak otkrytyy','B1 peregorodka','Opory baka B1','F1','VN2','RV1','VN3','TE1','TI1','KR2','PDT1','PDT1 stoyka','PDT1 plus','PDT1 minus','LT1','LSL1','LSH1','TE2','Traversa datchikov urovnya')),
@@ -104,8 +105,9 @@ render('uzel_6_ohlazhdenie.png','6. Контур охлаждения (Ду50)',
  pick(('Ohl vsas','VN6','Otvetnye flancy N2','N2 nasos ohlazhdeniya','N2 napor na TO1','TO1 nazhimnye plity','TO1 paket plastin','TO1 styazhki i opory','Ohl vozvrat na J10','VN7','KR6','Holodonositel podvod','RV4','Holodonositel otvod')),
  ['N2','M3','TO1','VN6','VN7','KR6','RV4',('J10',(1650,3350,1900))],flows=[[(1040,2350,520),(1450,2350,520)],[(1450,2605,260),(2050,2605,260)],[(100,2030,560),(1100,2030,560)],[(2106,2605,500),(2106,2605,1800)]],ed=(-.5,.65,.55))  # ed с +y: иначе ВН7/КР6 скрыты за пакетом ТО1
 render('uzel_7_opressovka.png','7. Узел опрессовки (автономный)',
- pick(('Opressovka telezhka','B2 bachok','N3 nasos opressovki','B2-N3','Napor N3 J11','PSH2','J11-SPPK2-B2','SPPK2 klapan','Zaglushka vyhoda opressovki')),
- ['B2','N3','M4','PSH2','SPPK2','J11'],ed=(.5,-.7,.5))
+ pick(('Opressovka telezhka','N3 nasos opressovki','Napor N3 J11','PSH2','Zaglushka vyhoda opressovki','Shlang vsasa N3 iz B1')),
+ ['Shlang vsasa N3 iz B1','N3','M4','PSH2','J11'],ed=(.5,-.7,.5),
+ clips={'Shlang vsasa N3 iz B1':(3700,200,0,4430,1400,900)})  # Б2/СППК2 убраны (ADR-0008, #23); шланг обрезан у тележки - он уходит к горловине Б1 (условная трасса)
 render('uzel_8_upravlenie.png','8. Управление и обслуживание',
  [p for p in P if p.name.startswith(('ShU','Vvodnoy','Pult','Knopka','Avariynyy','Stellazh','Sklad','Kran','Tal'))],
  [('Shkaf ShU/PCh',(500,700,1900)),('Pult',(1560,700,1200)),('Stellazh kasset',(3700,100,1800)),('Kran-balka 1 t',(2000,1500,3000)),('Второй отбор под PI1 (штуцер + кран)',(3366,110,1610))])  # точка - второй (-Y) штуцер складской кассеты Ду32

@@ -455,18 +455,26 @@ def build(DNs=100, DNn=None, H=3300):
     tube('Holodonositel otvod',[(1750,2350,150),(1900,2350,150),(1900,2030,150),(0,2030,150)],'#7aa7e8',rr=30)
 
     # ---------- 3.6 узел опрессовки: автономный, с общей схемой не связан ----------
+    # ADR-0008 (#13): bak B2 (D300x410) i ego patrubki ubrany s telezhki - sostav SE10: telezhka +
+    # N3 + obvyazka, bez baka; voda dlya opressovki - iz B1 vsasyvayushchim shlangom Du32-50,
+    # opuskaemym v gorlovinu B1 (shlang khranitsya na telezhke). SPPK2 na telezhke ubran (#23,
+    # primechanie k ADR-0004); PSH2 ostavlen, sudba PSH2 - #21. Tochka opressovki J12/KR8/UV2 na
+    # napornoy - reshenie #23, vne ADR-0008: ne menyalas'.
     OX,OY=80,-2800     # тележка между стеллажом и напорным стояком
     def P(x,y,z): return (x+OX,y+OY,z)
     add('Opressovka telezhka',DARK,comp([box(*P(3780,3130,150),550,700,40)]+[cyl(P(x,y,65),P(x+40,y,65),65) for x in(3790,4280) for y in(3180,3780)]+[box(*P(x,y,65),30,30,85) for x in(3830,4250) for y in(3165,3765)]))
-    add('B2 bachok',SS,cyl(P(3960,3660,190),P(3960,3660,600),150)); stand.tag('B2',P(3960,3660,600))
     add('N3 nasos opressovki',RED,comp([box(*P(3860,3230,190),200,200,160),cyl(P(3960,3330,350),P(3960,3330,600),90)])); stand.tag('N3',P(3900,3280,600)); stand.tag('M4',P(3960,3330,560))
-    tube('B2-N3',[P(3960,3512,270),P(3960,3428,270)],rr=16)
     j11=Line('Napor N3 J11',[P(4058,3330,300),P(4150,3330,300),P(4150,3330,800)],16)
     j11.tap('PSH2',P(4150,3330,450),(0,-1,0),50,9)
     j11.at('J11',P(4150,3330,580)); j11.stubs.append(('J11',j11.seg(P(4150,3330,580))[2],11,(0,1,0))); j11.done()
-    sp2=run([P(4150,3344,580),P(4150,3450,580),P(4150,3450,720),P(3960,3450,720),P(3960,3660,720),P(3960,3660,598)],11,(False,False))
-    add('J11-SPPK2-B2',STEEL,sp2.cut(cyl(P(4150,3450,590),P(4150,3450,690),30))); add('SPPK2 klapan',RED,cyl(P(4150,3450,590),P(4150,3450,690),30)); stand.tag('SPPK2',P(4150,3450,690))
     add('Zaglushka vyhoda opressovki',FL,cyl(P(4150,3330,800),P(4150,3330,825),57))
+    # Vsasyvayushchiy shlang N3 - uslovnyy rukav (globalnye XY; r6 - idioma rukavov modeli, kak
+    # impul-snye rukava PT1/PDT1: bez flantsev, bez ucheta 6.8): vyhod iz N3 (byvshiy patrubok
+    # B2-N3), svisayet s telezhki, lozhitsya na pol u sten i opushen v gorlovinu B1 - zabor vody
+    # iz zabornogo otdeleniya. DN shlanga Du32-50 i samovsasyvanie N3 - za podborom N3 (#21).
+    hose('Shlang vsasa N3 iz B1',[(4040,628,270),(4040,1050,270),(4040,1050,100),(4040,3920,100),
+        (400,3920,100),(400,3000,100),(400,3000,1560),(700,3000,1560),(700,3000,500)])
+    stand.tag('Shlang vsasa N3 iz B1',(4040,1050,150))
 
     # ---------- 3.7 бак: вспомогательные трубы и уровень ----------
     tube('Podpitka',[(0,3400,1420),(594,3400,1420)])
