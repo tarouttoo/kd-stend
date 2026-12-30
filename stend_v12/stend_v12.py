@@ -758,7 +758,7 @@ def audit(s,with_intersections=True):
 def export_step(stand,DNs,DNn,outdir):
     os.makedirs(outdir,exist_ok=True)
     def col(h,a=1.0): return cq.Color(*[int(h[j:j+2],16)/255 for j in(1,3,5)],a)
-    for m,f in ((('v','stend_DN%d-%d_vertikalny_v12'%(DNs,DNn)),('k','stend_DN%d-%d_konsolny_v12'%(DNs,DNn)))):
+    for m,f in ((('v','stend_DN%d-%d_vertikalny_v12.6'%(DNs,DNn)),('k','stend_DN%d-%d_konsolny_v12.6'%(DNs,DNn)))):
         A=cq.Assembly(name=f)
         for p in stand.parts_in(m):
             A.add(cq.Workplane().add(p.solid),name='%02d %s'%(p.idx,p.name),color=col(p.color,.25 if p.name.startswith('Ekran') else 1))
